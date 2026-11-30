@@ -1,0 +1,60 @@
+{
+  "id": "1zk4weAd44_JQo7P7r-SdkDofs1Png8lf",
+  "name": "new_man.zip",
+  "bytes": 14085272,
+  "destination": "assets/characters/new_man",
+  "archive_sha256": "78ab99e7cb24c8ef66f52620f62a10139a4359b1a8727ab65062bda62acf1d65",
+  "uncompressed_bytes": 16938906,
+  "file_count": 7,
+  "extensions": {
+    ".spz": 2,
+    ".ply": 2,
+    ".json": 1,
+    ".lcc2": 1,
+    ".jpg": 1
+  },
+  "members": [
+    {
+      "path": "new_man/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "new_man/0_0 (1).spz",
+      "bytes": 2779477,
+      "crc32": "97e06430"
+    },
+    {
+      "path": "new_man/env (1).spz",
+      "bytes": 150060,
+      "crc32": "b07f3570"
+    },
+    {
+      "path": "new_man/environment (1).ply",
+      "bytes": 554543,
+      "crc32": "1da37368"
+    },
+    {
+      "path": "new_man/init_camera.json",
+      "bytes": 296,
+      "crc32": "29704142"
+    },
+    {
+      "path": "new_man/meta.lcc2",
+      "bytes": 4698,
+      "crc32": "f471ca61"
+    },
+    {
+      "path": "new_man/point_cloud.ply",
+      "bytes": 12143441,
+      "crc32": "fb514ce9"
+    },
+    {
+      "path": "new_man/thumb.jpg",
+      "bytes": 1306391,
+      "crc32": "f74446ee"
+    }
+  ],
+  "prepared_at_utc": "2026-11-07T17:15:49.651697+00:00",
+  "zip_crc_verified": true
+}

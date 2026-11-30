@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "purpose": "Debug-only near-stair starts for native loading-link regression checks with animated mesh characters. These fixtures do not change production spawns or bypass gate cooldown/collision.",
+  "navigation_manifest": "manifests/floor_links.json",
+  "fixtures": {
+    "2f_to_3f": {
+      "id": "2f_to_3f",
+      "floor_id": "plant_2f",
+      "position": [5.4, -0.5777822750455476, 5.4],
+      "yaw": -2.356194490192345,
+      "to": "plant_3f",
+      "navigation_point": "stairs",
+      "route_index": 51
+    },
+    "3f_to_2f": {
+      "id": "3f_to_2f",
+      "floor_id": "plant_3f",
+      "position": [0.2, -0.3589635019554288, -0.8],
+      "yaw": 3.141592653589793,
+      "to": "plant_2f",
+      "navigation_point": "stairs_down",
+      "route_index": 8
+    },
+    "3f_to_roof": {
+      "id": "3f_to_roof",
+      "floor_id": "plant_3f",
+      "position": [-4.2, -0.519660505751167, -41.4],
+      "yaw": 0,
+      "to": "plant_rooftop",
+      "navigation_point": "stairs_roof",
+      "route_index": 197
+    },
+    "roof_to_3f": {
+      "id": "roof_to_3f",
+      "floor_id": "plant_rooftop",
+      "position": [-0.2, -0.6102066834765163, -3.0],
+      "yaw": 3.141592653589793,
+      "to": "plant_3f",
+      "navigation_point": "hide_near",
+      "route_index": 11
+    }
+  }
+}

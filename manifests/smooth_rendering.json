@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-11-24",
+  "version": "Optimized Gaussian shading and adaptive rendering",
+  "game_url": "http://127.0.0.1:8765/game/",
+  "active_floor": "plant_2f",
+  "source": ["src/EnvironmentAppearance.js","src/RenderQuality.js","src/AdaptiveRenderBudget.js","src/GpuFrameTimer.js","src/FrameTiming.js","src/FloorManager.js","src/GameApp.js","src/SettingsPanel.js"],
+  "shader": {
+    "method":"Compute HDR/saturation/tint/contrast, practical lighting, corner masks and height haze in the Gaussian vertex stage; pass final RGB to the fragment shader.",
+    "sdk_contract":"Actual bundled SDK has three constant-colour/constant-depth quad output branches. Decline incompatible shaders rather than guessing.",
+    "original_alpha_clipping_depth_and_geometry":true,
+    "atmosphere_parameters_changed":false
+  },
+  "balanced": {"max_splats":2400000,"max_node_splats":600000,"pixel_ratio_cap":1},
+  "adaptive": {
+    "target_fps":"min(saved FPS ceiling,60)",
+    "render_scales":[1,0.9,0.8,0.7,0.6],
+    "detail_scales":[1,0.85,0.72,0.6,0.5],
+    "warmup_seconds":3,
+    "sustained_overload_seconds":1.25,
+    "cooldown_seconds":2,
+    "recovery_seconds":12,
+    "gpu_headroom":"Sustained measured GPU saturation can reduce one tier even near the target FPS. Available GPU timing governs recovery.",
+    "excluded_evidence":["paused","loading","hidden","unfocused","intervals over150ms"],
+    "saved_preferences_modified":false,
+    "sdk_updates":"Only on tier changes, resize, settings and world load; cached identical configurations do no work.",
+    "collision_or_simulation_changed":false
+  },
+  "profiling": {"gpu":"Asynchronous WebGL2 disjoint timer query; maximum three queries, never blocks for results; unsupported contexts fall back to frame intervals.","frame_statistics":["actual FPS","mean interval","95th percentile interval","maximum interval","CPU simulation/SDK/render submission"]},
+  "checks": {
+    "automated":{"passed":203,"failed":0,"report":"reports/smooth-rendering-tests.tap","command":"node --experimental-vm-modules --test tests/*.test.mjs"},
+    "browser":{"passed":10,"failed":0,"javascript_or_shader_errors":0,"report":"reports/smooth-rendering-browser-checks.json"},
+    "measurements":"reports/smooth-rendering-measurements.json",
+    "screenshot":"reports/smooth-rendering-desktop.jpg"
+  },
+  "limitations":"Automatic quality may soften scan detail under sustained load. FPS depends on hardware, view, streaming and browser throttling. The cached previous-build view differed from the optimized spawn, so no controlled speedup multiplier is claimed."
+}

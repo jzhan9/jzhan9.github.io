@@ -1,0 +1,93 @@
+{
+  "checked_date": "2026-11-07",
+  "unit_tests": {
+    "passed": 62,
+    "failed": 0
+  },
+  "quality_comparison": {
+    "floor": "plant_2f",
+    "css_viewport": [
+      1280,
+      720
+    ],
+    "fps_limit": 144,
+    "player": [
+      2.304,
+      -0.525,
+      -1.91
+    ],
+    "camera_yaw": -0.122,
+    "ultra": {
+      "fps": 72.7,
+      "graphics": {
+        "level": 3,
+        "id": "ultra",
+        "label": "Ultra",
+        "maxSplats": 8000000,
+        "maxNodeSplats": 2000000,
+        "pixelRatio": 1.75,
+        "pixelRatioCap": 1.75,
+        "width": 1280,
+        "height": 720,
+        "drawingBufferWidth": 2240,
+        "drawingBufferHeight": 1260,
+        "appliedToWorld": true,
+        "unsupportedWorldMethods": [],
+        "changed": true
+      }
+    },
+    "balanced": {
+      "fps": 143,
+      "graphics": {
+        "level": 1,
+        "id": "balanced",
+        "label": "Balanced",
+        "maxSplats": 2000000,
+        "maxNodeSplats": 500000,
+        "pixelRatio": 1,
+        "pixelRatioCap": 1,
+        "width": 1280,
+        "height": 720,
+        "drawingBufferWidth": 1280,
+        "drawingBufferHeight": 720,
+        "appliedToWorld": true,
+        "unsupportedWorldMethods": [],
+        "changed": true
+      }
+    },
+    "method": "Actual completed render frames sampled over one-second windows at the same stationary scene view. Hardware, viewport and scene dependent; not a guaranteed minimum."
+  },
+  "fps_limit_checks": {
+    "limit_30_actual_range": [
+      29.9,
+      30.1
+    ],
+    "limit_60_rooftop_actual": 59.9,
+    "limit_144_balanced_actual": 143
+  },
+  "native_checks": {
+    "all_sliders_apply_live": "passed",
+    "sensitivity_and_all_custom_bindings_survive_reload": "passed",
+    "old_movement_key_replaced": "passed",
+    "custom_movement_key_moves": "passed",
+    "duplicate_binding_rejected": "passed",
+    "escape_cancels_key_capture": "passed",
+    "custom_cursor_hold_freezes_movement": "passed",
+    "custom_jump_airborne": "passed",
+    "custom_pause_key": "passed",
+    "settings_pauses_play": "passed",
+    "escape_close_resumes_without_repausing": "passed",
+    "settings_keeps_loaded_floor_suspended_until_closed": "passed",
+    "graphics_high_persists_to_third_floor": "passed",
+    "reset_defaults": "passed",
+    "balanced_default_loads_rooftop": "passed",
+    "narrow_500px_dialog_scrolls_all_controls_without_horizontal_overflow": "passed"
+  },
+  "third_floor_high_routes": {
+    "passed": 4,
+    "failed": 0,
+    "evidence": "reports/settings-high-third-floor-routes.json"
+  },
+  "runtime_errors": [],
+  "evidence": "reports/game-settings.jpg"
+}

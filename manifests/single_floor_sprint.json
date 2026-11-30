@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-11-22",
+  "game_url": "http://127.0.0.1:8765/game/",
+  "version": "Distinct sprint, eased turning and cleaner single-floor game",
+  "active_environment": {
+    "config": "config/game.json",
+    "floor": "plant_2f",
+    "label": "Printing floor",
+    "hiding_places": 3,
+    "active_floor_links": 0,
+    "preserved_catalogue": "config/floors.json",
+    "other_scans_preserved": true
+  },
+  "new_man": {
+    "asset": "runtime_assets/animated_characters/new_man/new_man.glb",
+    "sha256": "09d48ea522ecba409de033d45694729853c1f0200ca4aa3781b0b1f4643d488f",
+    "bytes": 32765340,
+    "run_clip": "run",
+    "duration_seconds": 0.6666666667,
+    "full_speed_cadence_seconds": 0.62,
+    "method": "Blender-authored in-place sprint with torso lean, opposing bent-elbow arm pumps and stronger knee/heel action; appended to the prepared GLB.",
+    "idle_walk_and_existing_binary_sections_preserved": true,
+    "roundtrip": "reports/new-man-sprint-roundtrip.json",
+    "turning": {
+      "method": "Shortest-angle, rate-limited exponential visual easing, independent of camera and collision movement",
+      "walk_max_rad_per_s": 7.2,
+      "sprint_max_rad_per_s": 5.8,
+      "frame_rates_checked": [30,60,144],
+      "initial_and_teleport_alignment": "snap while hidden; pause freezes visual turns"
+    }
+  },
+  "scan_cleanup": {
+    "source_data_measurements": "reports/scan-cleanup-sampling.json",
+    "method": "Shape/opacity rejection for clouds, broad translucent smears, streaks, extreme splats and outlying edges, including low-height artifacts",
+    "fine_geometry": "Balanced increased to4M scene/1M node splats at unchanged1x resolution cap; High6M/1.5M, Ultra8M/2M, Performance1M/.25M",
+    "protected": "Thin planar ground, fine opaque edges, recorded route bounds and distant LOD allowance",
+    "source_and_collision_files_modified": false,
+    "comparison_scope": "Before: original Balanced2M budget and cleanup off. After: stronger cleanup and Balanced4M at the same spawn/camera; this shows the combined scene update, not filter-only performance.",
+    "limitation": "Some softness is baked into reconstructed surfaces. Removing every soft Gaussian would erase useful walls/floors; fully crisp missing detail requires replacement geometry or a better scan."
+  },
+  "validation": {
+    "automated": {"passed":122,"failed":0,"report":"reports/single-floor-sprint-tests.tap"},
+    "animated_assets": "reports/animated-character-validation.json",
+    "sdk_walking_routes": {"passed":3,"failed":0,"report":"reports/single-floor-routes.json"},
+    "browser": "reports/single-floor-sprint-browser-checks.json",
+    "browser_checks": {"passed":9,"failed":0,"console_errors":0},
+    "scope": "Single-floor selection, native distinct Run and stamina, return to Idle, recorded gradual turn steps, all three SDK hiding-place routes, catch/interaction/talking, saved graphics preferences and replay alignment"
+  },
+  "evidence": {
+    "game": "reports/single-floor-final.jpg",
+    "sprint_in_game": "reports/new-man-sprint-game.jpg",
+    "sprint_pose": "reports/new-man-sprint-roundtrip-stride.png",
+    "before_cleanup": "reports/single-floor-before-cleanup.jpg",
+    "after_cleanup": "reports/single-floor-after-cleanup.jpg",
+    "win": "reports/single-floor-win.jpg"
+  },
+  "remaining_animation_limits": [
+    "Sprint is a procedurally authored prototype cycle, not motion capture.",
+    "Accepted source walk limb clipping and some foot sliding remain.",
+    "The low jump still uses a held pose; no authored New Man Jump was supplied."
+  ],
+  "publishing_performed": false
+}

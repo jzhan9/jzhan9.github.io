@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-11-22",
+  "game_url": "http://127.0.0.1:8765/game/",
+  "source": ["src/ScanCleanup.js", "src/EnvironmentAppearance.js", "src/SprintStamina.js", "src/PlayerController.js", "src/FloorManager.js", "src/GameApp.js", "game/index.html", "game/game.css"],
+  "scan_cleanup": {
+    "floors": ["plant_2f", "plant_3f", "plant_rooftop"],
+    "method": "Live Gaussian vertex rejection of outlying scan edges, oversized translucent floaters, extreme scales and long thin low-opacity streaks",
+    "protected": "Ground band, all recorded capture positions and all configured spawns, hiding places, route endpoints and arrivals; distant coarse LODs get relaxed scale thresholds",
+    "source_assets_modified": false,
+    "collision_geometry_modified": false,
+    "additional_render_passes": 0,
+    "scope_limit": "Conservative cleanup retains still-useful soft surfaces. It cannot reconstruct missing texture or geometry detail from the supplied scans.",
+    "comparison_url": "http://127.0.0.1:8765/game/?debug=1&cleanup=off&targetFloor=plant_2f",
+    "comparison_screenshots": ["reports/scan-before-2f.jpg", "reports/scan-cleaned-2f.jpg"],
+    "comparison_scope": "Same second-floor pose and lighting, cleanup off/on. These comparison images precede the subsequent HDR capture peak limiter."
+  },
+  "stamina": {
+    "capacity": 100,
+    "drain_per_second": 12.5,
+    "sprint_duration_seconds": 8,
+    "recovery_per_second": 20,
+    "recovery_delay_seconds": 1,
+    "exhaustion_restart_at": 30,
+    "drains_only_when_actually_sprinting": true,
+    "walking_or_standing_recovers": true,
+    "pause_cursor_hold_loading_freeze": true,
+    "floor_changes_preserve_stamina": true,
+    "new_search_refills_stamina": true,
+    "hud": "Lower-left bar, accessible progressbar and Recovering state"
+  },
+  "lighting_preservation": "Retained cold blue horror palette. Hue-preserving HDR peak limiting prevents bright captured patches from overriding the night grade.",
+  "automated_checks": {
+    "command": "node --experimental-vm-modules --test tests/*.test.mjs",
+    "passed": 84,
+    "failed": 0,
+    "new_coverage": [
+      "Eight-second sprint budget at 30, 60 and 144 Hz",
+      "Delayed regeneration, exhaustion threshold and partial final sprint step",
+      "Actual controller speed falls back to walking at zero stamina",
+      "Stationary or blocked input does not drain stamina",
+      "Pause, Alt and streaming freeze; teleport cannot refill; new search resets",
+      "Actual SDK compact and half-float cleanup shader paths retain placement and depth",
+      "All capture trajectories and route endpoints stay inside trim envelopes",
+      "Cleanup comparison bypass and SDK material isolation"
+    ]
+  },
+  "browser_checks": {
+    "final_game_screenshot": "reports/scan-cleanup-and-stamina.jpg",
+    "final_progressbar_percent_after_sprinting": 65,
+    "second_floor_cleanup_materials": 1,
+    "third_floor_cleanup_materials": 1,
+    "rooftop_cleanup_materials": 1,
+    "javascript_or_shader_errors": 0,
+    "native_sprint_drains_bar": {"passed": true, "observed_percent": 82},
+    "native_exhaustion": {"passed": true, "observed_percent": 0, "label": "Recovering", "screenshot": "reports/stamina-exhausted.jpg"},
+    "native_recovery": {"passed": true, "observed_percent": 100, "exhausted": false, "position_unchanged_while_shift_held_standing": true},
+    "rooftop_native_walking": {"passed": true, "grounded": true, "support_ready": true, "collision_error": null},
+    "third_floor_screenshot": "reports/scan-cleaned-3f.jpg",
+    "rooftop_screenshot": "reports/scan-cleaned-rooftop.jpg",
+    "scope": "Second-floor same-pose comparison and sprint/recovery keyboard checks; third-floor starting corridor and rooftop entrance render checks. This does not repeat the earlier complete floor-link walkthrough or benchmark performance."
+  }
+}

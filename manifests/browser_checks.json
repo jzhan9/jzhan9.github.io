@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "checks": [
+    {
+      "asset_id": "plant_2f",
+      "entry_path": "assets/environments/printing_plant/PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/2F_印刷室.lcc2",
+      "checked_date": "2026-11-07",
+      "sdk_version": "0.6.4",
+      "sample": "vendor/lcc-web-sdk/0.6.4/examples/three.html",
+      "origin": "http://127.0.0.1:8765",
+      "sdk_load_callback_succeeded": true,
+      "rendering_verified": true,
+      "visual_evidence": "Browser screenshot showed the printing-room machinery and floor after SDK reached 100% and invoked the success callback.",
+      "gameplay_collision_verified": false,
+      "characters_placed": false
+    }
+  ]
+}

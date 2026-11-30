@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "original_assets_modified": false,
+  "new_man": {
+    "source": "assets/characters/new_man/new_man/0_0 (1).spz",
+    "source_sha256": "ae8ab5f8f2e87daa7d9c843d58648542102456adba176e00f196b8b3f83f3749",
+    "output": "runtime_assets/game_characters/new_man/data/3dgs/0_0.spz",
+    "output_sha256": "bd2f6e752f292dbe2ef247e68ee5c036f860bce098f122515d5689775c5baba2",
+    "output_spz_round_trip_verified": true,
+    "source_unchanged": true,
+    "recipe": {
+      "input_splats": 178567,
+      "retained_splats": 67056,
+      "rejected": {
+        "outside_body": 95872,
+        "ground_outside_shoes": 15567,
+        "large_or_faint": 72
+      },
+      "packed_attributes_preserved_byte_for_byte": true,
+      "body_crop_center_xy": [
+        0.56,
+        1.28
+      ],
+      "right_xy": [
+        -0.8827400713178611,
+        0.4698616461148298
+      ],
+      "back_xy": [
+        0.4698616461148298,
+        0.8827400713178611
+      ],
+      "side_bounds": [
+        -0.64,
+        0.57
+      ],
+      "depth_bounds": [
+        -0.31,
+        0.34
+      ],
+      "z_bounds": [
+        -1.045,
+        0.75
+      ],
+      "minimum_alpha_byte": 4,
+      "maximum_splat_sigma": 0.07,
+      "environment_excluded": true,
+      "cleanup_note": "Geometry crop and foot-region grass rejection. Visual refinement remains possible.",
+      "format_reference": "https://github.com/nianticlabs/spz"
+    },
+    "normalization": {
+      "entry_path": "runtime_assets/game_characters/new_man/meta.lcc2",
+      "model_matrix": [
+        -0.8745654224196862,
+        0,
+        0.46551047399462336,
+        0,
+        0.46551047399462336,
+        0,
+        0.8745654224196862,
+        0,
+        0,
+        0.9907394609536974,
+        0,
+        0,
+        -0.06894404037233008,
+        1.0352453351762267,
+        -1.4494813684009462,
+        1
+      ],
+      "height": 1.75,
+      "forward_axis": "-Z",
+      "native_up_axis": "+Z",
+      "source_bounds": {
+        "min": [
+          0.037343515625,
+          0.886464609375,
+          -1.044931875
+        ],
+        "max": [
+          1.016367421875,
+          1.566172109375,
+          0.721445546875
+        ]
+      },
+      "native_feet_origin": [
+        0.6259930679024579,
+        1.3241719932629443,
+        -1.044921875
+      ],
+      "uniform_scale": 0.9907394609536974,
+      "splats": 67056,
+      "notes": "Standing human isolated from outdoor scan; environment omitted. Static model; whole-body movement only."
+    }
+  },
+  "sakura": {
+    "source": "assets/characters/sakura/sakura/point_cloud/data/3dgs/0_0.sog",
+    "source_sha256": "6aa38564238d8bd37984d6035e743767ce83dfded514e34a60e99753179ad53e",
+    "output": "runtime_assets/game_characters/sakura/data/3dgs/0_0.sog",
+    "output_sha256": "944b236e3405569638cb19b8c6d4fd2ed9a28f971762dc52f928fead0f69c3ce",
+    "source_unchanged": true,
+    "recipe": {
+      "input_splats": 54795,
+      "retained_splats": 41479,
+      "z_minimum": -0.5135,
+      "low_foot_z_maximum": -0.49,
+      "low_foot_x_bounds": [
+        -1.207,
+        -1.155
+      ],
+      "low_foot_y_bounds": [
+        -0.202,
+        -0.145
+      ],
+      "minimum_alpha_byte": 4,
+      "native_foot_xy": [
+        -1.1633189068396868,
+        -0.17724234986407908
+      ],
+      "table_removed": true,
+      "white_pedestal_removed": true,
+      "attribute_pixels_preserved_exactly": true,
+      "lossless_round_trip_verified": true,
+      "pillow_version": "13.0.0",
+      "format_reference": "https://developer.playcanvas.com/user-manual/gaussian-splatting/formats/sog/"
+    },
+    "visual_axis_check_pending": false,
+    "post_crop_visual_check_pending": true,
+    "normalization": {
+      "entry_path": "runtime_assets/game_characters/sakura/meta.lcc2",
+      "model_matrix": [
+        -7.722061977256431,
+        0,
+        0.0,
+        0,
+        0.0,
+        0,
+        7.722061977256431,
+        0,
+        0,
+        7.722061977256431,
+        0,
+        0,
+        -8.983220697930262,
+        3.965306488512995,
+        1.3686764106449867,
+        1
+      ],
+      "height": 1.65,
+      "forward_axis": "-Z",
+      "native_up_axis": "+Z",
+      "source_bounds": {
+        "min": [
+          -1.247268020818463,
+          -0.2666378793156715,
+          -0.5135035823581705
+        ],
+        "max": [
+          -1.0619887657514901,
+          -0.1320883077118132,
+          -0.29983008363986213
+        ]
+      },
+      "native_feet_origin": [
+        -1.1633189068396868,
+        -0.17724234986407908,
+        -0.5135035823581705
+      ],
+      "uniform_scale": 7.722061977256431,
+      "splats": 41479,
+      "notes": "Sakura figure isolated from brown table and white pedestal; Z-up and forward -Z visually confirmed. Static pose includes a staff; height includes the staff tip."
+    }
+  },
+  "animation": "No skeleton or animation clips are supplied; movement is whole-model translation/rotation.",
+  "browser_visual_checks": {
+    "date": "2026-11-07",
+    "new_man": "upright, isolated, feet aligned; slight source scan artifacts remain",
+    "sakura": "upright, table and pedestal removed, feet aligned; staff preserved"
+  }
+}

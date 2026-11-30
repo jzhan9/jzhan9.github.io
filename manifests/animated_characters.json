@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-11-22",
+  "version": "Animated mesh characters integrated into the existing LCC game",
+  "game_url": "http://127.0.0.1:8765/game/",
+  "active_config": "config/characters.json",
+  "legacy_scan_config": "config/character-scans.json",
+  "preparation_notes": "docs/animated-characters.txt",
+  "chase_and_hud_update": "manifests/horror_chase.json",
+  "current_single_floor_sprint": "manifests/single_floor_sprint.json",
+  "current_sakura_reactions": "manifests/sakura_emotions.json",
+  "current_catch_cutscene": "manifests/catch_cutscene.json",
+  "current_chase_and_turning": "manifests/chase_and_turning.json",
+  "current_aisle_repair": "manifests/aisle_repair.json",
+  "current_industrial_atmosphere": "manifests/industrial_atmosphere.json",
+  "assets": {
+    "new_man": {
+      "file": "runtime_assets/animated_characters/new_man/new_man.glb",
+      "sha256": "09d48ea522ecba409de033d45694729853c1f0200ca4aa3781b0b1f4643d488f",
+      "bytes": 32765340,
+      "height_m": 1.75,
+      "joints": 110,
+      "embedded_textures": 17,
+      "extensions": [],
+      "preparation": "manifests/new_man_mesh.json",
+      "clips_used": ["idle", "walk", "run"],
+      "idle": "Constant hands-on-vest standing pose recovered from the source FBX",
+      "sprint_fallback": null,
+      "sprint": "Distinct authored run, torso lean, arm pumps and stronger knee/heel action",
+      "jump_fallback": "Held idle pose while the existing controller performs its low physical hop"
+    },
+    "sakura": {
+      "file": "runtime_assets/animated_characters/sakura/sakura.glb",
+      "sha256": "bd18a89c0dc4fc406567693941a027b372ab0f8e56801ae38a40ad9e7a849711",
+      "bytes": 5467976,
+      "height_m": 1.65,
+      "joints": 88,
+      "embedded_textures": 2,
+      "extensions": [],
+      "preparation": "manifests/sakura_mesh.json",
+      "clips_used": ["idle", "walk", "run", "scared", "shocked"],
+      "additional_clips_retained": ["cycle_talking", "jump_start", "jump_loop", "jump_falling", "jump_end"],
+      "found": "Held shocked face and arms-up pose for a 3.2-second camera push-in; original facial talking remains available"
+    }
+  },
+  "preservation": {
+    "original_replacement_files": 24,
+    "all_unchanged": true,
+    "report": "reports/character-source-preservation.json",
+    "original_character_scans_and_archives_retained": true,
+    "licence_notice_retained_with_derived_sakura": true,
+    "publishing_performed": false
+  },
+  "checks": {
+    "unit_tests": {"passed": 185, "failed": 0, "command": "node --experimental-vm-modules --test tests/*.test.mjs"},
+    "glb_validation": {"passed": 2, "failed": 0, "report": "reports/animated-character-validation.json"},
+    "browser": {
+      "passed": 17,
+      "failed": 0,
+      "report": "reports/animated-character-browser-checks.json",
+      "scope": "Native walk, run, stop, blocked movement, jump and landing, pause, interaction and win, facial talking, replay, settings, and all four floor-loading directions. Floor links start at validated near-stair navigation points and use normal collisions and gate cooldown; the full long corridor was not re-walked in this character update.",
+      "fresh_final_load_console_errors": 0,
+      "earlier_worker_messages": "Accumulated SDK worker errors from two earlier loading attempts are retained in the browser report; final fresh load and all four walked link arrivals succeeded."
+    },
+    "visual": "Blender round-trip renders and live browser checks confirmed textures, moving skeletons, floor contact, cool character lighting, contact shadows and visibility beside the splat scene."
+  },
+  "evidence": {
+    "final_game": "reports/animated-characters-final.jpg",
+    "sakura_talking": "reports/animated-sakura-talking.jpg",
+    "jump": "reports/animated-character-jump.jpg",
+    "third_floor": "reports/animated-characters-third-floor.jpg",
+    "rooftop": "reports/animated-characters-rooftop.jpg"
+  },
+  "remaining_limitations": [
+    "Accepted source arm/leg clipping and mild New Man foot sliding remain.",
+    "New Man has a stationary idle pose, a distinct procedural Run and a held pose for jumping; no authored Jump was supplied.",
+    "Sakura hair uses alpha testing instead of transmission.",
+    "The active game now uses only the printing floor; the previous separate-floor loading system is retained in the catalogue.",
+    "Embedded-browser hover look was tested; external-browser pointer capture was not tested."
+  ]
+}

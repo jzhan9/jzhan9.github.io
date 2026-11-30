@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "method": "Read-only inspection of supplied files; corrected derived runtime copies only.",
+  "original_assets_modified": false,
+  "new_man": {
+    "supplied_root": "assets/characters/new_man/new_man",
+    "supplied_entry": "assets/characters/new_man/new_man/meta.lcc2",
+    "runtime_entry": "runtime_assets/characters/new_man/meta.lcc2",
+    "format": "LCC2 Gaussian splats with SPZ data",
+    "main_splats": 178567,
+    "environment_splats": 8142,
+    "metadata_unchanged": {
+      "source": "assets/characters/new_man/new_man/meta.lcc2",
+      "runtime": "runtime_assets/characters/new_man/meta.lcc2",
+      "source_sha256": "c608596ded856ec36d89dca8464bce71da1aeb9deca79ae57d2afc6b78d7fed7",
+      "runtime_sha256": "c608596ded856ec36d89dca8464bce71da1aeb9deca79ae57d2afc6b78d7fed7",
+      "sha256_equal": true,
+      "bytes": 4698
+    },
+    "supplied_path_problem": "Metadata names data/3dgs/0_0.spz and data/3dgs/env.spz; supplied files are 0_0 (1).spz and env (1).spz at the archive root.",
+    "runtime_alias_copies": [
+      {
+        "source": "assets/characters/new_man/new_man/0_0 (1).spz",
+        "runtime": "runtime_assets/characters/new_man/data/3dgs/0_0.spz",
+        "source_sha256": "ae8ab5f8f2e87daa7d9c843d58648542102456adba176e00f196b8b3f83f3749",
+        "runtime_sha256": "ae8ab5f8f2e87daa7d9c843d58648542102456adba176e00f196b8b3f83f3749",
+        "sha256_equal": true,
+        "bytes": 2779477
+      },
+      {
+        "source": "assets/characters/new_man/new_man/env (1).spz",
+        "runtime": "runtime_assets/characters/new_man/data/3dgs/env.spz",
+        "source_sha256": "3405dd82843f1afb37f27ae480c76b16bfec181f2980a1c40eaf72220269d6ca",
+        "runtime_sha256": "3405dd82843f1afb37f27ae480c76b16bfec181f2980a1c40eaf72220269d6ca",
+        "sha256_equal": true,
+        "bytes": 150060
+      }
+    ],
+    "runtime_references": [
+      {
+        "metadata_reference": "data/3dgs/0_0.spz",
+        "path": "runtime_assets/characters/new_man/data/3dgs/0_0.spz",
+        "exists": true
+      },
+      {
+        "metadata_reference": "data/3dgs/env.spz",
+        "path": "runtime_assets/characters/new_man/data/3dgs/env.spz",
+        "exists": true
+      }
+    ],
+    "bounds": {
+      "min": [
+        -16.989042745361328,
+        -14.333112226257324,
+        -1.8231632573699952
+      ],
+      "max": [
+        14.978581891784668,
+        11.126454816589355,
+        2.9312190873718262
+      ],
+      "size_native_units": [
+        31.967624637145995,
+        25.45956704284668,
+        4.754382344741821
+      ],
+      "caveat": "Full scan bounds; not a reliable character height or gameplay collider."
+    },
+    "orientation": {
+      "supplied_camera_up": [
+        0.11518243405456151,
+        0.19933824900186412,
+        0.9731378470546387
+      ],
+      "inference": "Camera suggests approximately +Z up.",
+      "caveat": "This is camera metadata, not a verified model-to-world transform; visually calibrate before placement."
+    },
+    "provided_skeleton": false,
+    "provided_animation_clips": false,
+    "rig_and_animation_evidence": "All seven supplied files are SPZ, point-cloud PLY, LCC2 JSON, camera JSON, and a JPEG thumbnail; no skeletal mesh or animation asset is supplied.",
+    "background_cropping": {
+      "status": "pending_visual_review",
+      "evidence": "Metadata has explicit environment splats; thumbnail depicts a person outdoors with ground and sky. Main scan bounds extend well beyond human dimensions.",
+      "action": "Inspect avatar isolation and crop unwanted background in a derived copy before gameplay placement. No crop has been performed."
+    },
+    "collision": "No collision asset is supplied in this character archive; plan a separate gameplay collider."
+  },
+  "sakura": {
+    "supplied_root": "assets/characters/sakura/sakura/point_cloud",
+    "runtime_entry": "assets/characters/sakura/sakura/point_cloud/point_cloud.lcc2",
+    "format": "LCC2 Gaussian splats with SOG data",
+    "main_splats": 54795,
+    "references": [
+      {
+        "metadata_reference": "data/3dgs/0_0.sog",
+        "path": "assets/characters/sakura/sakura/point_cloud/data/3dgs/0_0.sog",
+        "exists": true
+      }
+    ],
+    "bounds": {
+      "min": [
+        -1.3069972856140137,
+        -0.3729437453842163,
+        -0.6668054921722412
+      ],
+      "max": [
+        -0.9989941255950928,
+        -0.03132702278137207,
+        -0.29983009265899657
+      ],
+      "size_native_units": [
+        0.3080031600189209,
+        0.34161672260284426,
+        0.3669753995132446
+      ],
+      "caveat": "Full scan bounds; not a reliable character height or gameplay collider."
+    },
+    "orientation": "No camera or verified up-axis transform is supplied; visually calibrate orientation, scale, and offset.",
+    "provided_skeleton": false,
+    "provided_animation_clips": false,
+    "rig_and_animation_evidence": "Only the LCC2 descriptor and its SOG splat data are supplied; no skeletal mesh or animation asset is supplied.",
+    "background_cropping": {
+      "status": "pending_visual_review",
+      "action": "Check visual isolation before gameplay placement; no crop has been performed."
+    },
+    "collision": "No collision asset is supplied in this character archive; use a separate interaction zone."
+  },
+  "gameplay_implications": [
+    "Whole-model translation and rotation are feasible; supplied assets do not provide normal walking limb animation.",
+    "Visual calibration is required because the characters have different native scales, offsets, and potentially different up axes.",
+    "Do not infer collision geometry from rendered splats or use full scan bounds as human-sized collision volumes."
+  ]
+}

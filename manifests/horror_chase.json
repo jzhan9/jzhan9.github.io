@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-11-22",
+  "game_url": "http://127.0.0.1:8765/game/",
+  "changes": {
+    "rings": "Removed New Man's selection ring and Sakura's torus/floor halo. Soft contact shadows and Sakura's body aura remain. Stair access markers are preserved.",
+    "sakura_retreat": {
+      "module": "src/SakuraFlee.js",
+      "speed_m_per_s": 0.7,
+      "player_walk_m_per_s": 2.1,
+      "notice_m": 5,
+      "calm_m": 7,
+      "catch_m": 1.55,
+      "maximum_distance_from_hiding_spot_m": 8,
+      "recorded_route_envelope_m": 2,
+      "animation": "Walk driven by actual travel, Idle when stopped, Talk on successful interaction",
+      "safety": "Centre, leading and side ground probes plus capsule checks. Expanded floor-transition exclusions. Normal movement planning at 20 Hz with smooth interpolation. Pause, free cursor, settings, loading, win and off-floor states freeze movement."
+    },
+    "interface": "Charcoal panels, muted oxblood accents, ivory text, local Georgia serif headings and readable system controls. Consistent HUD, hints, stamina, loading, pause, victory and settings. Responsive portrait layout and reduced-motion support."
+  },
+  "validation": {
+    "unit_tests": {"passed": 111, "failed": 0, "report": "reports/horror-chase-tests.tap"},
+    "browser_report": "reports/horror-chase-browser-checks.json",
+    "browser_checks": {"passed": 13, "failed": 0, "console_errors": 0},
+    "scope": "Live retreat with Walk on all three floors; catch and successful interaction; pause/free cursor; saved settings; replay; native rooftop/third-floor links and preservation of Sakura's location across loads."
+  },
+  "evidence": {
+    "game": "reports/horror-chase-final.jpg",
+    "second_floor": "reports/horror-chase-second-floor.jpg",
+    "third_floor": "reports/horror-chase-third-floor.jpg",
+    "win": "reports/horror-chase-win.jpg",
+    "settings": "reports/horror-settings.jpg"
+  },
+  "limitations": [
+    "This is a local slow retreat, not a building-wide pathfinding chase. Sakura may stop at obstacles or the edge of her safe roaming area.",
+    "She uses the supplied Walk clip for a slow pace; New Man's previously documented animation limitations remain."
+  ],
+  "assets_modified": false,
+  "publishing_performed": false
+}

@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "default_asset": "plant_2f",
+  "assets": [
+    {
+      "id": "plant_2f",
+      "label": "Printing plant - second floor",
+      "role": "environment",
+      "entry_path": "assets/environments/printing_plant/PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/2F_印刷室.lcc2",
+      "format": "LCC2",
+      "splat_format": ".sog",
+      "total_splats_including_lods": 46467425,
+      "bounds_native_units": {
+        "min": [
+          -30.7083611,
+          -27.0860181,
+          -11.956416599999999
+        ],
+        "max": [
+          54.2706475,
+          29.7845025,
+          30.070688699999998
+        ]
+      },
+      "referenced_file_count": 147,
+      "missing_references": [],
+      "dependency_check": "passed",
+      "collision_files_supplied": true,
+      "browser_rendering_verified": true,
+      "gameplay_collision_verified": false
+    },
+    {
+      "id": "plant_3f",
+      "label": "Printing plant - third floor",
+      "role": "environment",
+      "entry_path": "assets/environments/printing_plant/PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/3F_ボイラー室.lcc2",
+      "format": "LCC2",
+      "splat_format": ".sog",
+      "total_splats_including_lods": 29272313,
+      "bounds_native_units": {
+        "min": [
+          -24.1747174,
+          -46.622816500000006,
+          -8.0920796
+        ],
+        "max": [
+          15.960215999999999,
+          3.3502309,
+          8.8919797
+        ]
+      },
+      "referenced_file_count": 114,
+      "missing_references": [],
+      "dependency_check": "passed",
+      "collision_files_supplied": true,
+      "browser_rendering_verified": false,
+      "gameplay_collision_verified": false
+    },
+    {
+      "id": "plant_rooftop",
+      "label": "Printing plant - rooftop",
+      "role": "environment",
+      "entry_path": "assets/environments/printing_plant/PortalCam_東日印刷/屋上/18917663592671152-transform/render2/屋上.lcc2",
+      "format": "LCC2",
+      "splat_format": ".sog",
+      "total_splats_including_lods": 25394511,
+      "bounds_native_units": {
+        "min": [
+          -218.66746,
+          -200.2327981,
+          -32.8939881
+        ],
+        "max": [
+          126.04870840000001,
+          259.2192788,
+          46.4360604
+        ]
+      },
+      "referenced_file_count": 95,
+      "missing_references": [],
+      "dependency_check": "passed",
+      "collision_files_supplied": true,
+      "browser_rendering_verified": false,
+      "gameplay_collision_verified": false
+    },
+    {
+      "id": "street",
+      "label": "Retro street and shop",
+      "role": "environment",
+      "entry_path": "assets/environments/stree/stree/retro street&shop/retro street&shop.lcc2",
+      "format": "LCC2",
+      "splat_format": ".sog",
+      "total_splats_including_lods": 28640070,
+      "bounds_native_units": {
+        "min": [
+          -50.5608811,
+          -30.0429864,
+          -3.7141797
+        ],
+        "max": [
+          26.342670899999998,
+          41.8074822,
+          10.5346389
+        ]
+      },
+      "referenced_file_count": 111,
+      "missing_references": [],
+      "dependency_check": "passed",
+      "collision_files_supplied": true,
+      "browser_rendering_verified": false,
+      "gameplay_collision_verified": false
+    },
+    {
+      "id": "street_variant_1",
+      "label": "Retro street and shop - supplied variant 1",
+      "role": "environment",
+      "entry_path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/retro street&shop.lcc2",
+      "format": "LCC2",
+      "splat_format": ".sog",
+      "total_splats_including_lods": 28129951,
+      "bounds_native_units": {
+        "min": [
+          -50.5608811,
+          -30.0429864,
+          -3.7141797
+        ],
+        "max": [
+          26.342670899999998,
+          41.8074822,
+          10.5346389
+        ]
+      },
+      "referenced_file_count": 111,
+      "missing_references": [],
+      "dependency_check": "passed",
+      "collision_files_supplied": true,
+      "browser_rendering_verified": false,
+      "gameplay_collision_verified": false
+    },
+    {
+      "id": "new_man",
+      "label": "New Man - corrected file paths",
+      "role": "character",
+      "entry_path": "runtime_assets/characters/new_man/meta.lcc2",
+      "format": "LCC2",
+      "splat_format": ".spz",
+      "total_splats_including_lods": 178567,
+      "bounds_native_units": {
+        "min": [
+          -16.989042745361328,
+          -14.333112226257324,
+          -1.8231632573699952
+        ],
+        "max": [
+          14.978581891784668,
+          11.126454816589355,
+          2.9312190873718262
+        ]
+      },
+      "referenced_file_count": 2,
+      "missing_references": [],
+      "dependency_check": "passed",
+      "collision_files_supplied": false,
+      "browser_rendering_verified": false,
+      "gameplay_collision_verified": false,
+      "skeletal_animation_supplied": false,
+      "visual_calibration_required": true
+    },
+    {
+      "id": "sakura",
+      "label": "Sakura",
+      "role": "character",
+      "entry_path": "assets/characters/sakura/sakura/point_cloud/point_cloud.lcc2",
+      "format": "LCC2",
+      "splat_format": ".sog",
+      "total_splats_including_lods": 54795,
+      "bounds_native_units": {
+        "min": [
+          -1.3069972856140137,
+          -0.3729437453842163,
+          -0.6668054921722412
+        ],
+        "max": [
+          -0.9989941255950928,
+          -0.03132702278137207,
+          -0.29983009265899657
+        ]
+      },
+      "referenced_file_count": 1,
+      "missing_references": [],
+      "dependency_check": "passed",
+      "collision_files_supplied": false,
+      "browser_rendering_verified": false,
+      "gameplay_collision_verified": false,
+      "skeletal_animation_supplied": false,
+      "visual_calibration_required": true
+    }
+  ]
+}

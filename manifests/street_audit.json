@@ -1,0 +1,3784 @@
+{
+  "schema_version": 1,
+  "original_trees_modified": false,
+  "source_archive_manifest": "manifests/stree.json",
+  "source_archive_sha256": "0f7a0e4c6c28d4f97d90fb8f3aa58cd568fabf23f3d5b77cbd67ce8364b17a12",
+  "lcc2_exports": [
+    {
+      "entry": "assets/environments/stree/stree/retro street&shop/retro street&shop.lcc2",
+      "entry_sha256": "76fe0fdc7613b89a4ab7ca90355c1f3d404b38c92934e5321656d79f4e4e2636",
+      "guid": "e1f51dddf505844bfda58d59dc5065cf",
+      "total_splats_including_lod": 28640070,
+      "lod_splats": [
+        14576419,
+        7271711,
+        3630611,
+        1811296,
+        902082,
+        447951
+      ],
+      "lod_levels": 6,
+      "format": "LCC2/SOG",
+      "bounds": {
+        "min": [
+          -50.5608811,
+          -30.0429864,
+          -3.7141797
+        ],
+        "max": [
+          26.342670899999998,
+          41.8074822,
+          10.5346389
+        ]
+      },
+      "transform_metadata": {
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "shift": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "epsg": 0
+      },
+      "environment": {
+        "metadata": {
+          "type": "splats",
+          "splatsCount": 3694,
+          "boundingBox": {
+            "min": [
+              -581.5787963867188,
+              -590.6480102539062,
+              -556.710205078125
+            ],
+            "max": [
+              603.26416015625,
+              598.0980834960938,
+              353.2458190917969
+            ]
+          }
+        },
+        "reference": "data/3dgs/env.sog"
+      },
+      "collision": {
+        "status": "supplied_not_gameplay_verified",
+        "mesh_count": 30,
+        "btree_count": 30,
+        "tree_nodes_with_mesh": 30,
+        "tree_nodes_with_bvh": 30
+      },
+      "pose_metadata": {
+        "path": null,
+        "poses_count": null
+      },
+      "validation": {
+        "method": "All descriptor file-array references checked for existence, containment and byte size against archive inventory; all tree file indices checked; collision mesh PLY vertex/face counts checked against metadata.",
+        "referenced_files_count": 111,
+        "tree_nodes": 188,
+        "tree_data_counts": {
+          "env": 1,
+          "3dgs": 187,
+          "mesh": 30,
+          "bvh": 30
+        },
+        "missing": [],
+        "invalid_indices": [],
+        "mismatches": [],
+        "files": [
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 0,
+            "reference": "data/3dgs/0_0.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_0.sog",
+            "exists": true,
+            "bytes": 5480192,
+            "archive_inventory_bytes": 5480192,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 1,
+            "reference": "data/3dgs/0_2_0.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_2_0.sog",
+            "exists": true,
+            "bytes": 6171870,
+            "archive_inventory_bytes": 6171870,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 2,
+            "reference": "data/3dgs/0_3_0.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_3_0.sog",
+            "exists": true,
+            "bytes": 4859624,
+            "archive_inventory_bytes": 4859624,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 3,
+            "reference": "data/3dgs/0_13_0_0.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_13_0_0.sog",
+            "exists": true,
+            "bytes": 6727976,
+            "archive_inventory_bytes": 6727976,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 4,
+            "reference": "data/3dgs/0_3_0_0.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_3_0_0.sog",
+            "exists": true,
+            "bytes": 6854225,
+            "archive_inventory_bytes": 6854225,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 5,
+            "reference": "data/3dgs/0_8_0_0.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_8_0_0.sog",
+            "exists": true,
+            "bytes": 6978598,
+            "archive_inventory_bytes": 6978598,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 6,
+            "reference": "data/3dgs/0_9_0_0.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_9_0_0.sog",
+            "exists": true,
+            "bytes": 1489026,
+            "archive_inventory_bytes": 1489026,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 7,
+            "reference": "data/3dgs/0_11_0_0_0.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_11_0_0_0.sog",
+            "exists": true,
+            "bytes": 6560294,
+            "archive_inventory_bytes": 6560294,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 8,
+            "reference": "data/3dgs/0_13_0_0_0.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_13_0_0_0.sog",
+            "exists": true,
+            "bytes": 6213607,
+            "archive_inventory_bytes": 6213607,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 9,
+            "reference": "data/3dgs/0_1_0_0_0.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_1_0_0_0.sog",
+            "exists": true,
+            "bytes": 7920480,
+            "archive_inventory_bytes": 7920480,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 10,
+            "reference": "data/3dgs/0_4_0_0_0.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_4_0_0_0.sog",
+            "exists": true,
+            "bytes": 7280882,
+            "archive_inventory_bytes": 7280882,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 11,
+            "reference": "data/3dgs/0_6_0_0_1.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_6_0_0_1.sog",
+            "exists": true,
+            "bytes": 7134433,
+            "archive_inventory_bytes": 7134433,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 12,
+            "reference": "data/3dgs/0_9_0_0_0.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_9_0_0_0.sog",
+            "exists": true,
+            "bytes": 7346456,
+            "archive_inventory_bytes": 7346456,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 13,
+            "reference": "data/3dgs/0_9_0_0_1.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_9_0_0_1.sog",
+            "exists": true,
+            "bytes": 1494761,
+            "archive_inventory_bytes": 1494761,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 14,
+            "reference": "data/3dgs/0_10_0_0_0_0.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_10_0_0_0_0.sog",
+            "exists": true,
+            "bytes": 7462839,
+            "archive_inventory_bytes": 7462839,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 15,
+            "reference": "data/3dgs/0_11_0_0_1_0.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_11_0_0_1_0.sog",
+            "exists": true,
+            "bytes": 8252488,
+            "archive_inventory_bytes": 8252488,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 16,
+            "reference": "data/3dgs/0_13_0_0_0_0.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_13_0_0_0_0.sog",
+            "exists": true,
+            "bytes": 7086998,
+            "archive_inventory_bytes": 7086998,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 17,
+            "reference": "data/3dgs/0_14_0_0_1_0.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_14_0_0_1_0.sog",
+            "exists": true,
+            "bytes": 6359902,
+            "archive_inventory_bytes": 6359902,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 18,
+            "reference": "data/3dgs/0_15_0_0_1_0.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_15_0_0_1_0.sog",
+            "exists": true,
+            "bytes": 7136403,
+            "archive_inventory_bytes": 7136403,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 19,
+            "reference": "data/3dgs/0_2_0_0_0_0.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_2_0_0_0_0.sog",
+            "exists": true,
+            "bytes": 7100916,
+            "archive_inventory_bytes": 7100916,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 20,
+            "reference": "data/3dgs/0_3_0_0_0_1.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_3_0_0_0_1.sog",
+            "exists": true,
+            "bytes": 6376847,
+            "archive_inventory_bytes": 6376847,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 21,
+            "reference": "data/3dgs/0_4_0_0_1_0.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_4_0_0_1_0.sog",
+            "exists": true,
+            "bytes": 8705938,
+            "archive_inventory_bytes": 8705938,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 22,
+            "reference": "data/3dgs/0_6_0_0_0_0.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_6_0_0_0_0.sog",
+            "exists": true,
+            "bytes": 7104027,
+            "archive_inventory_bytes": 7104027,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 23,
+            "reference": "data/3dgs/0_7_0_0_0_1.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_7_0_0_0_1.sog",
+            "exists": true,
+            "bytes": 7613770,
+            "archive_inventory_bytes": 7613770,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 24,
+            "reference": "data/3dgs/0_8_0_0_1_0.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_8_0_0_1_0.sog",
+            "exists": true,
+            "bytes": 8950376,
+            "archive_inventory_bytes": 8950376,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 25,
+            "reference": "data/3dgs/0_9_0_0_0_0.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_9_0_0_0_0.sog",
+            "exists": true,
+            "bytes": 5963410,
+            "archive_inventory_bytes": 5963410,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 26,
+            "reference": "data/3dgs/0_0_0_0_1_0_0.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_0_0_0_1_0_0.sog",
+            "exists": true,
+            "bytes": 6626965,
+            "archive_inventory_bytes": 6626965,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 27,
+            "reference": "data/3dgs/0_10_0_0_0_0_1.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_10_0_0_0_0_1.sog",
+            "exists": true,
+            "bytes": 7392089,
+            "archive_inventory_bytes": 7392089,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 28,
+            "reference": "data/3dgs/0_11_0_0_0_0_0.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_11_0_0_0_0_0.sog",
+            "exists": true,
+            "bytes": 7455845,
+            "archive_inventory_bytes": 7455845,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 29,
+            "reference": "data/3dgs/0_11_0_0_1_0_1.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_11_0_0_1_0_1.sog",
+            "exists": true,
+            "bytes": 6239511,
+            "archive_inventory_bytes": 6239511,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 30,
+            "reference": "data/3dgs/0_12_0_0_0_0_1.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_12_0_0_0_0_1.sog",
+            "exists": true,
+            "bytes": 7088953,
+            "archive_inventory_bytes": 7088953,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 31,
+            "reference": "data/3dgs/0_13_0_0_0_0_0.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_13_0_0_0_0_0.sog",
+            "exists": true,
+            "bytes": 7369036,
+            "archive_inventory_bytes": 7369036,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 32,
+            "reference": "data/3dgs/0_14_0_0_0_0_1.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_14_0_0_0_0_1.sog",
+            "exists": true,
+            "bytes": 6808953,
+            "archive_inventory_bytes": 6808953,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 33,
+            "reference": "data/3dgs/0_14_0_0_1_0_1.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_14_0_0_1_0_1.sog",
+            "exists": true,
+            "bytes": 7129544,
+            "archive_inventory_bytes": 7129544,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 34,
+            "reference": "data/3dgs/0_15_0_0_0_0_0.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_15_0_0_0_0_0.sog",
+            "exists": true,
+            "bytes": 6991878,
+            "archive_inventory_bytes": 6991878,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 35,
+            "reference": "data/3dgs/0_15_0_0_1_0_1.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_15_0_0_1_0_1.sog",
+            "exists": true,
+            "bytes": 7461123,
+            "archive_inventory_bytes": 7461123,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 36,
+            "reference": "data/3dgs/0_1_0_0_0_1_1.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_1_0_0_0_1_1.sog",
+            "exists": true,
+            "bytes": 7640624,
+            "archive_inventory_bytes": 7640624,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 37,
+            "reference": "data/3dgs/0_2_0_0_1_0_0.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_2_0_0_1_0_0.sog",
+            "exists": true,
+            "bytes": 7705844,
+            "archive_inventory_bytes": 7705844,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 38,
+            "reference": "data/3dgs/0_3_0_0_0_0_1.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_3_0_0_0_0_1.sog",
+            "exists": true,
+            "bytes": 7923425,
+            "archive_inventory_bytes": 7923425,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 39,
+            "reference": "data/3dgs/0_3_0_0_1_0_0.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_3_0_0_1_0_0.sog",
+            "exists": true,
+            "bytes": 6642764,
+            "archive_inventory_bytes": 6642764,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 40,
+            "reference": "data/3dgs/0_4_0_0_0_0_0.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_4_0_0_0_0_0.sog",
+            "exists": true,
+            "bytes": 7512284,
+            "archive_inventory_bytes": 7512284,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 41,
+            "reference": "data/3dgs/0_4_0_0_1_0_1.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_4_0_0_1_0_1.sog",
+            "exists": true,
+            "bytes": 9199656,
+            "archive_inventory_bytes": 9199656,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 42,
+            "reference": "data/3dgs/0_5_0_0_1_0_0.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_5_0_0_1_0_0.sog",
+            "exists": true,
+            "bytes": 7131791,
+            "archive_inventory_bytes": 7131791,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 43,
+            "reference": "data/3dgs/0_6_0_0_0_0_0.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_6_0_0_0_0_0.sog",
+            "exists": true,
+            "bytes": 7370421,
+            "archive_inventory_bytes": 7370421,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 44,
+            "reference": "data/3dgs/0_6_0_0_1_0_1.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_6_0_0_1_0_1.sog",
+            "exists": true,
+            "bytes": 7808304,
+            "archive_inventory_bytes": 7808304,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 45,
+            "reference": "data/3dgs/0_7_0_0_1_0_0.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_7_0_0_1_0_0.sog",
+            "exists": true,
+            "bytes": 8226653,
+            "archive_inventory_bytes": 8226653,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 46,
+            "reference": "data/3dgs/0_8_0_0_0_0_0.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_8_0_0_0_0_0.sog",
+            "exists": true,
+            "bytes": 5930810,
+            "archive_inventory_bytes": 5930810,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 47,
+            "reference": "data/3dgs/0_8_0_0_1_0_1.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_8_0_0_1_0_1.sog",
+            "exists": true,
+            "bytes": 8239134,
+            "archive_inventory_bytes": 8239134,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 48,
+            "reference": "data/3dgs/0_9_0_0_1_0_0.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_9_0_0_1_0_0.sog",
+            "exists": true,
+            "bytes": 8534961,
+            "archive_inventory_bytes": 8534961,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 49,
+            "reference": "data/3dgs/0_9_0_0_1_0_1.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/0_9_0_0_1_0_1.sog",
+            "exists": true,
+            "bytes": 2850431,
+            "archive_inventory_bytes": 2850431,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 50,
+            "reference": "data/3dgs/env.sog",
+            "path": "assets/environments/stree/stree/retro street&shop/data/3dgs/env.sog",
+            "exists": true,
+            "bytes": 59166,
+            "archive_inventory_bytes": 59166,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 0,
+            "reference": "data/mesh/0_0_0_0_0.ply",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_0_0_0_0.ply",
+            "exists": true,
+            "bytes": 154457,
+            "archive_inventory_bytes": 154457,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 1,
+            "reference": "data/mesh/0_0_0_0_1.ply",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_0_0_0_1.ply",
+            "exists": true,
+            "bytes": 191508,
+            "archive_inventory_bytes": 191508,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 2,
+            "reference": "data/mesh/0_10_0_0_0.ply",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_10_0_0_0.ply",
+            "exists": true,
+            "bytes": 223145,
+            "archive_inventory_bytes": 223145,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 3,
+            "reference": "data/mesh/0_10_0_0_1.ply",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_10_0_0_1.ply",
+            "exists": true,
+            "bytes": 227894,
+            "archive_inventory_bytes": 227894,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 4,
+            "reference": "data/mesh/0_11_0_0_0.ply",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_11_0_0_0.ply",
+            "exists": true,
+            "bytes": 176100,
+            "archive_inventory_bytes": 176100,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 5,
+            "reference": "data/mesh/0_11_0_0_1.ply",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_11_0_0_1.ply",
+            "exists": true,
+            "bytes": 224758,
+            "archive_inventory_bytes": 224758,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 6,
+            "reference": "data/mesh/0_12_0_0_0.ply",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_12_0_0_0.ply",
+            "exists": true,
+            "bytes": 40159,
+            "archive_inventory_bytes": 40159,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 7,
+            "reference": "data/mesh/0_12_0_0_1.ply",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_12_0_0_1.ply",
+            "exists": true,
+            "bytes": 92593,
+            "archive_inventory_bytes": 92593,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 8,
+            "reference": "data/mesh/0_13_0_0_0.ply",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_13_0_0_0.ply",
+            "exists": true,
+            "bytes": 103586,
+            "archive_inventory_bytes": 103586,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 9,
+            "reference": "data/mesh/0_14_0_0_0.ply",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_14_0_0_0.ply",
+            "exists": true,
+            "bytes": 305981,
+            "archive_inventory_bytes": 305981,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 10,
+            "reference": "data/mesh/0_14_0_0_1.ply",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_14_0_0_1.ply",
+            "exists": true,
+            "bytes": 191093,
+            "archive_inventory_bytes": 191093,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 11,
+            "reference": "data/mesh/0_15_0_0_0.ply",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_15_0_0_0.ply",
+            "exists": true,
+            "bytes": 119593,
+            "archive_inventory_bytes": 119593,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 12,
+            "reference": "data/mesh/0_15_0_0_1.ply",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_15_0_0_1.ply",
+            "exists": true,
+            "bytes": 84865,
+            "archive_inventory_bytes": 84865,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 13,
+            "reference": "data/mesh/0_1_0_0_0.ply",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_1_0_0_0.ply",
+            "exists": true,
+            "bytes": 576800,
+            "archive_inventory_bytes": 576800,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 14,
+            "reference": "data/mesh/0_2_0_0_0.ply",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_2_0_0_0.ply",
+            "exists": true,
+            "bytes": 123790,
+            "archive_inventory_bytes": 123790,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 15,
+            "reference": "data/mesh/0_2_0_0_1.ply",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_2_0_0_1.ply",
+            "exists": true,
+            "bytes": 134423,
+            "archive_inventory_bytes": 134423,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 16,
+            "reference": "data/mesh/0_3_0_0_0.ply",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_3_0_0_0.ply",
+            "exists": true,
+            "bytes": 1011663,
+            "archive_inventory_bytes": 1011663,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 17,
+            "reference": "data/mesh/0_3_0_0_1.ply",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_3_0_0_1.ply",
+            "exists": true,
+            "bytes": 143555,
+            "archive_inventory_bytes": 143555,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 18,
+            "reference": "data/mesh/0_4_0_0_0.ply",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_4_0_0_0.ply",
+            "exists": true,
+            "bytes": 283391,
+            "archive_inventory_bytes": 283391,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 19,
+            "reference": "data/mesh/0_4_0_0_1.ply",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_4_0_0_1.ply",
+            "exists": true,
+            "bytes": 153003,
+            "archive_inventory_bytes": 153003,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 20,
+            "reference": "data/mesh/0_5_0_0_0.ply",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_5_0_0_0.ply",
+            "exists": true,
+            "bytes": 100382,
+            "archive_inventory_bytes": 100382,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 21,
+            "reference": "data/mesh/0_5_0_0_1.ply",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_5_0_0_1.ply",
+            "exists": true,
+            "bytes": 98845,
+            "archive_inventory_bytes": 98845,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 22,
+            "reference": "data/mesh/0_6_0_0_0.ply",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_6_0_0_0.ply",
+            "exists": true,
+            "bytes": 49369,
+            "archive_inventory_bytes": 49369,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 23,
+            "reference": "data/mesh/0_6_0_0_1.ply",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_6_0_0_1.ply",
+            "exists": true,
+            "bytes": 129462,
+            "archive_inventory_bytes": 129462,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 24,
+            "reference": "data/mesh/0_7_0_0_0.ply",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_7_0_0_0.ply",
+            "exists": true,
+            "bytes": 97866,
+            "archive_inventory_bytes": 97866,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 25,
+            "reference": "data/mesh/0_7_0_0_1.ply",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_7_0_0_1.ply",
+            "exists": true,
+            "bytes": 100827,
+            "archive_inventory_bytes": 100827,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 26,
+            "reference": "data/mesh/0_8_0_0_0.ply",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_8_0_0_0.ply",
+            "exists": true,
+            "bytes": 142398,
+            "archive_inventory_bytes": 142398,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 27,
+            "reference": "data/mesh/0_8_0_0_1.ply",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_8_0_0_1.ply",
+            "exists": true,
+            "bytes": 147027,
+            "archive_inventory_bytes": 147027,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 28,
+            "reference": "data/mesh/0_9_0_0_0.ply",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_9_0_0_0.ply",
+            "exists": true,
+            "bytes": 97435,
+            "archive_inventory_bytes": 97435,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 29,
+            "reference": "data/mesh/0_9_0_0_1.ply",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_9_0_0_1.ply",
+            "exists": true,
+            "bytes": 109962,
+            "archive_inventory_bytes": 109962,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 0,
+            "reference": "data/mesh/0_0_0_0_0.btree",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_0_0_0_0.btree",
+            "exists": true,
+            "bytes": 31072,
+            "archive_inventory_bytes": 31072,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 1,
+            "reference": "data/mesh/0_0_0_0_1.btree",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_0_0_0_1.btree",
+            "exists": true,
+            "bytes": 36384,
+            "archive_inventory_bytes": 36384,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 2,
+            "reference": "data/mesh/0_10_0_0_0.btree",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_10_0_0_0.btree",
+            "exists": true,
+            "bytes": 45280,
+            "archive_inventory_bytes": 45280,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 3,
+            "reference": "data/mesh/0_10_0_0_1.btree",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_10_0_0_1.btree",
+            "exists": true,
+            "bytes": 45792,
+            "archive_inventory_bytes": 45792,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 4,
+            "reference": "data/mesh/0_11_0_0_0.btree",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_11_0_0_0.btree",
+            "exists": true,
+            "bytes": 40096,
+            "archive_inventory_bytes": 40096,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 5,
+            "reference": "data/mesh/0_11_0_0_1.btree",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_11_0_0_1.btree",
+            "exists": true,
+            "bytes": 49632,
+            "archive_inventory_bytes": 49632,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 6,
+            "reference": "data/mesh/0_12_0_0_0.btree",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_12_0_0_0.btree",
+            "exists": true,
+            "bytes": 7136,
+            "archive_inventory_bytes": 7136,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 7,
+            "reference": "data/mesh/0_12_0_0_1.btree",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_12_0_0_1.btree",
+            "exists": true,
+            "bytes": 18016,
+            "archive_inventory_bytes": 18016,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 8,
+            "reference": "data/mesh/0_13_0_0_0.btree",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_13_0_0_0.btree",
+            "exists": true,
+            "bytes": 22688,
+            "archive_inventory_bytes": 22688,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 9,
+            "reference": "data/mesh/0_14_0_0_0.btree",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_14_0_0_0.btree",
+            "exists": true,
+            "bytes": 70816,
+            "archive_inventory_bytes": 70816,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 10,
+            "reference": "data/mesh/0_14_0_0_1.btree",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_14_0_0_1.btree",
+            "exists": true,
+            "bytes": 39456,
+            "archive_inventory_bytes": 39456,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 11,
+            "reference": "data/mesh/0_15_0_0_0.btree",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_15_0_0_0.btree",
+            "exists": true,
+            "bytes": 21088,
+            "archive_inventory_bytes": 21088,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 12,
+            "reference": "data/mesh/0_15_0_0_1.btree",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_15_0_0_1.btree",
+            "exists": true,
+            "bytes": 13920,
+            "archive_inventory_bytes": 13920,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 13,
+            "reference": "data/mesh/0_1_0_0_0.btree",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_1_0_0_0.btree",
+            "exists": true,
+            "bytes": 128224,
+            "archive_inventory_bytes": 128224,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 14,
+            "reference": "data/mesh/0_2_0_0_0.btree",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_2_0_0_0.btree",
+            "exists": true,
+            "bytes": 25504,
+            "archive_inventory_bytes": 25504,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 15,
+            "reference": "data/mesh/0_2_0_0_1.btree",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_2_0_0_1.btree",
+            "exists": true,
+            "bytes": 27296,
+            "archive_inventory_bytes": 27296,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 16,
+            "reference": "data/mesh/0_3_0_0_0.btree",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_3_0_0_0.btree",
+            "exists": true,
+            "bytes": 223136,
+            "archive_inventory_bytes": 223136,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 17,
+            "reference": "data/mesh/0_3_0_0_1.btree",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_3_0_0_1.btree",
+            "exists": true,
+            "bytes": 25696,
+            "archive_inventory_bytes": 25696,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 18,
+            "reference": "data/mesh/0_4_0_0_0.btree",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_4_0_0_0.btree",
+            "exists": true,
+            "bytes": 57824,
+            "archive_inventory_bytes": 57824,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 19,
+            "reference": "data/mesh/0_4_0_0_1.btree",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_4_0_0_1.btree",
+            "exists": true,
+            "bytes": 30048,
+            "archive_inventory_bytes": 30048,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 20,
+            "reference": "data/mesh/0_5_0_0_0.btree",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_5_0_0_0.btree",
+            "exists": true,
+            "bytes": 17376,
+            "archive_inventory_bytes": 17376,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 21,
+            "reference": "data/mesh/0_5_0_0_1.btree",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_5_0_0_1.btree",
+            "exists": true,
+            "bytes": 16288,
+            "archive_inventory_bytes": 16288,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 22,
+            "reference": "data/mesh/0_6_0_0_0.btree",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_6_0_0_0.btree",
+            "exists": true,
+            "bytes": 9184,
+            "archive_inventory_bytes": 9184,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 23,
+            "reference": "data/mesh/0_6_0_0_1.btree",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_6_0_0_1.btree",
+            "exists": true,
+            "bytes": 26976,
+            "archive_inventory_bytes": 26976,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 24,
+            "reference": "data/mesh/0_7_0_0_0.btree",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_7_0_0_0.btree",
+            "exists": true,
+            "bytes": 15968,
+            "archive_inventory_bytes": 15968,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 25,
+            "reference": "data/mesh/0_7_0_0_1.btree",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_7_0_0_1.btree",
+            "exists": true,
+            "bytes": 18848,
+            "archive_inventory_bytes": 18848,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 26,
+            "reference": "data/mesh/0_8_0_0_0.btree",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_8_0_0_0.btree",
+            "exists": true,
+            "bytes": 30816,
+            "archive_inventory_bytes": 30816,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 27,
+            "reference": "data/mesh/0_8_0_0_1.btree",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_8_0_0_1.btree",
+            "exists": true,
+            "bytes": 28896,
+            "archive_inventory_bytes": 28896,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 28,
+            "reference": "data/mesh/0_9_0_0_0.btree",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_9_0_0_0.btree",
+            "exists": true,
+            "bytes": 19104,
+            "archive_inventory_bytes": 19104,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 29,
+            "reference": "data/mesh/0_9_0_0_1.btree",
+            "path": "assets/environments/stree/stree/retro street&shop/data/mesh/0_9_0_0_1.btree",
+            "exists": true,
+            "bytes": 22240,
+            "archive_inventory_bytes": 22240,
+            "size_matches_archive_inventory": true
+          }
+        ],
+        "complete": true
+      }
+    },
+    {
+      "entry": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/retro street&shop.lcc2",
+      "entry_sha256": "eadc9eb618ae2f31bb199d43377f5b8325810bb666dd3690cb880d4d62dec9cb",
+      "guid": "e1f51dddf505844bfda58d59dc5065cf",
+      "total_splats_including_lod": 28129951,
+      "lod_splats": [
+        14314253,
+        7141149,
+        3566799,
+        1780189,
+        887028,
+        440533
+      ],
+      "lod_levels": 6,
+      "format": "LCC2/SOG",
+      "bounds": {
+        "min": [
+          -50.5608811,
+          -30.0429864,
+          -3.7141797
+        ],
+        "max": [
+          26.342670899999998,
+          41.8074822,
+          10.5346389
+        ]
+      },
+      "transform_metadata": {
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "shift": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "epsg": 0
+      },
+      "environment": {
+        "metadata": {
+          "type": "splats",
+          "splatsCount": 3694,
+          "boundingBox": {
+            "min": [
+              -581.5787963867188,
+              -590.6480102539062,
+              -556.710205078125
+            ],
+            "max": [
+              603.26416015625,
+              598.0980834960938,
+              353.2458190917969
+            ]
+          }
+        },
+        "reference": "data/3dgs/env.sog"
+      },
+      "collision": {
+        "status": "supplied_not_gameplay_verified",
+        "mesh_count": 30,
+        "btree_count": 30,
+        "tree_nodes_with_mesh": 30,
+        "tree_nodes_with_bvh": 30
+      },
+      "pose_metadata": {
+        "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/info/poses.json",
+        "poses_count": 17237
+      },
+      "validation": {
+        "method": "All descriptor file-array references checked for existence, containment and byte size against archive inventory; all tree file indices checked; collision mesh PLY vertex/face counts checked against metadata.",
+        "referenced_files_count": 111,
+        "tree_nodes": 181,
+        "tree_data_counts": {
+          "env": 1,
+          "3dgs": 180,
+          "mesh": 30,
+          "bvh": 30
+        },
+        "missing": [],
+        "invalid_indices": [],
+        "mismatches": [],
+        "files": [
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 0,
+            "reference": "data/3dgs/0_0.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_0.sog",
+            "exists": true,
+            "bytes": 5454708,
+            "archive_inventory_bytes": 5454708,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 1,
+            "reference": "data/3dgs/0_3_0.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_3_0.sog",
+            "exists": true,
+            "bytes": 6795414,
+            "archive_inventory_bytes": 6795414,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 2,
+            "reference": "data/3dgs/0_4_0.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_4_0.sog",
+            "exists": true,
+            "bytes": 4130045,
+            "archive_inventory_bytes": 4130045,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 3,
+            "reference": "data/3dgs/0_13_0_0.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_13_0_0.sog",
+            "exists": true,
+            "bytes": 7044457,
+            "archive_inventory_bytes": 7044457,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 4,
+            "reference": "data/3dgs/0_3_0_0.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_3_0_0.sog",
+            "exists": true,
+            "bytes": 6703409,
+            "archive_inventory_bytes": 6703409,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 5,
+            "reference": "data/3dgs/0_8_0_0.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_8_0_0.sog",
+            "exists": true,
+            "bytes": 6735777,
+            "archive_inventory_bytes": 6735777,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 6,
+            "reference": "data/3dgs/0_9_0_0.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_9_0_0.sog",
+            "exists": true,
+            "bytes": 1494129,
+            "archive_inventory_bytes": 1494129,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 7,
+            "reference": "data/3dgs/0_11_0_0_0.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_11_0_0_0.sog",
+            "exists": true,
+            "bytes": 6900842,
+            "archive_inventory_bytes": 6900842,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 8,
+            "reference": "data/3dgs/0_13_0_0_1.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_13_0_0_1.sog",
+            "exists": true,
+            "bytes": 7251642,
+            "archive_inventory_bytes": 7251642,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 9,
+            "reference": "data/3dgs/0_1_0_0_0.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_1_0_0_0.sog",
+            "exists": true,
+            "bytes": 7883787,
+            "archive_inventory_bytes": 7883787,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 10,
+            "reference": "data/3dgs/0_4_0_0_0.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_4_0_0_0.sog",
+            "exists": true,
+            "bytes": 6764114,
+            "archive_inventory_bytes": 6764114,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 11,
+            "reference": "data/3dgs/0_6_0_0_1.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_6_0_0_1.sog",
+            "exists": true,
+            "bytes": 6689802,
+            "archive_inventory_bytes": 6689802,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 12,
+            "reference": "data/3dgs/0_9_0_0_0.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_9_0_0_0.sog",
+            "exists": true,
+            "bytes": 6442030,
+            "archive_inventory_bytes": 6442030,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 13,
+            "reference": "data/3dgs/0_9_0_0_1.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_9_0_0_1.sog",
+            "exists": true,
+            "bytes": 1528124,
+            "archive_inventory_bytes": 1528124,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 14,
+            "reference": "data/3dgs/0_10_0_0_0_0.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_10_0_0_0_0.sog",
+            "exists": true,
+            "bytes": 7697959,
+            "archive_inventory_bytes": 7697959,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 15,
+            "reference": "data/3dgs/0_11_0_0_1_0.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_11_0_0_1_0.sog",
+            "exists": true,
+            "bytes": 7872362,
+            "archive_inventory_bytes": 7872362,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 16,
+            "reference": "data/3dgs/0_12_0_0_1_0.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_12_0_0_1_0.sog",
+            "exists": true,
+            "bytes": 7344865,
+            "archive_inventory_bytes": 7344865,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 17,
+            "reference": "data/3dgs/0_14_0_0_0_0.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_14_0_0_0_0.sog",
+            "exists": true,
+            "bytes": 8576667,
+            "archive_inventory_bytes": 8576667,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 18,
+            "reference": "data/3dgs/0_15_0_0_1_0.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_15_0_0_1_0.sog",
+            "exists": true,
+            "bytes": 8734187,
+            "archive_inventory_bytes": 8734187,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 19,
+            "reference": "data/3dgs/0_2_0_0_0_0.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_2_0_0_0_0.sog",
+            "exists": true,
+            "bytes": 6965531,
+            "archive_inventory_bytes": 6965531,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 20,
+            "reference": "data/3dgs/0_3_0_0_1_0.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_3_0_0_1_0.sog",
+            "exists": true,
+            "bytes": 7311148,
+            "archive_inventory_bytes": 7311148,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 21,
+            "reference": "data/3dgs/0_4_0_0_1_0.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_4_0_0_1_0.sog",
+            "exists": true,
+            "bytes": 6464210,
+            "archive_inventory_bytes": 6464210,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 22,
+            "reference": "data/3dgs/0_6_0_0_0_0.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_6_0_0_0_0.sog",
+            "exists": true,
+            "bytes": 8251674,
+            "archive_inventory_bytes": 8251674,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 23,
+            "reference": "data/3dgs/0_7_0_0_0_1.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_7_0_0_0_1.sog",
+            "exists": true,
+            "bytes": 6280122,
+            "archive_inventory_bytes": 6280122,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 24,
+            "reference": "data/3dgs/0_9_0_0_0_0.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_9_0_0_0_0.sog",
+            "exists": true,
+            "bytes": 9156230,
+            "archive_inventory_bytes": 9156230,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 25,
+            "reference": "data/3dgs/0_9_0_0_1_0.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_9_0_0_1_0.sog",
+            "exists": true,
+            "bytes": 3053631,
+            "archive_inventory_bytes": 3053631,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 26,
+            "reference": "data/3dgs/0_0_0_0_1_0_0.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_0_0_0_1_0_0.sog",
+            "exists": true,
+            "bytes": 6689166,
+            "archive_inventory_bytes": 6689166,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 27,
+            "reference": "data/3dgs/0_10_0_0_0_0_1.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_10_0_0_0_0_1.sog",
+            "exists": true,
+            "bytes": 7234942,
+            "archive_inventory_bytes": 7234942,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 28,
+            "reference": "data/3dgs/0_11_0_0_0_0_0.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_11_0_0_0_0_0.sog",
+            "exists": true,
+            "bytes": 7725546,
+            "archive_inventory_bytes": 7725546,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 29,
+            "reference": "data/3dgs/0_11_0_0_0_1_1.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_11_0_0_0_1_1.sog",
+            "exists": true,
+            "bytes": 7363989,
+            "archive_inventory_bytes": 7363989,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 30,
+            "reference": "data/3dgs/0_11_0_0_1_1_0.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_11_0_0_1_1_0.sog",
+            "exists": true,
+            "bytes": 7119418,
+            "archive_inventory_bytes": 7119418,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 31,
+            "reference": "data/3dgs/0_12_0_0_0_0_1.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_12_0_0_0_0_1.sog",
+            "exists": true,
+            "bytes": 6377396,
+            "archive_inventory_bytes": 6377396,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 32,
+            "reference": "data/3dgs/0_13_0_0_0_0_0.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_13_0_0_0_0_0.sog",
+            "exists": true,
+            "bytes": 7602987,
+            "archive_inventory_bytes": 7602987,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 33,
+            "reference": "data/3dgs/0_13_0_0_1_0_1.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_13_0_0_1_0_1.sog",
+            "exists": true,
+            "bytes": 8133911,
+            "archive_inventory_bytes": 8133911,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 34,
+            "reference": "data/3dgs/0_14_0_0_0_0_1.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_14_0_0_0_0_1.sog",
+            "exists": true,
+            "bytes": 7018836,
+            "archive_inventory_bytes": 7018836,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 35,
+            "reference": "data/3dgs/0_14_0_0_1_1_1.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_14_0_0_1_1_1.sog",
+            "exists": true,
+            "bytes": 7718329,
+            "archive_inventory_bytes": 7718329,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 36,
+            "reference": "data/3dgs/0_15_0_0_1_0_0.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_15_0_0_1_0_0.sog",
+            "exists": true,
+            "bytes": 8369542,
+            "archive_inventory_bytes": 8369542,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 37,
+            "reference": "data/3dgs/0_1_0_0_0_1_0.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_1_0_0_0_1_0.sog",
+            "exists": true,
+            "bytes": 7444333,
+            "archive_inventory_bytes": 7444333,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 38,
+            "reference": "data/3dgs/0_2_0_0_0_0_1.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_2_0_0_0_0_1.sog",
+            "exists": true,
+            "bytes": 6771605,
+            "archive_inventory_bytes": 6771605,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 39,
+            "reference": "data/3dgs/0_2_0_0_1_0_1.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_2_0_0_1_0_1.sog",
+            "exists": true,
+            "bytes": 6618152,
+            "archive_inventory_bytes": 6618152,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 40,
+            "reference": "data/3dgs/0_3_0_0_1_0_0.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_3_0_0_1_0_0.sog",
+            "exists": true,
+            "bytes": 7563270,
+            "archive_inventory_bytes": 7563270,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 41,
+            "reference": "data/3dgs/0_4_0_0_0_0_0.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_4_0_0_0_0_0.sog",
+            "exists": true,
+            "bytes": 7362520,
+            "archive_inventory_bytes": 7362520,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 42,
+            "reference": "data/3dgs/0_4_0_0_1_0_1.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_4_0_0_1_0_1.sog",
+            "exists": true,
+            "bytes": 7305072,
+            "archive_inventory_bytes": 7305072,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 43,
+            "reference": "data/3dgs/0_5_0_0_1_0_0.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_5_0_0_1_0_0.sog",
+            "exists": true,
+            "bytes": 8903736,
+            "archive_inventory_bytes": 8903736,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 44,
+            "reference": "data/3dgs/0_6_0_0_0_0_0.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_6_0_0_0_0_0.sog",
+            "exists": true,
+            "bytes": 6952208,
+            "archive_inventory_bytes": 6952208,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 45,
+            "reference": "data/3dgs/0_7_0_0_0_0_0.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_7_0_0_0_0_0.sog",
+            "exists": true,
+            "bytes": 7292412,
+            "archive_inventory_bytes": 7292412,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 46,
+            "reference": "data/3dgs/0_8_0_0_0_0_0.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_8_0_0_0_0_0.sog",
+            "exists": true,
+            "bytes": 5895614,
+            "archive_inventory_bytes": 5895614,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 47,
+            "reference": "data/3dgs/0_8_0_0_1_0_1.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_8_0_0_1_0_1.sog",
+            "exists": true,
+            "bytes": 7809192,
+            "archive_inventory_bytes": 7809192,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 48,
+            "reference": "data/3dgs/0_9_0_0_1_0_0.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_9_0_0_1_0_0.sog",
+            "exists": true,
+            "bytes": 8317250,
+            "archive_inventory_bytes": 8317250,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 49,
+            "reference": "data/3dgs/0_9_0_0_1_0_1.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_9_0_0_1_0_1.sog",
+            "exists": true,
+            "bytes": 2738160,
+            "archive_inventory_bytes": 2738160,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "gaussian_splats",
+            "array": "splatFiles",
+            "index": 50,
+            "reference": "data/3dgs/env.sog",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/env.sog",
+            "exists": true,
+            "bytes": 59166,
+            "archive_inventory_bytes": 59166,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 0,
+            "reference": "data/mesh/0_0_0_0_0.ply",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_0_0_0_0.ply",
+            "exists": true,
+            "bytes": 141524,
+            "archive_inventory_bytes": 141524,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 1,
+            "reference": "data/mesh/0_0_0_0_1.ply",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_0_0_0_1.ply",
+            "exists": true,
+            "bytes": 199541,
+            "archive_inventory_bytes": 199541,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 2,
+            "reference": "data/mesh/0_10_0_0_0.ply",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_10_0_0_0.ply",
+            "exists": true,
+            "bytes": 122645,
+            "archive_inventory_bytes": 122645,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 3,
+            "reference": "data/mesh/0_10_0_0_1.ply",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_10_0_0_1.ply",
+            "exists": true,
+            "bytes": 128222,
+            "archive_inventory_bytes": 128222,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 4,
+            "reference": "data/mesh/0_11_0_0_0.ply",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_11_0_0_0.ply",
+            "exists": true,
+            "bytes": 1005144,
+            "archive_inventory_bytes": 1005144,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 5,
+            "reference": "data/mesh/0_11_0_0_1.ply",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_11_0_0_1.ply",
+            "exists": true,
+            "bytes": 143776,
+            "archive_inventory_bytes": 143776,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 6,
+            "reference": "data/mesh/0_12_0_0_0.ply",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_12_0_0_0.ply",
+            "exists": true,
+            "bytes": 138302,
+            "archive_inventory_bytes": 138302,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 7,
+            "reference": "data/mesh/0_12_0_0_1.ply",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_12_0_0_1.ply",
+            "exists": true,
+            "bytes": 148443,
+            "archive_inventory_bytes": 148443,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 8,
+            "reference": "data/mesh/0_13_0_0_0.ply",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_13_0_0_0.ply",
+            "exists": true,
+            "bytes": 93777,
+            "archive_inventory_bytes": 93777,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 9,
+            "reference": "data/mesh/0_13_0_0_1.ply",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_13_0_0_1.ply",
+            "exists": true,
+            "bytes": 106163,
+            "archive_inventory_bytes": 106163,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 10,
+            "reference": "data/mesh/0_14_0_0_0.ply",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_14_0_0_0.ply",
+            "exists": true,
+            "bytes": 303606,
+            "archive_inventory_bytes": 303606,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 11,
+            "reference": "data/mesh/0_14_0_0_1.ply",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_14_0_0_1.ply",
+            "exists": true,
+            "bytes": 192668,
+            "archive_inventory_bytes": 192668,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 12,
+            "reference": "data/mesh/0_15_0_0_0.ply",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_15_0_0_0.ply",
+            "exists": true,
+            "bytes": 120666,
+            "archive_inventory_bytes": 120666,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 13,
+            "reference": "data/mesh/0_15_0_0_1.ply",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_15_0_0_1.ply",
+            "exists": true,
+            "bytes": 86587,
+            "archive_inventory_bytes": 86587,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 14,
+            "reference": "data/mesh/0_1_0_0_0.ply",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_1_0_0_0.ply",
+            "exists": true,
+            "bytes": 571697,
+            "archive_inventory_bytes": 571697,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 15,
+            "reference": "data/mesh/0_2_0_0_0.ply",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_2_0_0_0.ply",
+            "exists": true,
+            "bytes": 175539,
+            "archive_inventory_bytes": 175539,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 16,
+            "reference": "data/mesh/0_2_0_0_1.ply",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_2_0_0_1.ply",
+            "exists": true,
+            "bytes": 245775,
+            "archive_inventory_bytes": 245775,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 17,
+            "reference": "data/mesh/0_3_0_0_0.ply",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_3_0_0_0.ply",
+            "exists": true,
+            "bytes": 104388,
+            "archive_inventory_bytes": 104388,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 18,
+            "reference": "data/mesh/0_3_0_0_1.ply",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_3_0_0_1.ply",
+            "exists": true,
+            "bytes": 123167,
+            "archive_inventory_bytes": 123167,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 19,
+            "reference": "data/mesh/0_4_0_0_0.ply",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_4_0_0_0.ply",
+            "exists": true,
+            "bytes": 220402,
+            "archive_inventory_bytes": 220402,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 20,
+            "reference": "data/mesh/0_4_0_0_1.ply",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_4_0_0_1.ply",
+            "exists": true,
+            "bytes": 240922,
+            "archive_inventory_bytes": 240922,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 21,
+            "reference": "data/mesh/0_5_0_0_0.ply",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_5_0_0_0.ply",
+            "exists": true,
+            "bytes": 170412,
+            "archive_inventory_bytes": 170412,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 22,
+            "reference": "data/mesh/0_5_0_0_1.ply",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_5_0_0_1.ply",
+            "exists": true,
+            "bytes": 221401,
+            "archive_inventory_bytes": 221401,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 23,
+            "reference": "data/mesh/0_6_0_0_0.ply",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_6_0_0_0.ply",
+            "exists": true,
+            "bytes": 39518,
+            "archive_inventory_bytes": 39518,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 24,
+            "reference": "data/mesh/0_6_0_0_1.ply",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_6_0_0_1.ply",
+            "exists": true,
+            "bytes": 92410,
+            "archive_inventory_bytes": 92410,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 25,
+            "reference": "data/mesh/0_7_0_0_0.ply",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_7_0_0_0.ply",
+            "exists": true,
+            "bytes": 102950,
+            "archive_inventory_bytes": 102950,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 26,
+            "reference": "data/mesh/0_8_0_0_0.ply",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_8_0_0_0.ply",
+            "exists": true,
+            "bytes": 99431,
+            "archive_inventory_bytes": 99431,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 27,
+            "reference": "data/mesh/0_8_0_0_1.ply",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_8_0_0_1.ply",
+            "exists": true,
+            "bytes": 72313,
+            "archive_inventory_bytes": 72313,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 28,
+            "reference": "data/mesh/0_9_0_0_0.ply",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_9_0_0_0.ply",
+            "exists": true,
+            "bytes": 87893,
+            "archive_inventory_bytes": 87893,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_mesh",
+            "array": "meshFiles",
+            "index": 29,
+            "reference": "data/mesh/0_9_0_0_1.ply",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_9_0_0_1.ply",
+            "exists": true,
+            "bytes": 103283,
+            "archive_inventory_bytes": 103283,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 0,
+            "reference": "data/mesh/0_0_0_0_0.btree",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_0_0_0_0.btree",
+            "exists": true,
+            "bytes": 29024,
+            "archive_inventory_bytes": 29024,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 1,
+            "reference": "data/mesh/0_0_0_0_1.btree",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_0_0_0_1.btree",
+            "exists": true,
+            "bytes": 39008,
+            "archive_inventory_bytes": 39008,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 2,
+            "reference": "data/mesh/0_10_0_0_0.btree",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_10_0_0_0.btree",
+            "exists": true,
+            "bytes": 25056,
+            "archive_inventory_bytes": 25056,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 3,
+            "reference": "data/mesh/0_10_0_0_1.btree",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_10_0_0_1.btree",
+            "exists": true,
+            "bytes": 26400,
+            "archive_inventory_bytes": 26400,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 4,
+            "reference": "data/mesh/0_11_0_0_0.btree",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_11_0_0_0.btree",
+            "exists": true,
+            "bytes": 222048,
+            "archive_inventory_bytes": 222048,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 5,
+            "reference": "data/mesh/0_11_0_0_1.btree",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_11_0_0_1.btree",
+            "exists": true,
+            "bytes": 26336,
+            "archive_inventory_bytes": 26336,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 6,
+            "reference": "data/mesh/0_12_0_0_0.btree",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_12_0_0_0.btree",
+            "exists": true,
+            "bytes": 30112,
+            "archive_inventory_bytes": 30112,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 7,
+            "reference": "data/mesh/0_12_0_0_1.btree",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_12_0_0_1.btree",
+            "exists": true,
+            "bytes": 29280,
+            "archive_inventory_bytes": 29280,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 8,
+            "reference": "data/mesh/0_13_0_0_0.btree",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_13_0_0_0.btree",
+            "exists": true,
+            "bytes": 19168,
+            "archive_inventory_bytes": 19168,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 9,
+            "reference": "data/mesh/0_13_0_0_1.btree",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_13_0_0_1.btree",
+            "exists": true,
+            "bytes": 20832,
+            "archive_inventory_bytes": 20832,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 10,
+            "reference": "data/mesh/0_14_0_0_0.btree",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_14_0_0_0.btree",
+            "exists": true,
+            "bytes": 70624,
+            "archive_inventory_bytes": 70624,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 11,
+            "reference": "data/mesh/0_14_0_0_1.btree",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_14_0_0_1.btree",
+            "exists": true,
+            "bytes": 40864,
+            "archive_inventory_bytes": 40864,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 12,
+            "reference": "data/mesh/0_15_0_0_0.btree",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_15_0_0_0.btree",
+            "exists": true,
+            "bytes": 21600,
+            "archive_inventory_bytes": 21600,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 13,
+            "reference": "data/mesh/0_15_0_0_1.btree",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_15_0_0_1.btree",
+            "exists": true,
+            "bytes": 14304,
+            "archive_inventory_bytes": 14304,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 14,
+            "reference": "data/mesh/0_1_0_0_0.btree",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_1_0_0_0.btree",
+            "exists": true,
+            "bytes": 126432,
+            "archive_inventory_bytes": 126432,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 15,
+            "reference": "data/mesh/0_2_0_0_0.btree",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_2_0_0_0.btree",
+            "exists": true,
+            "bytes": 35936,
+            "archive_inventory_bytes": 35936,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 16,
+            "reference": "data/mesh/0_2_0_0_1.btree",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_2_0_0_1.btree",
+            "exists": true,
+            "bytes": 49440,
+            "archive_inventory_bytes": 49440,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 17,
+            "reference": "data/mesh/0_3_0_0_0.btree",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_3_0_0_0.btree",
+            "exists": true,
+            "bytes": 18912,
+            "archive_inventory_bytes": 18912,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 18,
+            "reference": "data/mesh/0_3_0_0_1.btree",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_3_0_0_1.btree",
+            "exists": true,
+            "bytes": 20192,
+            "archive_inventory_bytes": 20192,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 19,
+            "reference": "data/mesh/0_4_0_0_0.btree",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_4_0_0_0.btree",
+            "exists": true,
+            "bytes": 45024,
+            "archive_inventory_bytes": 45024,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 20,
+            "reference": "data/mesh/0_4_0_0_1.btree",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_4_0_0_1.btree",
+            "exists": true,
+            "bytes": 48992,
+            "archive_inventory_bytes": 48992,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 21,
+            "reference": "data/mesh/0_5_0_0_0.btree",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_5_0_0_0.btree",
+            "exists": true,
+            "bytes": 39072,
+            "archive_inventory_bytes": 39072,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 22,
+            "reference": "data/mesh/0_5_0_0_1.btree",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_5_0_0_1.btree",
+            "exists": true,
+            "bytes": 48864,
+            "archive_inventory_bytes": 48864,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 23,
+            "reference": "data/mesh/0_6_0_0_0.btree",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_6_0_0_0.btree",
+            "exists": true,
+            "bytes": 6944,
+            "archive_inventory_bytes": 6944,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 24,
+            "reference": "data/mesh/0_6_0_0_1.btree",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_6_0_0_1.btree",
+            "exists": true,
+            "bytes": 18016,
+            "archive_inventory_bytes": 18016,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 25,
+            "reference": "data/mesh/0_7_0_0_0.btree",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_7_0_0_0.btree",
+            "exists": true,
+            "bytes": 22304,
+            "archive_inventory_bytes": 22304,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 26,
+            "reference": "data/mesh/0_8_0_0_0.btree",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_8_0_0_0.btree",
+            "exists": true,
+            "bytes": 20192,
+            "archive_inventory_bytes": 20192,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 27,
+            "reference": "data/mesh/0_8_0_0_1.btree",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_8_0_0_1.btree",
+            "exists": true,
+            "bytes": 15008,
+            "archive_inventory_bytes": 15008,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 28,
+            "reference": "data/mesh/0_9_0_0_0.btree",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_9_0_0_0.btree",
+            "exists": true,
+            "bytes": 16800,
+            "archive_inventory_bytes": 16800,
+            "size_matches_archive_inventory": true
+          },
+          {
+            "kind": "collision_acceleration_tree",
+            "array": "bvhFiles",
+            "index": 29,
+            "reference": "data/mesh/0_9_0_0_1.btree",
+            "path": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh/0_9_0_0_1.btree",
+            "exists": true,
+            "bytes": 17440,
+            "archive_inventory_bytes": 17440,
+            "size_matches_archive_inventory": true
+          }
+        ],
+        "complete": true
+      }
+    }
+  ],
+  "duplicate_comparison": {
+    "classification": "different_complete_exports_of_same_scene",
+    "same_guid": true,
+    "same_bounds": true,
+    "first_entry": "assets/environments/stree/stree/retro street&shop/retro street&shop.lcc2",
+    "second_entry": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/retro street&shop.lcc2",
+    "descriptor_hashes_identical": false,
+    "common_files": 96,
+    "identical_common_files": 1,
+    "different_common_files": 95,
+    "first_only_files": [
+      "data/3dgs/0_11_0_0_1_0_1.sog",
+      "data/3dgs/0_13_0_0_0.sog",
+      "data/3dgs/0_13_0_0_0_0.sog",
+      "data/3dgs/0_14_0_0_1_0.sog",
+      "data/3dgs/0_14_0_0_1_0_1.sog",
+      "data/3dgs/0_15_0_0_0_0_0.sog",
+      "data/3dgs/0_15_0_0_1_0_1.sog",
+      "data/3dgs/0_1_0_0_0_1_1.sog",
+      "data/3dgs/0_2_0.sog",
+      "data/3dgs/0_2_0_0_1_0_0.sog",
+      "data/3dgs/0_3_0_0_0_0_1.sog",
+      "data/3dgs/0_3_0_0_0_1.sog",
+      "data/3dgs/0_6_0_0_1_0_1.sog",
+      "data/3dgs/0_7_0_0_1_0_0.sog",
+      "data/3dgs/0_8_0_0_1_0.sog",
+      "data/mesh/0_7_0_0_1.btree",
+      "data/mesh/0_7_0_0_1.ply"
+    ],
+    "second_only_files": [
+      "data/3dgs/0_11_0_0_0_1_1.sog",
+      "data/3dgs/0_11_0_0_1_1_0.sog",
+      "data/3dgs/0_12_0_0_1_0.sog",
+      "data/3dgs/0_13_0_0_1.sog",
+      "data/3dgs/0_13_0_0_1_0_1.sog",
+      "data/3dgs/0_14_0_0_0_0.sog",
+      "data/3dgs/0_14_0_0_1_1_1.sog",
+      "data/3dgs/0_15_0_0_1_0_0.sog",
+      "data/3dgs/0_1_0_0_0_1_0.sog",
+      "data/3dgs/0_2_0_0_0_0_1.sog",
+      "data/3dgs/0_2_0_0_1_0_1.sog",
+      "data/3dgs/0_3_0_0_1_0.sog",
+      "data/3dgs/0_4_0.sog",
+      "data/3dgs/0_7_0_0_0_0_0.sog",
+      "data/3dgs/0_9_0_0_1_0.sog",
+      "data/mesh/0_13_0_0_1.btree",
+      "data/mesh/0_13_0_0_1.ply",
+      "info/poses.json"
+    ],
+    "file_comparisons": [
+      {
+        "relative_path": "data/3dgs/0_0.sog",
+        "first_sha256": "3a03ee1965fece7f804541a669f6d6c77225dc226cd2c3e8338cce96ec85fa76",
+        "second_sha256": "778e592e1b7e1c84a64fbae9e43216e76cbb2a439b42c8e6839829ac291f6eec",
+        "identical": false,
+        "first_bytes": 5480192,
+        "second_bytes": 5454708
+      },
+      {
+        "relative_path": "data/3dgs/0_0_0_0_1_0_0.sog",
+        "first_sha256": "9f04a4c8f2b6d7c720911be5ff82bd5b65bcb92faa31b4a0494e0b46b78876da",
+        "second_sha256": "da72b9404628d579178ff805e85d3c1562bcf7892c838c8e14b64be601139566",
+        "identical": false,
+        "first_bytes": 6626965,
+        "second_bytes": 6689166
+      },
+      {
+        "relative_path": "data/3dgs/0_10_0_0_0_0.sog",
+        "first_sha256": "7426822d00762771efae1b077bb361047a73bdd8784863313abe24ebf8385aa4",
+        "second_sha256": "19ad87852676840eccfe24589a492c36d79ac61b4014521bd6519a4968a861c4",
+        "identical": false,
+        "first_bytes": 7462839,
+        "second_bytes": 7697959
+      },
+      {
+        "relative_path": "data/3dgs/0_10_0_0_0_0_1.sog",
+        "first_sha256": "db2a40cd898e0d4bc5013952aaabaabe6f340cdc1e5da5799ef0f0a7bc35ef43",
+        "second_sha256": "e8bf9f3fedb9daaf3f7aa8a543465b83e68e0ceb32203eb31f3a794b59ad4862",
+        "identical": false,
+        "first_bytes": 7392089,
+        "second_bytes": 7234942
+      },
+      {
+        "relative_path": "data/3dgs/0_11_0_0_0.sog",
+        "first_sha256": "5d84578b4832f06d6b882248d1f5793c62c08a388e01562ad1fded195903fb84",
+        "second_sha256": "a5eaccb6dfec1cb09c738da162eb05695460a1774579e84fbde6e75e62875249",
+        "identical": false,
+        "first_bytes": 6560294,
+        "second_bytes": 6900842
+      },
+      {
+        "relative_path": "data/3dgs/0_11_0_0_0_0_0.sog",
+        "first_sha256": "042394aa4179641d50ac2cc047eff4fe5637b45cfce00bbe78ec816488f7572b",
+        "second_sha256": "7e410010450c14908c89f2c32e33acc08720584df54fa27ad0b84f8107b1f354",
+        "identical": false,
+        "first_bytes": 7455845,
+        "second_bytes": 7725546
+      },
+      {
+        "relative_path": "data/3dgs/0_11_0_0_1_0.sog",
+        "first_sha256": "c8d0005de6c99add54be13abd83d948bd59c32e2075438c175fa9c98a027ed83",
+        "second_sha256": "91f5125aab84fb31f2e4450a0534262786e4d1f523f4554fda6f3e907a45e31a",
+        "identical": false,
+        "first_bytes": 8252488,
+        "second_bytes": 7872362
+      },
+      {
+        "relative_path": "data/3dgs/0_12_0_0_0_0_1.sog",
+        "first_sha256": "b371e251a95244e5bbbd58dc6d7ee8a77e6f684b45cb8927eef5ec64f7d78304",
+        "second_sha256": "1b8d8cbab93df2bb4b271f0474a53f17b684c349f747fac2846a31ea0fee0930",
+        "identical": false,
+        "first_bytes": 7088953,
+        "second_bytes": 6377396
+      },
+      {
+        "relative_path": "data/3dgs/0_13_0_0.sog",
+        "first_sha256": "7f5a1d109792f1134c548e8dc7b89ed5123cdfa603085599f9ade747702ae7ea",
+        "second_sha256": "70fadacad637805d257a253f0b0d9eebcc0242306f7f6e0dbdee9d92db78ba15",
+        "identical": false,
+        "first_bytes": 6727976,
+        "second_bytes": 7044457
+      },
+      {
+        "relative_path": "data/3dgs/0_13_0_0_0_0_0.sog",
+        "first_sha256": "f8b619189f8938607523a2b1578ce6aa3a7f650ee6586b8313bfbe65a0531792",
+        "second_sha256": "2c5e46e8330aa7d33f128139cd495093b85700020a643ac5af93cb44d965b89a",
+        "identical": false,
+        "first_bytes": 7369036,
+        "second_bytes": 7602987
+      },
+      {
+        "relative_path": "data/3dgs/0_14_0_0_0_0_1.sog",
+        "first_sha256": "d5824df87a00d36aade8a62622acc1ac16321b0a1662afe91317b95404eb6200",
+        "second_sha256": "e6ce2ebdae395d8b0ab38a48afba14d5aafec3968a0f72bcb7f9abe4c74ec9c7",
+        "identical": false,
+        "first_bytes": 6808953,
+        "second_bytes": 7018836
+      },
+      {
+        "relative_path": "data/3dgs/0_15_0_0_1_0.sog",
+        "first_sha256": "42f31927730a92c70e80ce5a5f097131a9c49fe00ce245b8fbda475625aa5ace",
+        "second_sha256": "b20ff6f3a46526cbd7ceeeec22f077828ebf435286ee935b735c2d568f194a94",
+        "identical": false,
+        "first_bytes": 7136403,
+        "second_bytes": 8734187
+      },
+      {
+        "relative_path": "data/3dgs/0_1_0_0_0.sog",
+        "first_sha256": "f819ccd2983b5938c7c8b5107ff1d5584d085fc4cdb0456c6affcf0acb3b96cd",
+        "second_sha256": "40394a6a3b01289c60601246e0e3784ef5f0e61c67849d4f658c8a3e6b178490",
+        "identical": false,
+        "first_bytes": 7920480,
+        "second_bytes": 7883787
+      },
+      {
+        "relative_path": "data/3dgs/0_2_0_0_0_0.sog",
+        "first_sha256": "5b5958e3424f3d95a31c90d69cd13046ff20e733f235626adc90630ffcfe1458",
+        "second_sha256": "54c829d2200032889cbe3c55847c63fcb920a1d0d9dea87f1a9dfce282faf173",
+        "identical": false,
+        "first_bytes": 7100916,
+        "second_bytes": 6965531
+      },
+      {
+        "relative_path": "data/3dgs/0_3_0.sog",
+        "first_sha256": "a4db9692633c4116c4cce46d07fcce63a642127a372ea1472951033cdedc6a9d",
+        "second_sha256": "1060d62f6e89f12da97fab40c9561ee98441a4134fc9598aec22fcfc539642f1",
+        "identical": false,
+        "first_bytes": 4859624,
+        "second_bytes": 6795414
+      },
+      {
+        "relative_path": "data/3dgs/0_3_0_0.sog",
+        "first_sha256": "d1ae393af33404e57369770daf06a80b4ed5452120a76ee650b744eef9528d71",
+        "second_sha256": "fb6c80995c59dc3f96b92a3f0b167e0bdf8a2ca90d79d809d5933ab43063e75c",
+        "identical": false,
+        "first_bytes": 6854225,
+        "second_bytes": 6703409
+      },
+      {
+        "relative_path": "data/3dgs/0_3_0_0_1_0_0.sog",
+        "first_sha256": "96cd4f9905df41eecbb6fd72148b8a3ddf2b54109d493943f8ba447bc7765ee7",
+        "second_sha256": "b1a7629b34a4cc02872d194ea6a3c3654a5041eccfeb16aaff7289458999d319",
+        "identical": false,
+        "first_bytes": 6642764,
+        "second_bytes": 7563270
+      },
+      {
+        "relative_path": "data/3dgs/0_4_0_0_0.sog",
+        "first_sha256": "39058b021fd63de41e3d2b1fd6a1835c92d8816196171d14f3974dcaec291529",
+        "second_sha256": "c2becb3f93a72ee0e7d846e4a91b4b365afe6756c3fa93bcb1fa13e0b5fb9271",
+        "identical": false,
+        "first_bytes": 7280882,
+        "second_bytes": 6764114
+      },
+      {
+        "relative_path": "data/3dgs/0_4_0_0_0_0_0.sog",
+        "first_sha256": "5d8eebbcdd8aa14bfd6a6f6d0e58cd92ca8254720d44f9ec216a5ac7aa23d2e8",
+        "second_sha256": "245a3fa66129bb0a5c5ad1ccbc0acf35945be3b1453d3cf4ccb7e5036c3df282",
+        "identical": false,
+        "first_bytes": 7512284,
+        "second_bytes": 7362520
+      },
+      {
+        "relative_path": "data/3dgs/0_4_0_0_1_0.sog",
+        "first_sha256": "809303cc43de5957a61fe21eaf254c0fea2b421c911b71e769fe89731a1b0d52",
+        "second_sha256": "b28ee71ff46f2606c30b0cab25022748f94af1dfa07bdabb6ce2b37a9adbb5da",
+        "identical": false,
+        "first_bytes": 8705938,
+        "second_bytes": 6464210
+      },
+      {
+        "relative_path": "data/3dgs/0_4_0_0_1_0_1.sog",
+        "first_sha256": "6b0fa3637c3d33ac11219e1f11152993d567ee68406d3ae24b5ed8fe8674c228",
+        "second_sha256": "89ab7fd8d0184920c675fb2f465a49aa4525d6792f175434cd153684b8014dd0",
+        "identical": false,
+        "first_bytes": 9199656,
+        "second_bytes": 7305072
+      },
+      {
+        "relative_path": "data/3dgs/0_5_0_0_1_0_0.sog",
+        "first_sha256": "bed580fafb9e872908a6f86e6295c547b459c53acfa90ceb81984a87e445dd1e",
+        "second_sha256": "b73ca88bf95ab0cfde0a5c539d7aa544e68ba0e8dea69ad1072c97a26ec42ffe",
+        "identical": false,
+        "first_bytes": 7131791,
+        "second_bytes": 8903736
+      },
+      {
+        "relative_path": "data/3dgs/0_6_0_0_0_0.sog",
+        "first_sha256": "4dee4bd79a632ebe3c8eba18c3d97e7d07afcccb7d8b3df1fdce160e3f3f3d2f",
+        "second_sha256": "27282015770ff9a5b649bfa10a2668fe8c5f4c601a70422c950e04523a8be397",
+        "identical": false,
+        "first_bytes": 7104027,
+        "second_bytes": 8251674
+      },
+      {
+        "relative_path": "data/3dgs/0_6_0_0_0_0_0.sog",
+        "first_sha256": "33f5efc3a9720a76aebbc3fc021a84b4bb40e350c1c840e7d6eb8fe496943267",
+        "second_sha256": "9417ad54086c049cadc83654a556c833ffeb64c88f8b5726f3290d658d12c5d1",
+        "identical": false,
+        "first_bytes": 7370421,
+        "second_bytes": 6952208
+      },
+      {
+        "relative_path": "data/3dgs/0_6_0_0_1.sog",
+        "first_sha256": "d4b280aa9fd36e683e373e75e80bb2b1ee1be75870c7562ec1e9736a4c5e1695",
+        "second_sha256": "0400672147941b1920218b27fdc74003ad960a8647772993bf96486892b44b2f",
+        "identical": false,
+        "first_bytes": 7134433,
+        "second_bytes": 6689802
+      },
+      {
+        "relative_path": "data/3dgs/0_7_0_0_0_1.sog",
+        "first_sha256": "420a7885ace4842daccd24cc94ce2ff1ea437d0a155b1c4c879346e1778ba389",
+        "second_sha256": "1e1e9b29ec4fecbbb24e6f4a0fcb87d81019a18e8e71fdb4474371736ca8a6bd",
+        "identical": false,
+        "first_bytes": 7613770,
+        "second_bytes": 6280122
+      },
+      {
+        "relative_path": "data/3dgs/0_8_0_0.sog",
+        "first_sha256": "7b24b41f3c2956ceeba4dc9583e335f6a9aae87546e25cc05a5a333c718f5ff0",
+        "second_sha256": "2a619731d376a0d04384d737ccfab5ddb06124e1f26e6e7f721e3e94a0c19e71",
+        "identical": false,
+        "first_bytes": 6978598,
+        "second_bytes": 6735777
+      },
+      {
+        "relative_path": "data/3dgs/0_8_0_0_0_0_0.sog",
+        "first_sha256": "9da9ec933e32719accb5e7609c2dc6ecce94595bb6780a23c4d79c42cc7fafa4",
+        "second_sha256": "7118def40c044524e6e93bd90eb4de488c15e510f26431e9019d3bb8a833fdac",
+        "identical": false,
+        "first_bytes": 5930810,
+        "second_bytes": 5895614
+      },
+      {
+        "relative_path": "data/3dgs/0_8_0_0_1_0_1.sog",
+        "first_sha256": "1320251d7513e86fd9ebbf7fcbf806c415de43ab5988197760320c7e89d11466",
+        "second_sha256": "22ac4955cc1e259c55a0723bc807e4f3f6716395437e2708d17433648e0bee5b",
+        "identical": false,
+        "first_bytes": 8239134,
+        "second_bytes": 7809192
+      },
+      {
+        "relative_path": "data/3dgs/0_9_0_0.sog",
+        "first_sha256": "570d7212f147babb8d723c8094f48784ccf3fe45e23d97157a807aaeef99cc12",
+        "second_sha256": "85a28b22d82917fc86726b32e34d2cdd13f98983c63e964e6c4eba6a8820a921",
+        "identical": false,
+        "first_bytes": 1489026,
+        "second_bytes": 1494129
+      },
+      {
+        "relative_path": "data/3dgs/0_9_0_0_0.sog",
+        "first_sha256": "c215920b0613b3baf552bb4e334b4a889998fb0ba4bf634d6e58526c48bb8b8b",
+        "second_sha256": "c62b106dfc357faade29f86ea73223bbcae32d513fea86356bc3beac9fc93f9a",
+        "identical": false,
+        "first_bytes": 7346456,
+        "second_bytes": 6442030
+      },
+      {
+        "relative_path": "data/3dgs/0_9_0_0_0_0.sog",
+        "first_sha256": "cbf0c6da5cdfcb97e942b42c101dd4e2abc8e8e2195b60da51efd94059507923",
+        "second_sha256": "4f3584b778c8090345d0ecbfb1a1e5aab0631c3e67023977b280db88d3b5621b",
+        "identical": false,
+        "first_bytes": 5963410,
+        "second_bytes": 9156230
+      },
+      {
+        "relative_path": "data/3dgs/0_9_0_0_1.sog",
+        "first_sha256": "2e123df16cb5476dddcbc39239178a7d85d342615465359c3e20a1ad4f0bdf68",
+        "second_sha256": "98e943d234bf241b2ce8d122230c4a2ef57280e72eb43b159bab14d521d68e79",
+        "identical": false,
+        "first_bytes": 1494761,
+        "second_bytes": 1528124
+      },
+      {
+        "relative_path": "data/3dgs/0_9_0_0_1_0_0.sog",
+        "first_sha256": "eef4583a315e7959fc53074a769d4c3d6a44aea3a5f494c723fd29d6fb066a65",
+        "second_sha256": "529624774c2acb0fc9bbbfb42630260fa85201dd40ea98b42927a334821e7385",
+        "identical": false,
+        "first_bytes": 8534961,
+        "second_bytes": 8317250
+      },
+      {
+        "relative_path": "data/3dgs/0_9_0_0_1_0_1.sog",
+        "first_sha256": "3ac6520a089606dffd3acb9844d876418b975ab6ea47531cd6c5c71f530bfe6b",
+        "second_sha256": "e422e6c57d8f9f2ff044a89938db26583d61e7fc736f8e5a167309233bffbc87",
+        "identical": false,
+        "first_bytes": 2850431,
+        "second_bytes": 2738160
+      },
+      {
+        "relative_path": "data/3dgs/env.sog",
+        "first_sha256": "dcf42cbf87b4bc911bafbd56316bf1f2b1d653fea79367bf9eab5bc86818ac78",
+        "second_sha256": "dcf42cbf87b4bc911bafbd56316bf1f2b1d653fea79367bf9eab5bc86818ac78",
+        "identical": true,
+        "first_bytes": 59166,
+        "second_bytes": 59166
+      },
+      {
+        "relative_path": "data/mesh/0_0_0_0_0.btree",
+        "first_sha256": "69382ebe3d0cec0a38b4d85bb9a917aec83dcfa45eada37e7c1d1fb2acec7b1f",
+        "second_sha256": "c4819e898b468fdc5da1249c32fd213bf060e53f66233b00c7c13d2db1bc3bc6",
+        "identical": false,
+        "first_bytes": 31072,
+        "second_bytes": 29024
+      },
+      {
+        "relative_path": "data/mesh/0_0_0_0_0.ply",
+        "first_sha256": "a78360731badfc2ef5eba5af1d839a32a0d3effd55dd1d5c75cc2beebcb7be16",
+        "second_sha256": "aa67fc0dbe438ad8969067f04c2802902ae33f52a596cf4c8ed4ac51e45a8593",
+        "identical": false,
+        "first_bytes": 154457,
+        "second_bytes": 141524
+      },
+      {
+        "relative_path": "data/mesh/0_0_0_0_1.btree",
+        "first_sha256": "b1584390faccff0bdcf06ebc2e3cdb8de973400b00dfba5d8c257c0548413b08",
+        "second_sha256": "57e2116011b0d311f3352b0996c297e0377c73f6eddd4c4663c92fc5954be153",
+        "identical": false,
+        "first_bytes": 36384,
+        "second_bytes": 39008
+      },
+      {
+        "relative_path": "data/mesh/0_0_0_0_1.ply",
+        "first_sha256": "99b8c68b6d23abb776fce96b8ead7e88b10a26c608321fdab90dfb9997dd861e",
+        "second_sha256": "4324b8730eb3cc95fff6c440f9bd491f1f46dd258f49cda7516c90d2085ba117",
+        "identical": false,
+        "first_bytes": 191508,
+        "second_bytes": 199541
+      },
+      {
+        "relative_path": "data/mesh/0_10_0_0_0.btree",
+        "first_sha256": "79962891a114685247467f78a499c9b44eb10f9fb8fd50b6a71c0d85b77e37a1",
+        "second_sha256": "1aa14ea78377ec6dabc5c357f611c510a2b8f8931e78d12286e422e253093b2c",
+        "identical": false,
+        "first_bytes": 45280,
+        "second_bytes": 25056
+      },
+      {
+        "relative_path": "data/mesh/0_10_0_0_0.ply",
+        "first_sha256": "d79068fa82ed52990deba340423fd242b104a4bc5131925553a53c4bab4a76ef",
+        "second_sha256": "81cf65869a692bffb52178b6525317100abe58311847e653c6d8d1e2ebc90af7",
+        "identical": false,
+        "first_bytes": 223145,
+        "second_bytes": 122645
+      },
+      {
+        "relative_path": "data/mesh/0_10_0_0_1.btree",
+        "first_sha256": "c330b09f366b8f05c5d429a93d72d9d1f61c729ed930b5663bd1106f2aae83ad",
+        "second_sha256": "fb2c6b2fac71b3a32260264498cae2eeec4274855cf7c90ccee24349385ca98a",
+        "identical": false,
+        "first_bytes": 45792,
+        "second_bytes": 26400
+      },
+      {
+        "relative_path": "data/mesh/0_10_0_0_1.ply",
+        "first_sha256": "f95e9e2e24da874991951a83e04e0ec7e3e24fe997a033790181509ac0bb6682",
+        "second_sha256": "450dba25355383073a1d1c17a8f12f4d41f569e47c6744d01a15e2f92e9cf7b0",
+        "identical": false,
+        "first_bytes": 227894,
+        "second_bytes": 128222
+      },
+      {
+        "relative_path": "data/mesh/0_11_0_0_0.btree",
+        "first_sha256": "4745fc5b729d8b6223557eff56b2c1fa6cdfa86de17622b9e108516ae5df07e5",
+        "second_sha256": "36081894e0919a9db8aefe6890c8719ab1c7c62830692cef83aa5bead46b5dd2",
+        "identical": false,
+        "first_bytes": 40096,
+        "second_bytes": 222048
+      },
+      {
+        "relative_path": "data/mesh/0_11_0_0_0.ply",
+        "first_sha256": "181a7b2f22d1e794403fb482388fbbeb9a09a2e125cd7e308627114f692cb1b9",
+        "second_sha256": "c0f51ed35840b255144665b386e3a3f55a8e7f66db157a4214a0d4ea876bccbd",
+        "identical": false,
+        "first_bytes": 176100,
+        "second_bytes": 1005144
+      },
+      {
+        "relative_path": "data/mesh/0_11_0_0_1.btree",
+        "first_sha256": "169193150d4caef078bf392c9996434272850ff8b8cb2555f55c04989d114c5c",
+        "second_sha256": "3adf770ef6e8b4c025c34ed63040b72cd91a61a3e046fab50be43b60d0d84080",
+        "identical": false,
+        "first_bytes": 49632,
+        "second_bytes": 26336
+      },
+      {
+        "relative_path": "data/mesh/0_11_0_0_1.ply",
+        "first_sha256": "b2a8a5940edb3f6ad0a79397d94aa2bb427843995b8222bd5440491172a8dd3d",
+        "second_sha256": "d65a288c1c11d35ea5be06ae376d61ec8d0399f65fd17449a5b34d82f640497e",
+        "identical": false,
+        "first_bytes": 224758,
+        "second_bytes": 143776
+      },
+      {
+        "relative_path": "data/mesh/0_12_0_0_0.btree",
+        "first_sha256": "088002ce15628623a4afea7bb5e0e5bd2804abbba8ffa973180a61f60136c29b",
+        "second_sha256": "6f6f1a5fba9d594890f75abda1c609cb6217f777568b247a6686bc5eabd13cb3",
+        "identical": false,
+        "first_bytes": 7136,
+        "second_bytes": 30112
+      },
+      {
+        "relative_path": "data/mesh/0_12_0_0_0.ply",
+        "first_sha256": "674c3e2b5fcbc10ec622968018ea6a5e8dbfaab08c25d821da713190c552ad64",
+        "second_sha256": "b8e5e85ee402425f6143a2904c0f594b402bd4e52902936a8964f3052674ed20",
+        "identical": false,
+        "first_bytes": 40159,
+        "second_bytes": 138302
+      },
+      {
+        "relative_path": "data/mesh/0_12_0_0_1.btree",
+        "first_sha256": "3bf56f17ebe81547f7d8e1af0c3ead0e9162ae7ffdc1e0912abee6e47f2d4b55",
+        "second_sha256": "6a18498815ddd7b69d3adc633e160d4d99d0fa64ac0b9f2d959a9cc95b7485cf",
+        "identical": false,
+        "first_bytes": 18016,
+        "second_bytes": 29280
+      },
+      {
+        "relative_path": "data/mesh/0_12_0_0_1.ply",
+        "first_sha256": "5c12dfaebc1646ae1dfb434df8409bed2c185003f9f5540064eeaac1a7cc657a",
+        "second_sha256": "f3001ed53e53c8d7d932df5b4288044edd797e486589085ae1558980aeeb22d5",
+        "identical": false,
+        "first_bytes": 92593,
+        "second_bytes": 148443
+      },
+      {
+        "relative_path": "data/mesh/0_13_0_0_0.btree",
+        "first_sha256": "e634d75829de74790418c58939e7e9b8d75a7a6478a8dd10dbbc944ed25b261b",
+        "second_sha256": "8f7b170d7ed5dcf2da758f97da033a734d6ecd075d4a8bb4a96feda834ea5733",
+        "identical": false,
+        "first_bytes": 22688,
+        "second_bytes": 19168
+      },
+      {
+        "relative_path": "data/mesh/0_13_0_0_0.ply",
+        "first_sha256": "d9e923ead118545074b6f47ac931b1042db783ddfe7da1878bebfe8fdf90d4e0",
+        "second_sha256": "904632f772070bbc60ab2066ad877e6ae72e060d3a514519375a19dd29cfefdd",
+        "identical": false,
+        "first_bytes": 103586,
+        "second_bytes": 93777
+      },
+      {
+        "relative_path": "data/mesh/0_14_0_0_0.btree",
+        "first_sha256": "1b9bff3a588c848594da8abb62159065f6dd14aabade418e9292d9c034925480",
+        "second_sha256": "0a64fbb5f08e713b5950d07198b7d23c031e3cbbafd6bb37ef5c6d29fcf8913a",
+        "identical": false,
+        "first_bytes": 70816,
+        "second_bytes": 70624
+      },
+      {
+        "relative_path": "data/mesh/0_14_0_0_0.ply",
+        "first_sha256": "cff82a0baf9cde7fdb06628522da5e69a5568afc5d3cc7bf28997512848a023b",
+        "second_sha256": "29b2aa5c796e1ad202bff576a7cef8f0e3bd9298ebc628d252a28e76a5e3dbb9",
+        "identical": false,
+        "first_bytes": 305981,
+        "second_bytes": 303606
+      },
+      {
+        "relative_path": "data/mesh/0_14_0_0_1.btree",
+        "first_sha256": "1b3f5ed18e002c4d3b52b8bf7f047414d07d9a353ca89291f7615380d5c43a46",
+        "second_sha256": "20ad6d1a633293654e6415dcb58a196e9988a11c93e1255b42f209ba58d0fc80",
+        "identical": false,
+        "first_bytes": 39456,
+        "second_bytes": 40864
+      },
+      {
+        "relative_path": "data/mesh/0_14_0_0_1.ply",
+        "first_sha256": "3766a96e0fe9b89b644893efd2911cb105f7e7cb72b110f2ecbf1a4e132f2798",
+        "second_sha256": "e6f4f888aabd5996dca10f0bfd038f7af6cd2882bef61d4a8b7e67dc0abec0cb",
+        "identical": false,
+        "first_bytes": 191093,
+        "second_bytes": 192668
+      },
+      {
+        "relative_path": "data/mesh/0_15_0_0_0.btree",
+        "first_sha256": "d271e2b0f5b97d14e630cbbdc738c89593e27b42a3848cc00e95f81aa0c2c609",
+        "second_sha256": "a0b630cd53c546ea2b95c2fdc22b26e436191398ef87b05a742105f6f3c8e8fd",
+        "identical": false,
+        "first_bytes": 21088,
+        "second_bytes": 21600
+      },
+      {
+        "relative_path": "data/mesh/0_15_0_0_0.ply",
+        "first_sha256": "f19232ac9e7e07e5e345e78206b3dd6a820db336add17e1aaef1d3ef2471b765",
+        "second_sha256": "7fd8f65eef37d9aa64c31e6163f38e7450297ac4e3535f4898609af1122ba228",
+        "identical": false,
+        "first_bytes": 119593,
+        "second_bytes": 120666
+      },
+      {
+        "relative_path": "data/mesh/0_15_0_0_1.btree",
+        "first_sha256": "224fac949ff389f7be2eb07a18a7482f7804e399a84e54099493f4c690923a70",
+        "second_sha256": "5ed086673a964af156650be726e4f79e6d97cd7edd6fcb227b01bf41e15bc5bc",
+        "identical": false,
+        "first_bytes": 13920,
+        "second_bytes": 14304
+      },
+      {
+        "relative_path": "data/mesh/0_15_0_0_1.ply",
+        "first_sha256": "28f57d77a00b1cae004fee694cdbe26fcd4dc5718d24d364e63886542fd6c040",
+        "second_sha256": "f1032c5c65d8fcdd01340b5a62d7d8f6bb4db6922b7315ef058dbc790ad96e72",
+        "identical": false,
+        "first_bytes": 84865,
+        "second_bytes": 86587
+      },
+      {
+        "relative_path": "data/mesh/0_1_0_0_0.btree",
+        "first_sha256": "be16efde08e5dc8b1f7c48a6e737763e039c0e251b090f2876d9e043ec30e8ce",
+        "second_sha256": "1ac463b63b79f0f201e5d744ff6dab3106c5f41b7073ce694d9cd20213fecd71",
+        "identical": false,
+        "first_bytes": 128224,
+        "second_bytes": 126432
+      },
+      {
+        "relative_path": "data/mesh/0_1_0_0_0.ply",
+        "first_sha256": "f1314e4d8887653dff7a9a5d8d45596648b84a70e09559a90c825663231cc3c2",
+        "second_sha256": "3965688c0152024f545068675f8fa30cb4ea129ac577bd724cf46895e159e0d2",
+        "identical": false,
+        "first_bytes": 576800,
+        "second_bytes": 571697
+      },
+      {
+        "relative_path": "data/mesh/0_2_0_0_0.btree",
+        "first_sha256": "18ef2227869ad72d508446d58c68d0d41666bbf29501a74975c0cf485f68e34f",
+        "second_sha256": "b9000b223f85a6c522e0a916a5f905ebc58bdc6a77b9f735af842214618f689f",
+        "identical": false,
+        "first_bytes": 25504,
+        "second_bytes": 35936
+      },
+      {
+        "relative_path": "data/mesh/0_2_0_0_0.ply",
+        "first_sha256": "984b0294df7e21c4369e6c4a8aa26c8eb9675a1baeb0333b157bfff243d053d2",
+        "second_sha256": "68f71eb684db00059c26a6f3a6fd14dc8a9ef5933e72f24a36c3f092694e965d",
+        "identical": false,
+        "first_bytes": 123790,
+        "second_bytes": 175539
+      },
+      {
+        "relative_path": "data/mesh/0_2_0_0_1.btree",
+        "first_sha256": "df4d8b0aa374b7412fdd452aebf47b6a7f3c88adc9e40393f7c26fbddb563f90",
+        "second_sha256": "48b962fc957739348c0ef60ed398ecf5899e6e1f9dc0de894eb86a766af68b01",
+        "identical": false,
+        "first_bytes": 27296,
+        "second_bytes": 49440
+      },
+      {
+        "relative_path": "data/mesh/0_2_0_0_1.ply",
+        "first_sha256": "214167051de2647d2f9f626ff59d03d84a332891cfc53210108fad5069892bd5",
+        "second_sha256": "5529be3749ab8e16806e52487c3defda37f62d8c8d6e2ea2cc6d2cbabf609684",
+        "identical": false,
+        "first_bytes": 134423,
+        "second_bytes": 245775
+      },
+      {
+        "relative_path": "data/mesh/0_3_0_0_0.btree",
+        "first_sha256": "fe58fe64e24bae6829524b200d7571527f7077ecf6347c7acc2473532d4b18e0",
+        "second_sha256": "2b38160e3b1d8058710515ae385831720d4947076efa4c344dcd243d8ded3324",
+        "identical": false,
+        "first_bytes": 223136,
+        "second_bytes": 18912
+      },
+      {
+        "relative_path": "data/mesh/0_3_0_0_0.ply",
+        "first_sha256": "2f0788cef980a60b8d447a13855bb06dbb5ff3a9f7aeac896ff9df4a20680160",
+        "second_sha256": "0a548b16456a334902821ce3db67d20c32aa69f65ce00b870d84fd9a58003609",
+        "identical": false,
+        "first_bytes": 1011663,
+        "second_bytes": 104388
+      },
+      {
+        "relative_path": "data/mesh/0_3_0_0_1.btree",
+        "first_sha256": "67f6150e47812730cfffe46035f117bc7a7445a643df7101219f07d3b9c6aa17",
+        "second_sha256": "e6157cef867adb2d411296e37133497b11b47695a737ab59d512643066bd2a74",
+        "identical": false,
+        "first_bytes": 25696,
+        "second_bytes": 20192
+      },
+      {
+        "relative_path": "data/mesh/0_3_0_0_1.ply",
+        "first_sha256": "9be4b53dc6192bc8d98d2cc5bde18c67f795f428d5805bd5787a3894042198c5",
+        "second_sha256": "13e57fa349068092c8dae3130e1a5d18c39cdf3b68cf29fb3436a9969dccb104",
+        "identical": false,
+        "first_bytes": 143555,
+        "second_bytes": 123167
+      },
+      {
+        "relative_path": "data/mesh/0_4_0_0_0.btree",
+        "first_sha256": "16937fecc22110e802a31ece9993aa8219bc853ad05db5a1320d05058c742895",
+        "second_sha256": "fd1d5506f406a7ff59b0a43201f56ddc6053fe5c46a3df02e00df025ee8f073b",
+        "identical": false,
+        "first_bytes": 57824,
+        "second_bytes": 45024
+      },
+      {
+        "relative_path": "data/mesh/0_4_0_0_0.ply",
+        "first_sha256": "69fe444796d1f4c205d1cfe595acb988c00cd85f44fab142c49e6a01cd7b902e",
+        "second_sha256": "820365fd4bbe716d16fb1607dc0f85e6862ae586020fc5601b535a137095efd0",
+        "identical": false,
+        "first_bytes": 283391,
+        "second_bytes": 220402
+      },
+      {
+        "relative_path": "data/mesh/0_4_0_0_1.btree",
+        "first_sha256": "de0228d33a05676da9705f478f9a51c49fffea90160dc347596ebb5da7781c83",
+        "second_sha256": "0723b6da83837fb4d215bb4479fca3f8e045b92fb0717f04a6db10464f9e4fbe",
+        "identical": false,
+        "first_bytes": 30048,
+        "second_bytes": 48992
+      },
+      {
+        "relative_path": "data/mesh/0_4_0_0_1.ply",
+        "first_sha256": "2334a902abf7f9c2e8d060a889d0a3a1023638383d2f07f3d97135ddaadde598",
+        "second_sha256": "8dc8d8d981d01119b49207e94ecb4cfe253f38136516ec465196d1b80dbae7ff",
+        "identical": false,
+        "first_bytes": 153003,
+        "second_bytes": 240922
+      },
+      {
+        "relative_path": "data/mesh/0_5_0_0_0.btree",
+        "first_sha256": "bae0603c08d89126b67fdcf6098afff1803acf02929256fa4dde6cdc4fc075c5",
+        "second_sha256": "2e8f6d735674a32e4f6a166ba8347ab5617f4d58efd68f001d9ffd718ba4f55a",
+        "identical": false,
+        "first_bytes": 17376,
+        "second_bytes": 39072
+      },
+      {
+        "relative_path": "data/mesh/0_5_0_0_0.ply",
+        "first_sha256": "21fac83f19b85e385a96bb0c976a0d78b3fa718fa07a8e2415cbe392b77e0d89",
+        "second_sha256": "582f6ea5ed2a3905b3051321090d8f9fdb817ab1fcae13cb8e39a56ea1c99ece",
+        "identical": false,
+        "first_bytes": 100382,
+        "second_bytes": 170412
+      },
+      {
+        "relative_path": "data/mesh/0_5_0_0_1.btree",
+        "first_sha256": "f8088231ab8d0ce79a8cfbccb7004966727c9dee4aab5f0414a542e2d6c0c93e",
+        "second_sha256": "22c43ebf5dfd2d5e029281f8fb69e1896577a829dbd413be3064e590a5b42ad1",
+        "identical": false,
+        "first_bytes": 16288,
+        "second_bytes": 48864
+      },
+      {
+        "relative_path": "data/mesh/0_5_0_0_1.ply",
+        "first_sha256": "3703f50e1976c855c42ab288cef8b40b5de4965314f6cd8005de70a4fa55b419",
+        "second_sha256": "712cfd6ee41892c45cf5af4c4c49642a5de656979cbea91787e601e42999680c",
+        "identical": false,
+        "first_bytes": 98845,
+        "second_bytes": 221401
+      },
+      {
+        "relative_path": "data/mesh/0_6_0_0_0.btree",
+        "first_sha256": "aae160a74921e5d789c35fa11c020d5a57b175c2b75a4dce19fe3a988b8acbbf",
+        "second_sha256": "36994dfb551382fc410fa6f91c4fb97455523fea52ceb35779f444e96e7a22ed",
+        "identical": false,
+        "first_bytes": 9184,
+        "second_bytes": 6944
+      },
+      {
+        "relative_path": "data/mesh/0_6_0_0_0.ply",
+        "first_sha256": "01cbd09de38c89bbd4ec0fdb68e1721c699bb0d3598271b67d31f51e9567bdcf",
+        "second_sha256": "ed8b474235771402717587da597629ab0b183e6aa88a9670a5205149cc0aa281",
+        "identical": false,
+        "first_bytes": 49369,
+        "second_bytes": 39518
+      },
+      {
+        "relative_path": "data/mesh/0_6_0_0_1.btree",
+        "first_sha256": "72de0d4225b69ea3e7297ef35eec51924e8bd6046f2a4a2fe2bd438499f1dc9d",
+        "second_sha256": "433fb7184d1be8b44d396196fd15fa4a996399b7916fbf972e919bbe1666cf65",
+        "identical": false,
+        "first_bytes": 26976,
+        "second_bytes": 18016
+      },
+      {
+        "relative_path": "data/mesh/0_6_0_0_1.ply",
+        "first_sha256": "63411fc329de15cdf7c9045a4792b6c0b9ce21f9fbf65d2e152e9bd3c4db51a0",
+        "second_sha256": "ac363020bc8441643dc3cc3a3e4e66dc7947d3abfab99c1089e9ace9cf58ab01",
+        "identical": false,
+        "first_bytes": 129462,
+        "second_bytes": 92410
+      },
+      {
+        "relative_path": "data/mesh/0_7_0_0_0.btree",
+        "first_sha256": "a6904770c3f35c2d269efe2cc377f36762b13fe125f7857767942d23b8b3291b",
+        "second_sha256": "39acf908cf7af10a7aa14f150e98726fc85a661dd08348a06670c11dbd1369db",
+        "identical": false,
+        "first_bytes": 15968,
+        "second_bytes": 22304
+      },
+      {
+        "relative_path": "data/mesh/0_7_0_0_0.ply",
+        "first_sha256": "abfa59d30a46602cab574d90935ec51b4d99b745bb4fc837e3b6b369f2fa0ef9",
+        "second_sha256": "bf379178c320431cc691da039ad4afcf5e4c239380ca904a66bc97877dd75e8f",
+        "identical": false,
+        "first_bytes": 97866,
+        "second_bytes": 102950
+      },
+      {
+        "relative_path": "data/mesh/0_8_0_0_0.btree",
+        "first_sha256": "475b39c6f0eecdd4a99e69126dc96818287d00553b7f07f8026fcef680c9e833",
+        "second_sha256": "38e216c6394dfb40ea9c9536a711cdeaa3b8af50af7fea3b126d3a587aece2fa",
+        "identical": false,
+        "first_bytes": 30816,
+        "second_bytes": 20192
+      },
+      {
+        "relative_path": "data/mesh/0_8_0_0_0.ply",
+        "first_sha256": "00ee72d82de06c73fa8108c094ff43f58c3c7b695d8fb43c3f4c057fd8b95ea5",
+        "second_sha256": "cf1478fffe8a6361959d3233ff46c622af4bc01c91851c7632beda68da130a2e",
+        "identical": false,
+        "first_bytes": 142398,
+        "second_bytes": 99431
+      },
+      {
+        "relative_path": "data/mesh/0_8_0_0_1.btree",
+        "first_sha256": "1b534cda32eff646321d91f26d5c45c4a68908d5b5ac835b63db26a998ab33b8",
+        "second_sha256": "e4538cd60bdb3157d4b6d153d11bbd97f79ca113a30f6f35ec4e21a1a4862b68",
+        "identical": false,
+        "first_bytes": 28896,
+        "second_bytes": 15008
+      },
+      {
+        "relative_path": "data/mesh/0_8_0_0_1.ply",
+        "first_sha256": "a2412a956a7524bab49a898961f2cff1b32adc7443033573b7646a6b269f2ade",
+        "second_sha256": "d9dab5e2cec6ac94b8aa80617692a548a74ffa7645f946b00fddd07f2aed4e2e",
+        "identical": false,
+        "first_bytes": 147027,
+        "second_bytes": 72313
+      },
+      {
+        "relative_path": "data/mesh/0_9_0_0_0.btree",
+        "first_sha256": "c9c6787ffaa5deb7dc9b3a6bdaa40d9608c05486edb19539494c4a2e2542aef7",
+        "second_sha256": "ae14fbd343edf696f903a8a247dda278b913da846941703a7e30c443b52e664d",
+        "identical": false,
+        "first_bytes": 19104,
+        "second_bytes": 16800
+      },
+      {
+        "relative_path": "data/mesh/0_9_0_0_0.ply",
+        "first_sha256": "32663e4eb128bb99b5cca4cddab7f4fc43bce8ab7b866eed6711a79a9a9f8ed8",
+        "second_sha256": "056174fa80634886f53b69db13bc625d878e188df4e7c5a66c001df7694313a3",
+        "identical": false,
+        "first_bytes": 97435,
+        "second_bytes": 87893
+      },
+      {
+        "relative_path": "data/mesh/0_9_0_0_1.btree",
+        "first_sha256": "ce7bd3fd88008f82fed6e06025f149a8dd36f22ef320ea300db65657cb3645b1",
+        "second_sha256": "0d314e63084b78b82f5684d943f71c56743ab373ecba2291d2d1c237f55b7ba6",
+        "identical": false,
+        "first_bytes": 22240,
+        "second_bytes": 17440
+      },
+      {
+        "relative_path": "data/mesh/0_9_0_0_1.ply",
+        "first_sha256": "0fa0063de9f3d4eb2dad2b513f747accecc73bcc0806288af34369a80e20399f",
+        "second_sha256": "61e35995a78dc8bafb90dce661e17c9042c93837f0f12b0e4085b882cee7c841",
+        "identical": false,
+        "first_bytes": 109962,
+        "second_bytes": 103283
+      },
+      {
+        "relative_path": "info/thumb.jpg",
+        "first_sha256": "cf18bf6da809e21fa75b8b5d48a8fe4f3143a433041d13c80feac769215d7d62",
+        "second_sha256": "edadd8374b1f331237c88ef6250126e7249ee5c5e1b20185294d215adad7dade",
+        "identical": false,
+        "first_bytes": 2660561,
+        "second_bytes": 129571
+      },
+      {
+        "relative_path": "retro street&shop.lcc2",
+        "first_sha256": "76fe0fdc7613b89a4ab7ca90355c1f3d404b38c92934e5321656d79f4e4e2636",
+        "second_sha256": "eadc9eb618ae2f31bb199d43377f5b8325810bb666dd3690cb880d4d62dec9cb",
+        "identical": false,
+        "first_bytes": 289696,
+        "second_bytes": 278138
+      }
+    ],
+    "action": "Retain both complete versions; do not deduplicate using names or GUID. Select runtime version after visual comparison."
+  },
+  "legacy_lcc": {
+    "entry": "assets/environments/stree/stree/retro street&shop.lcc",
+    "entry_sha256": "78cd697f9cc4d1d93965e3b64d24c70d8509f8def2366a295ba69bfd4e6a344f",
+    "version": "5.0",
+    "guid": "e1f51dddf505844bfda58d59dc5065cf",
+    "total_splats_including_lod": 28644068,
+    "bounds": {
+      "min": [
+        -50.5608711,
+        -30.0429764,
+        -3.7141697
+      ],
+      "max": [
+        26.3426609,
+        41.8074722,
+        10.5346289
+      ]
+    },
+    "role": "source_preserve_legacy_export",
+    "companions": [
+      {
+        "path": "assets/environments/stree/stree/index.bin",
+        "role": "Legacy LCC spatial index",
+        "exists": true,
+        "bytes": 1300,
+        "archive_inventory_bytes": 1300,
+        "size_matches_archive_inventory": true
+      },
+      {
+        "path": "assets/environments/stree/stree/data.bin",
+        "role": "Legacy LCC splat data",
+        "exists": true,
+        "bytes": 916610176,
+        "archive_inventory_bytes": 916610176,
+        "size_matches_archive_inventory": true
+      },
+      {
+        "path": "assets/environments/stree/stree/environment.bin",
+        "role": "Legacy LCC environment data",
+        "exists": true,
+        "bytes": 118208,
+        "archive_inventory_bytes": 118208,
+        "size_matches_archive_inventory": true
+      },
+      {
+        "path": "assets/environments/stree/stree/collision.lci",
+        "role": "Legacy LCC collision data",
+        "exists": true,
+        "bytes": 5459480,
+        "archive_inventory_bytes": 5459480,
+        "size_matches_archive_inventory": true
+      },
+      {
+        "path": "assets/environments/stree/stree/attrs.lcp",
+        "role": "LCC editor/viewer attributes and spawn information",
+        "exists": true,
+        "bytes": 3394,
+        "archive_inventory_bytes": 3394,
+        "size_matches_archive_inventory": true
+      },
+      {
+        "path": "assets/environments/stree/stree/thumb.jpg",
+        "role": "Legacy thumbnail",
+        "exists": true,
+        "bytes": 129571,
+        "archive_inventory_bytes": 129571,
+        "size_matches_archive_inventory": true
+      },
+      {
+        "path": "assets/environments/stree/stree/assets/poses.json",
+        "role": "Capture poses referenced by attrs.lcp",
+        "exists": true,
+        "bytes": 2054596,
+        "archive_inventory_bytes": 2054596,
+        "size_matches_archive_inventory": true
+      }
+    ],
+    "missing_companions": [],
+    "attrs_lcp_spawn_point": {
+      "position": [
+        0.0,
+        0.0,
+        1.6
+      ],
+      "rotation": [
+        0.7071068,
+        0.0,
+        0.0,
+        0.7071067
+      ]
+    },
+    "attrs_lcp_collider": {
+      "simpleMesh": {
+        "type": "ply",
+        "path": "collision.lci"
+      }
+    },
+    "caveat": "Descriptor does not enumerate binary filenames. Conventional companions and explicit attrs.lcp references are present; binary SDK loading and collisions are not gameplay verified."
+  },
+  "editor_project": {
+    "entry": "assets/environments/stree/stree/新建文件夹/121/121.lccproj",
+    "role": "LCC Scene Editor project source; not the web runtime entry",
+    "metadata": {
+      "version": "2.0.0",
+      "appVersion": "2.0.0",
+      "name": "121",
+      "guid": "410c785f-8da9-4bcd-a265-b3e536a91474",
+      "description": "XGrids all right reserved",
+      "createTime": "2026.06.04 09:55:17",
+      "modifyTime": "2026.06.04 10:38:00",
+      "isTemporary": false
+    },
+    "manifest_path": "assets/environments/stree/stree/新建文件夹/121/manifest.json",
+    "manifest_scenes": [
+      {
+        "reference": "scenes/3e714071-d4e5-4155-a2bb-9aec6c3b835c.usda",
+        "label": "场景_1",
+        "local_target": "assets/environments/stree/stree/新建文件夹/121/assets/scenes/3e714071-d4e5-4155-a2bb-9aec6c3b835c.usda",
+        "exists": true
+      }
+    ],
+    "manifest_default": "scenes/3e714071-d4e5-4155-a2bb-9aec6c3b835c.usda",
+    "usda_file_count": 11,
+    "usda_relative_references": [
+      {
+        "source": "assets/environments/stree/stree/新建文件夹/121/assets/scenes/3e714071-d4e5-4155-a2bb-9aec6c3b835c.usda",
+        "reference": "../asset_wrapper_tree/c23f0340-d07e-45d8-a0c4-c37a4cc520ff.usda",
+        "local_target": "assets/environments/stree/stree/新建文件夹/121/assets/asset_wrapper_tree/c23f0340-d07e-45d8-a0c4-c37a4cc520ff.usda",
+        "exists": true
+      },
+      {
+        "source": "assets/environments/stree/stree/新建文件夹/121/assets/scenes/3e714071-d4e5-4155-a2bb-9aec6c3b835c.usda",
+        "reference": "../spawn_points/91f37551-dddd-4790-ad76-5a003d7a6560.usda",
+        "local_target": "assets/environments/stree/stree/新建文件夹/121/assets/spawn_points/91f37551-dddd-4790-ad76-5a003d7a6560.usda",
+        "exists": true
+      },
+      {
+        "source": "assets/environments/stree/stree/新建文件夹/121/assets/scenes/3e714071-d4e5-4155-a2bb-9aec6c3b835c.usda",
+        "reference": "../lccs/68297367-0314-4bba-a139-333dec195f24.usda",
+        "local_target": "assets/environments/stree/stree/新建文件夹/121/assets/lccs/68297367-0314-4bba-a139-333dec195f24.usda",
+        "exists": true
+      },
+      {
+        "source": "assets/environments/stree/stree/新建文件夹/121/assets/scenes/3e714071-d4e5-4155-a2bb-9aec6c3b835c.usda",
+        "reference": "../models/50b73022-c503-4a4e-9cc7-40ad088e007b.usda",
+        "local_target": "assets/environments/stree/stree/新建文件夹/121/assets/models/50b73022-c503-4a4e-9cc7-40ad088e007b.usda",
+        "exists": true
+      },
+      {
+        "source": "assets/environments/stree/stree/新建文件夹/121/assets/scenes/3e714071-d4e5-4155-a2bb-9aec6c3b835c.usda",
+        "reference": "../measures/3464a6d1-c947-45cb-ac65-d6d65a77443a.usda",
+        "local_target": "assets/environments/stree/stree/新建文件夹/121/assets/measures/3464a6d1-c947-45cb-ac65-d6d65a77443a.usda",
+        "exists": true
+      },
+      {
+        "source": "assets/environments/stree/stree/新建文件夹/121/assets/scenes/3e714071-d4e5-4155-a2bb-9aec6c3b835c.usda",
+        "reference": "../annotations/6f1aa8b8-e2f9-4960-ab79-96585f751d21.usda",
+        "local_target": "assets/environments/stree/stree/新建文件夹/121/assets/annotations/6f1aa8b8-e2f9-4960-ab79-96585f751d21.usda",
+        "exists": true
+      },
+      {
+        "source": "assets/environments/stree/stree/新建文件夹/121/assets/scenes/3e714071-d4e5-4155-a2bb-9aec6c3b835c.usda",
+        "reference": "../3d_layout/b90511a9-9e84-40b7-a676-a74601422c10.usda",
+        "local_target": "assets/environments/stree/stree/新建文件夹/121/assets/3d_layout/b90511a9-9e84-40b7-a676-a74601422c10.usda",
+        "exists": true
+      },
+      {
+        "source": "assets/environments/stree/stree/新建文件夹/121/assets/scenes/3e714071-d4e5-4155-a2bb-9aec6c3b835c.usda",
+        "reference": "../viewpointplugin/a489104a-5618-4d24-aba5-d49e05f72d39.usda",
+        "local_target": "assets/environments/stree/stree/新建文件夹/121/assets/viewpointplugin/a489104a-5618-4d24-aba5-d49e05f72d39.usda",
+        "exists": true
+      },
+      {
+        "source": "assets/environments/stree/stree/新建文件夹/121/assets/scenes/3e714071-d4e5-4155-a2bb-9aec6c3b835c.usda",
+        "reference": "../groups/18ff607b-6e4a-4910-9eee-731339e553f0.usda",
+        "local_target": "assets/environments/stree/stree/新建文件夹/121/assets/groups/18ff607b-6e4a-4910-9eee-731339e553f0.usda",
+        "exists": true
+      }
+    ],
+    "missing_usda_relative_references": [],
+    "nonportable_absolute_asset_paths": [
+      {
+        "source": "assets/environments/stree/stree/新建文件夹/121/assets/lccs/68297367-0314-4bba-a139-333dec195f24.usda",
+        "original_absolute_path": "G:\\lcc data\\5.日本街\\新建文件夹 (2)\\retro street&shop\\retro street&shop.lcc2",
+        "status": "nonportable_source_machine_path",
+        "supplied_local_equivalent": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/retro street&shop.lcc2",
+        "local_equivalent_exists": true
+      },
+      {
+        "source": "assets/environments/stree/stree/新建文件夹/121/assets/lccs/68297367-0314-4bba-a139-333dec195f24.usda",
+        "original_absolute_path": "G:\\lcc data\\5.日本街\\新建文件夹 (2)\\retro street&shop\\data\\mesh",
+        "status": "nonportable_source_machine_path",
+        "supplied_local_equivalent": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/mesh",
+        "local_equivalent_exists": true
+      },
+      {
+        "source": "assets/environments/stree/stree/新建文件夹/121/assets/lccs/68297367-0314-4bba-a139-333dec195f24.usda",
+        "original_absolute_path": "G:\\lcc data\\5.日本街\\新建文件夹 (2)\\retro street&shop\\data\\3dgs\\env.sog",
+        "status": "nonportable_source_machine_path",
+        "supplied_local_equivalent": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/data/3dgs/env.sog",
+        "local_equivalent_exists": true
+      },
+      {
+        "source": "assets/environments/stree/stree/新建文件夹/121/assets/lccs/68297367-0314-4bba-a139-333dec195f24.usda",
+        "original_absolute_path": "G:\\lcc data\\5.日本街\\新建文件夹 (2)\\retro street&shop\\info\\poses.json",
+        "status": "nonportable_source_machine_path",
+        "supplied_local_equivalent": "assets/environments/stree/stree/新建文件夹 (2)/retro street&shop/info/poses.json",
+        "local_equivalent_exists": true
+      }
+    ],
+    "spawn_points_usda": "assets/environments/stree/stree/新建文件夹/121/assets/spawn_points/91f37551-dddd-4790-ad76-5a003d7a6560.usda",
+    "spawn_note": "Supplied Self and Avatar transforms exist in project USDA (metersPerUnit=1, upAxis=Y); coordinate conversion must be checked before web gameplay use.",
+    "action": "Preserve source project unchanged. If reopening in editor, relink original G: paths to supplied local equivalents in a derived project copy."
+  },
+  "nested_autosave": {
+    "path": "assets/environments/stree/stree/新建文件夹/121/autosave/20260604103759.zip",
+    "role": "Editor project autosave snapshot; no separate scene model payload",
+    "sha256": "354ecd7ad3d782937764453d13bf80f17a70085464fe2f1484500943de2ac5c2",
+    "read_only_zip_crc_verified": true,
+    "entry_count": 14,
+    "all_members_match_loose_project_files": false,
+    "identical_member_count": 13,
+    "difference_note": "Only 121.lccproj differs from the loose project: its GUID and createTime differ. The other 13 autosave files match their loose project equivalents by SHA256.",
+    "members": [
+      {
+        "path": "121.lccproj",
+        "bytes": 234,
+        "sha256": "8081b4db975eec1510d5fd7189aaa266d378f28e336e05ba4ff29b3c21e513ce",
+        "loose_project_file": "assets/environments/stree/stree/新建文件夹/121/121.lccproj",
+        "matches_loose_project_file": false
+      },
+      {
+        "path": "assets/3d_layout/b90511a9-9e84-40b7-a676-a74601422c10.usda",
+        "bytes": 368,
+        "sha256": "d9ffb8016285978c30f96b07c3386e56f9b7bbcf24d428b0ffc84b6b32a24765",
+        "loose_project_file": "assets/environments/stree/stree/新建文件夹/121/assets/3d_layout/b90511a9-9e84-40b7-a676-a74601422c10.usda",
+        "matches_loose_project_file": true
+      },
+      {
+        "path": "assets/annotations/6f1aa8b8-e2f9-4960-ab79-96585f751d21.usda",
+        "bytes": 148,
+        "sha256": "4997182af183c7994ae54a4ffb52b6f30e2ae2bd75480e4a9d7629ba7c80ab62",
+        "loose_project_file": "assets/environments/stree/stree/新建文件夹/121/assets/annotations/6f1aa8b8-e2f9-4960-ab79-96585f751d21.usda",
+        "matches_loose_project_file": true
+      },
+      {
+        "path": "assets/asset_wrapper_tree/5163c9ff-4a69-438b-81c1-0f60264b14ae.usda",
+        "bytes": 904,
+        "sha256": "56a3630b39967f172abe0d42395f439e853f314c6fe1b9f3980508c4b7d53b06",
+        "loose_project_file": "assets/environments/stree/stree/新建文件夹/121/assets/asset_wrapper_tree/5163c9ff-4a69-438b-81c1-0f60264b14ae.usda",
+        "matches_loose_project_file": true
+      },
+      {
+        "path": "assets/asset_wrapper_tree/c23f0340-d07e-45d8-a0c4-c37a4cc520ff.usda",
+        "bytes": 2059,
+        "sha256": "9a239c1e0fe111cc969a56c96fdc1ac27a96ada766eef80ce441e0691eb178a1",
+        "loose_project_file": "assets/environments/stree/stree/新建文件夹/121/assets/asset_wrapper_tree/c23f0340-d07e-45d8-a0c4-c37a4cc520ff.usda",
+        "matches_loose_project_file": true
+      },
+      {
+        "path": "assets/groups/18ff607b-6e4a-4910-9eee-731339e553f0.usda",
+        "bytes": 138,
+        "sha256": "e15d4411e754552f0b3e2ae080e683540e6f0e29506daff971ced87df189318e",
+        "loose_project_file": "assets/environments/stree/stree/新建文件夹/121/assets/groups/18ff607b-6e4a-4910-9eee-731339e553f0.usda",
+        "matches_loose_project_file": true
+      },
+      {
+        "path": "assets/lccs/68297367-0314-4bba-a139-333dec195f24.usda",
+        "bytes": 1521,
+        "sha256": "4df4dd4164f617a52a818cd343eea0f80e3ed6d5122fa88885c97710dafd9a97",
+        "loose_project_file": "assets/environments/stree/stree/新建文件夹/121/assets/lccs/68297367-0314-4bba-a139-333dec195f24.usda",
+        "matches_loose_project_file": true
+      },
+      {
+        "path": "assets/measures/3464a6d1-c947-45cb-ac65-d6d65a77443a.usda",
+        "bytes": 136,
+        "sha256": "e6739bac6fda62d409f45e776cf1f73293fba8ba386ae4714ff57589d5a614e6",
+        "loose_project_file": "assets/environments/stree/stree/新建文件夹/121/assets/measures/3464a6d1-c947-45cb-ac65-d6d65a77443a.usda",
+        "matches_loose_project_file": true
+      },
+      {
+        "path": "assets/models/50b73022-c503-4a4e-9cc7-40ad088e007b.usda",
+        "bytes": 134,
+        "sha256": "40c9b289c5f2710a610a186a4e27906792f37a81d92061732008a927a664534b",
+        "loose_project_file": "assets/environments/stree/stree/新建文件夹/121/assets/models/50b73022-c503-4a4e-9cc7-40ad088e007b.usda",
+        "matches_loose_project_file": true
+      },
+      {
+        "path": "assets/scenes/3e714071-d4e5-4155-a2bb-9aec6c3b835c.usda",
+        "bytes": 1875,
+        "sha256": "e147b94b6b716c1f0238dc90bb6d596a829ddbce09f25d37c5fb64fca02656b6",
+        "loose_project_file": "assets/environments/stree/stree/新建文件夹/121/assets/scenes/3e714071-d4e5-4155-a2bb-9aec6c3b835c.usda",
+        "matches_loose_project_file": true
+      },
+      {
+        "path": "assets/spawn_points/91f37551-dddd-4790-ad76-5a003d7a6560.usda",
+        "bytes": 909,
+        "sha256": "a31224b03ad9502cfd614a926a5ea9ad97b73d54f0b53365113388b3ef6a4939",
+        "loose_project_file": "assets/environments/stree/stree/新建文件夹/121/assets/spawn_points/91f37551-dddd-4790-ad76-5a003d7a6560.usda",
+        "matches_loose_project_file": true
+      },
+      {
+        "path": "assets/viewpointplugin/a489104a-5618-4d24-aba5-d49e05f72d39.usda",
+        "bytes": 144,
+        "sha256": "f10a3afe42c58df77a8b6c486a9dc09e97b52878f476f5173ec917252f8d2e0e",
+        "loose_project_file": "assets/environments/stree/stree/新建文件夹/121/assets/viewpointplugin/a489104a-5618-4d24-aba5-d49e05f72d39.usda",
+        "matches_loose_project_file": true
+      },
+      {
+        "path": "manifest.json",
+        "bytes": 156,
+        "sha256": "16fc2ff393f16d49cbc5d99c9a5849593b429884c8e142c03549250069628bcc",
+        "loose_project_file": "assets/environments/stree/stree/新建文件夹/121/manifest.json",
+        "matches_loose_project_file": true
+      },
+      {
+        "path": "project_settings.json",
+        "bytes": 22,
+        "sha256": "39e33f16a4a0992ec0c5142d66693083700a560900268034765aa68da257fadb",
+        "loose_project_file": "assets/environments/stree/stree/新建文件夹/121/project_settings.json",
+        "matches_loose_project_file": true
+      }
+    ],
+    "extracted": false
+  },
+  "missing_runtime_references": [],
+  "collision_status": "supplied_not_gameplay_verified"
+}

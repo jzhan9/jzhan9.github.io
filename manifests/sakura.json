@@ -1,0 +1,57 @@
+{
+  "id": "101GIPxpjYOq2DYiWT4IDwWSwI5nGFPr6",
+  "name": "sakura.zip",
+  "bytes": 715956,
+  "destination": "assets/characters/sakura",
+  "archive_sha256": "1234325703d7359516e15cbfa48cb6bac055ac1068fb0e3c237f7c133b7af57a",
+  "uncompressed_bytes": 722347,
+  "file_count": 2,
+  "extensions": {
+    ".sog": 1,
+    ".lcc2": 1
+  },
+  "members": [
+    {
+      "path": "sakura/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "sakura/point_cloud/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "sakura/point_cloud/data/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "sakura/point_cloud/data/3dgs/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "sakura/point_cloud/data/3dgs/0_0.sog",
+      "bytes": 719445,
+      "crc32": "7c8351ea"
+    },
+    {
+      "path": "sakura/point_cloud/new_data/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "sakura/point_cloud/new_data/meta/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "sakura/point_cloud/point_cloud.lcc2",
+      "bytes": 2902,
+      "crc32": "3fe80b04"
+    }
+  ],
+  "prepared_at_utc": "2026-11-07T17:15:46.022365+00:00",
+  "zip_crc_verified": true
+}

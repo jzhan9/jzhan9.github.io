@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "playable_floor_ids": ["plant_2f"],
+  "initial_floor": "plant_2f",
+  "floor_labels": {"plant_2f": "Printing floor"},
+  "notes": "Single-floor game. The original floor catalogue, other scans and navigation evidence remain available for previews and future work."
+}

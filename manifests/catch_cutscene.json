@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-11-22",
+  "game_url": "http://127.0.0.1:8765/game/",
+  "version": "Shocked catch close-up and opaque scan-spike cleanup",
+  "environment": {"playable_floors":["plant_2f"],"label":"Printing floor","hiding_places":3,"active_floor_links":0,"config":"config/game.json","other_scans_preserved":true},
+  "cutscene": {
+    "trigger": "Existing successful E interaction with range, height and line-of-sight checks",
+    "duration_seconds": 3.2,
+    "camera_motion_seconds": 2.65,
+    "fov": [52,38],
+    "path": "Clear frontal or near-frontal SDK ray-planned route with dynamic collision and 0.48m face clearance",
+    "portrait_framing": "0.90m raised-hand span where space permits; 1.10m/0.86m closer frontal positions fit narrow aisles",
+    "face_target_local": [0,1.51,0.025],
+    "presentation": "Letterbox, hidden player/search glow, soft camera-side face light, final pose retained. Win card and wordless bubble follow the shot.",
+    "pause": "Escape, Pause, Settings or focus/visibility interruption freeze camera and animation",
+    "replay": "Restores original camera/FOV, player visibility, input and a fresh search"
+  },
+  "shocked_asset": {
+    "file": "runtime_assets/animated_characters/sakura/sakura.glb",
+    "sha256": "bd18a89c0dc4fc406567693941a027b372ab0f8e56801ae38a40ad9e7a849711",
+    "bytes": 5467976,
+    "clip": "shocked",
+    "duration_seconds": 1.6,
+    "features": "Raised open hands, widened upper lids, raised brows and open jaw; final surprise held",
+    "existing_nine_clips_and_embedded_sections_preserved": true,
+    "roundtrip": "reports/sakura-shocked-roundtrip.json",
+    "preparation": ["tools/add_sakura_shocked.py","tools/validate_sakura_shocked.py"]
+  },
+  "scan_spikes": {
+    "method": "All-opacity/all-height needle and ribbon rejection, independent of the old ground-plane exemption",
+    "needles": "Above8cm sigma at middle/largest<0.04, or above12cm at ratio<0.08",
+    "ribbons": "Above28cm with two narrow axes",
+    "distant_allowance": "Bounded to1–1.5x rather than unbounded coarse-spike protection",
+    "protected": "Broad floor planes, fine surfaces and normal sharp machine edges",
+    "measured_data": "reports/scan-spike-sampling.json",
+    "original_scan_and_collision_geometry_modified": false,
+    "limit": "Shape filtering may trim genuine very thin wires/rails and cannot semantically identify or reconstruct every damaged scanned surface."
+  },
+  "checks": {
+    "automated": {"passed":150,"failed":0,"report":"reports/catch-cutscene-tests.tap"},
+    "browser": {"passed":11,"failed":0,"console_errors":0,"report":"reports/catch-cutscene-browser-checks.json"},
+    "assets": "reports/animated-character-validation.json",
+    "scope": "Native first-aisle catch plus west/east catches from exact recorded close route nodes, normal interaction gates, clear moving frontal shots at all three spots, pause/menu freeze-resume, held shock, bubble timing, replay restoration and single-floor selection."
+  },
+  "evidence": {
+    "cinematic": "reports/catch-cutscene-final.jpg",
+    "tight_closeup": "reports/catch-cutscene-closeup.jpg",
+    "far_line": "reports/catch-cutscene-east.jpg",
+    "authored_face": "reports/sakura-shocked-roundtrip-face.png"
+  },
+  "original_downloads_preserved": true,
+  "publishing_performed": false
+}

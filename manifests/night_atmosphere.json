@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "current_industrial_atmosphere": "manifests/industrial_atmosphere.json",
+  "current_layered_palette": "manifests/layered_atmosphere.json",
+  "historical_palette_notes": "Earlier blue atmosphere and layered-palette evidence are retained. Current lighting and mist are documented in current_industrial_atmosphere.",
+  "checked_date": "2026-11-22",
+  "game_url": "http://127.0.0.1:8765/game/",
+  "source": [
+    "src/EnvironmentAppearance.js",
+    "src/CornerAtmosphere.js",
+    "src/CharacterAppearance.js",
+    "src/FloorManager.js",
+    "src/GameApp.js",
+    "game/game.css"
+  ],
+  "appearance": {
+    "hdr_capture_limit": "Peak-limit capture RGB above 1 while retaining hue before the night grade, to prevent daylight-bright scan patches",
+    "palette": "Industrial horror: strong blue ambient shadows, softer tint in highlights, 74-80% retained saturation, dark navy distance haze, blue mist and black CSS vignette below the HUD",
+    "corner_shadows": "Three soft world-space ellipsoid masks per floor, applied to the captured scan colours",
+    "mist": "Nine low, slowly drifting blue procedural billboards, with stronger opacity, in one instanced draw per floor; depth test on, depth write off",
+    "characters": "Night exposure offsets of -1.05 for New Man and -0.70 for Sakura, retained across floor changes",
+    "sakura_aura": "Existing warm gold aura retained",
+    "physical_relighting": false,
+    "new_postprocess_render_targets": 0,
+    "source_assets_modified": false,
+    "vendor_code_modified": false,
+    "collision_geometry_modified": false
+  },
+  "automated_checks": {
+    "checked_date": "2026-11-19",
+    "command": "node --experimental-vm-modules --test tests/*.test.mjs",
+    "passed": 75,
+    "failed": 0,
+    "coverage": [
+      "Patch actual SDK vertex and fragment shaders while preserving placement, alpha, clipping and depth outputs",
+      "Retain live streaming uniforms and isolate material changes from actors and depth proxies",
+      "Validate all three floor profiles and camera depth range changes",
+      "Retain character night exposure across floor changes",
+      "Mist stays low, pauses its drift and releases geometry/material resources between floors",
+      "Existing controls, collision, search, settings and frame pacing regressions"
+    ]
+  },
+  "browser_checks": {
+    "baseline_date": "2026-11-19",
+    "baseline_palette": "Previous cold-blue atmosphere; retained as historical evidence",
+    "plant_2f": {"loaded": true, "graded_materials": 1, "shadow_pockets": 3, "mist_wisps": 9, "javascript_or_shader_errors": 0, "screenshot": "reports/spooky-plant-2f.jpg"},
+    "plant_3f": {"loaded": true, "graded_materials": 1, "shadow_pockets": 3, "mist_wisps": 9, "javascript_or_shader_errors": 0, "screenshot": "reports/spooky-plant-3f.jpg"},
+    "plant_rooftop": {"loaded": true, "graded_materials": 1, "shadow_pockets": 3, "mist_wisps": 9, "javascript_or_shader_errors": 0, "screenshot": "reports/spooky-plant-rooftop.jpg"},
+    "observed": "Cold-blue environment visible with readable nearby floor surfaces and Sakura's warm glow",
+    "performance_limit": "The embedded preview was background-throttled to around 1 FPS. This is not a comparable performance benchmark; no new FPS improvement is claimed."
+  },
+  "palette_revision_checks": {
+    "checked_date": "2026-11-22",
+    "command": "node --experimental-vm-modules --test tests/environment-appearance.test.mjs tests/character-appearance.test.mjs",
+    "passed": 9,
+    "failed": 0,
+    "floors_configured": ["plant_2f", "plant_3f", "plant_rooftop"],
+    "second_floor_browser": {
+      "observed": "Strong blue ambient colour on machinery and ceiling, deeper corner shadows and low blue mist; nearby floor, equipment details and New Man remain readable",
+      "javascript_or_shader_errors": 0,
+      "screenshot": "reports/horror-blue-plant-2f.jpg"
+    },
+    "scope": "Luminance-weighted cool colour grading softens blue in highlights and strengthens it in ambient shadows. Deeper local shadow masks, denser navy distance haze and stronger blue mist apply across all floors. No new geometry, draw calls, render targets, controls or collision changes. Remaining floor profiles covered by the appearance checks."
+  },
+  "evidence": {"second_floor_state": "reports/spooky-plant-2f-state.json"},
+  "scan_cleanup_and_stamina": "manifests/scan_cleanup_and_stamina.json",
+  "local_launcher": "Start game.cmd uses the existing Python server or the dependency-free Node.js fallback when Python 3.12 is unavailable. Both are local only."
+}

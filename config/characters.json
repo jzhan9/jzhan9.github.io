@@ -1,0 +1,57 @@
+{
+  "schema_version": 2,
+  "local_axes": "Y up; feet at origin; forward -Z",
+  "render_mode": "animated_mesh",
+  "legacy_scan_config": "config/character-scans.json",
+  "characters": {
+    "new_man": {
+      "id": "new_man",
+      "format": "GLB",
+      "entry_path": "runtime_assets/animated_characters/new_man/new_man.glb",
+      "height": 1.75,
+      "forward_axis": "-Z",
+      "visual_scale": 1,
+      "animations": {
+        "idle": "idle",
+        "walk": "walk",
+        "run": "run"
+      },
+      "walk_speed": 2.1,
+      "run_speed": 3.8,
+      "walk_cycle_seconds": 0.85,
+      "run_cycle_seconds": 0.62,
+      "crossfade_seconds": 0.18,
+      "airborne_pose_time": 0.1,
+      "asset_manifest": "manifests/new_man_mesh.json",
+      "notes": "Standard PBR skinned mesh. Authentic idle/walk plus a distinct authored in-place sprint with torso lean, bent-elbow arm pumps and stronger knee action. Smooth visual turning. Controller jump holds a steady idle pose; original walk clipping remains accepted.",
+      "asset_version": "09d48ea522ecba40"
+    },
+    "sakura": {
+      "id": "sakura",
+      "format": "GLB",
+      "entry_path": "runtime_assets/animated_characters/sakura/sakura.glb",
+      "height": 1.65,
+      "forward_axis": "-Z",
+      "visual_scale": 1,
+      "animations": {
+        "idle": "idle",
+        "talk": "cycle_talking",
+        "scared": "scared",
+        "shocked": "shocked",
+        "walk": "walk",
+        "run": "run",
+        "jump": "jump_loop",
+        "jump_start": "jump_start",
+        "jump_falling": "jump_falling",
+        "jump_end": "jump_end"
+      },
+      "walk_speed": 1.1,
+      "run_speed": 3.4,
+      "run_cycle_seconds": 0.48,
+      "crossfade_seconds": 0.2,
+      "asset_manifest": "manifests/sakura_mesh.json",
+      "notes": "Standard PBR mesh. Scared startle/cower, faster authored Run and a distinct arms-up/wide-eyed shocked pose for the catch close-up. Existing facial talking remains available; the found view holds surprise with a wordless storm-cloud bubble.",
+      "asset_version": "bd18a89c0dc4fc40"
+    }
+  }
+}

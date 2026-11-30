@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "scene_id": "plant_2f",
+  "original_assets_modified": false,
+  "method": "Capture trajectory selection, vertical mesh raycasts, sampled point-to-triangle clearance along a 1.75m human body. Native to world=(-x,z,y).",
+  "scene_entry": "assets/environments/printing_plant/PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/2F_印刷室.lcc2",
+  "pose_file": "assets/environments/printing_plant/PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/info/poses.json",
+  "total_capture_poses": 29737,
+  "mesh_triangles_in_local_roi": 2976,
+  "spawn_goal_horizontal_distance": 5.925033533171268,
+  "waypoints": [
+    {
+      "capture_pose_index": 2800,
+      "capture_native_position": [
+        -2.304244,
+        -1.909865,
+        0.941186
+      ],
+      "position": [
+        2.304244,
+        -0.5436978154136793,
+        -1.909865
+      ],
+      "sampled_clearance": 0.4834240622123109
+    },
+    {
+      "capture_pose_index": 3200,
+      "capture_native_position": [
+        -2.513227,
+        -3.481344,
+        0.747906
+      ],
+      "position": [
+        2.513227,
+        -0.5208739241038676,
+        -3.481344
+      ],
+      "sampled_clearance": 1.0
+    },
+    {
+      "capture_pose_index": 3400,
+      "capture_native_position": [
+        -3.065088,
+        -4.095504,
+        1.339607
+      ],
+      "position": [
+        3.065088,
+        -0.5675013837532168,
+        -4.095504
+      ],
+      "sampled_clearance": 1.0
+    },
+    {
+      "capture_pose_index": 9200,
+      "capture_native_position": [
+        -2.925456,
+        -5.232747,
+        1.456938
+      ],
+      "position": [
+        2.925456,
+        -0.5539077462431624,
+        -5.232747
+      ],
+      "sampled_clearance": 1.0
+    },
+    {
+      "capture_pose_index": 3700,
+      "capture_native_position": [
+        -3.024442,
+        -7.790965,
+        0.803878
+      ],
+      "position": [
+        3.024442,
+        -0.5372693969798574,
+        -7.790965
+      ],
+      "sampled_clearance": 0.3738199874571225
+    }
+  ],
+  "route_sample_spacing_max": 0.1,
+  "route_samples": 63,
+  "route_min_sampled_clearance": 0.47209513820347576,
+  "route_samples_below_0_29_clearance": [],
+  "rejected_route_notes": [
+    "The earlier route north of spawn had obstructions near X2.2/Z-.5,-1.1.",
+    "Extending south beyond goal had obstructions near X3.04/Z-8.16 andX3.06/Z-8.82.",
+    "Selected route lies between these obstructions."
+  ],
+  "caveats": [
+    "Sampled clearances are not a complete swept capsule proof.",
+    "Final browser playtesting required.",
+    "Floor heights measured from supplied collision triangles.",
+    "Clearance capped at1m where no nearby wall found."
+  ]
+}

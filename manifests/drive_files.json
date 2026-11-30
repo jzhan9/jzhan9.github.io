@@ -1,0 +1,29 @@
+{
+  "folder_url": "https://drive.google.com/drive/folders/1FtvY44cyTMmjE8TNXrJFrwSjGmQFVL_z",
+  "files": [
+    {
+      "id": "1zk4weAd44_JQo7P7r-SdkDofs1Png8lf",
+      "name": "new_man.zip",
+      "bytes": 14085272,
+      "destination": "assets/characters/new_man"
+    },
+    {
+      "id": "101GIPxpjYOq2DYiWT4IDwWSwI5nGFPr6",
+      "name": "sakura.zip",
+      "bytes": 715956,
+      "destination": "assets/characters/sakura"
+    },
+    {
+      "id": "1_eVkMgxuyf2yVeVVs_gJWXqIvB18JXDN",
+      "name": "PortalCam_東日印刷.zip",
+      "bytes": 1207962989,
+      "destination": "assets/environments/printing_plant"
+    },
+    {
+      "id": "17qfVfcw6g2J0PEXCSQqnw9S5b7O2H1hR",
+      "name": "stree.zip",
+      "bytes": 1429810470,
+      "destination": "assets/environments/stree"
+    }
+  ]
+}

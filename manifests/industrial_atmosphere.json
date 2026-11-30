@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-11-23",
+  "version": "Practical light sources, directional pools and moving atmospheric depth",
+  "game_url": "http://127.0.0.1:8765/game/",
+  "active_floor": "plant_2f",
+  "source": ["src/IndustrialAtmosphere.js", "src/EnvironmentAppearance.js", "src/CornerAtmosphere.js", "src/CharacterSceneLighting.js", "src/FloorManager.js", "src/GameApp.js"],
+  "practical_lights": {
+    "count": 4,
+    "shared_data": "src/IndustrialAtmosphere.js:PRACTICAL_LIGHTS",
+    "anchors": [
+      {"id":"aisle-amber","position":[3.1,1.98,-2.6],"anchor_y":2.08},
+      {"id":"press-cool","position":[12,4.35,-2.2],"anchor_y":4.50},
+      {"id":"service-red","position":[7.1,1.8,5.4],"anchor_y":2.20},
+      {"id":"entry-cool","position":[0.4,2,-4.2],"anchor_y":2.12}
+    ],
+    "placement": "Mount heights and the fourth light's entry sightline checked against the supplied collision PLY geometry. Visible supports meet captured overhead surfaces.",
+    "mesh_point_lights": 4,
+    "shadow_maps": 0,
+    "modulation": "Slow, small breathing shared by lens, mesh point lights, scan pools, shafts and dust; paused during menus/pause."
+  },
+  "environment_shading": {
+    "description": "Darker unlit ambient areas contrast with narrow downward warm/cool pools, a small red service accent, deeper charcoal recesses and height-weighted distance haze.",
+    "floor_bands": "Soft, local grate-like shading under overhead lights, limited to low surfaces and at most 22% strength.",
+    "method": "Art-directed captured-surface illumination. Spatial gain/fill is computed per Gaussian quad vertex and passed to the fragment colour stage; the affine combination retains the sequential lighting result while reducing repeated fragment work.",
+    "alpha_clipping_depth_or_splat_positions_changed": false,
+    "real_time_environment_cast_shadows": false
+  },
+  "atmospheric_geometry": {
+    "mist_pockets": 6,
+    "mist_wisps": 18,
+    "mist_draws": 1,
+    "shaft_ribbons": 12,
+    "dust_motes": 128,
+    "practical_geometry_batches": 4,
+    "depth_tested": true,
+    "shafts_dust_mist_depth_write": false,
+    "new_fullscreen_passes_or_render_targets": 0,
+    "description": "Distinct densities, colours, sizes and drift rates, irregular procedural edges and near-camera/height fading keep the mist local. Shafts/dust are occluded by the existing depth proxies and characters."
+  },
+  "graphics_settings": {
+    "performance": "Fixture housings and lenses remain; shafts and dust are hidden, leaving two practical geometry batches plus the mist batch.",
+    "balanced_high_ultra": "All four practical geometry batches plus the mist batch.",
+    "original_user_settings_restored": true
+  },
+  "checks": {
+    "automated": {"passed":185,"failed":0,"command":"node --experimental-vm-modules --test tests/*.test.mjs","report":"reports/industrial-atmosphere-tests.tap"},
+    "browser": {"passed":7,"failed":0,"javascript_or_shader_errors":0,"report":"reports/industrial-atmosphere-browser-checks.json","scope":"Entry and service-area visual checks, actual shader compilation, graphics gating/restoration, frozen pause clock and native walking."}
+  },
+  "screenshots": {"entry":"reports/industrial-atmosphere-entry.jpg","service_area":"reports/industrial-atmosphere-service.jpg"},
+  "preservation": {"original_assets_edited":false,"character_assets_edited":false,"collision_or_navigation_changed":false,"controls_changed":false,"archived_floor_appearance_changed":false,"publishing_performed":false},
+  "limitations": [
+    "The scan retains baked lighting and reconstruction softness. Gaussian pools and grate shading are stylized surface changes, not reconstructed physically calculated cast shadows.",
+    "Shafts are depth-tested soft ribbon volumes. They do not perform full volumetric ray marching.",
+    "Entry timing is a single-view observation, not a controlled performance benchmark or FPS guarantee.",
+    "The long-aisle fixture was configured from sampled geometry but was not separately photographed in this browser run. Full NPC pursuit and every hiding route were not re-walked for this appearance change."
+  ]
+}

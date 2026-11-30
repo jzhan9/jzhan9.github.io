@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-11-22",
+  "version": "Cleared stair infrastructure and onward aisle escapes",
+  "game_url": "http://127.0.0.1:8765/game/",
+  "active_floor": "plant_2f",
+  "repair_data": "src/PrintingRoomRepairs.js",
+  "scan_repair": {
+    "lower_bounds": {"min": [3.8, -0.9, 4.9], "max": [6.9, 6.8, 8.1]},
+    "upper_bounds": {"min": [3.8, 1.8, 4.3], "max": [6.9, 6.8, 8.5]},
+    "replacement_floor_y": -0.6,
+    "back_guard_top_y": 0.5,
+    "method": "The same world boxes remove Gaussian fragments and precisely clip depth/collision triangles. A local triangle grid retains neighbouring machinery, replaces the floor and adds the matching solid back guard. Unaffected queries delegate to the original SDK. The SDK render object remains unchanged.",
+    "source_triangles": 652971,
+    "local_source_triangles": 43433,
+    "source_triangles_clipped": 6013,
+    "retained_local_triangles": 39718,
+    "main_press_retained": true,
+    "original_scan_files_modified": false,
+    "coordinate_evidence": ["reports/printing-room-map.png", "reports/printing-room-map-section.png"]
+  },
+  "sakura_escape": {
+    "run_speed_m_s": 3.4,
+    "new_man_sprint_m_s": 3.8,
+    "opening_route_length_m": 17.0627,
+    "method": "A cached graph of recorded hiding-place aisles chooses safe live-validated connectors and onward waypoints. She can move laterally or temporarily closer outside the catch buffer, rather than only retreating straight away. Iterative capsule resolution and footprint support let her pass rough scan contacts without crossing walls or drops.",
+    "bounds": "Graph travel may exceed the old 8m anchor radius only within the recorded corridor envelope. Stair/arrival paths are excluded. Legacy retreat remains bounded when no graph route is usable.",
+    "live_opening_position": [9.315, -0.555, -2.2],
+    "live_opening_player_distance_m": 7.017,
+    "live_native_catch_distance_m": 1.288
+  },
+  "checks": {
+    "unit_tests": {"passed": 180, "failed": 0, "command": "node --experimental-vm-modules --test tests/*.test.mjs", "report": "reports/aisle-repair-tests.tap"},
+    "walking_routes": {"passed": 5, "failed": 0, "report": "reports/aisle-repair-routes.json", "scope": "All three hiding-place endpoints plus a crossing and a turn/exit through the repaired floor. Detached normal PlayerController, <=3.5cm steps, actual active SDK/local-repair collision queries, no jump."},
+    "browser": {"passed": 9, "failed": 0, "console_errors": 0, "report": "reports/aisle-repair-browser-checks.json", "scope": "Opening escape, continued native sprint pursuit and successful catch; repaired-floor walking/turning, safe guard contact and exit, jump/landing, pause/resume, route probe and errors."},
+    "offline_source_geometry": {"passed": 36, "failed": 0, "report": "reports/scene-repair-geometry-checks.json", "command": "node --experimental-vm-modules tools/check_scene_repairs.mjs", "scope": "Actual PLY geometry and derived repair; SDK ray delegation is mocked null in this offline check, separately exercised by browser tests."}
+  },
+  "evidence": {"before": "reports/service-walkway-before.jpg", "after": "reports/service-walkway-after.jpg"},
+  "preservation": {"character_glbs_modified": false, "original_downloads_and_scans_modified": false, "settings_and_controls_retained": true, "publishing_performed": false},
+  "limitations": [
+    "This is a targeted removal/replacement of the unused stair section. Other baked scan softness remains.",
+    "The native chase included inspection pauses; continuous frame-rate/stamina pursuit is covered by automated tests.",
+    "Other hiding-place endpoints were re-walked, but their complete NPC escapes were not individually pursued in this browser run. Sakura can still be cornered at a real dead end.",
+    "Existing character limb clipping, foot sliding and New Man's held jump pose remain. External-browser pointer lock was not retested."
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "asset_id": "plant_2f",
+  "title": "Find Sakura",
+  "spawn": [
+    2.304244,
+    -0.5436978154136793,
+    -1.909865
+  ],
+  "spawn_yaw": -0.12185304232621855,
+  "sakura": [
+    3.024442,
+    -0.5372693969798574,
+    -7.790965
+  ],
+  "sakura_yaw": 3.0197396112635744,
+  "interaction_radius": 1.8,
+  "waypoints": [
+    [
+      2.304244,
+      -0.5436978154136793,
+      -1.909865
+    ],
+    [
+      2.513227,
+      -0.5208739241038676,
+      -3.481344
+    ],
+    [
+      3.065088,
+      -0.5675013837532168,
+      -4.095504
+    ],
+    [
+      2.925456,
+      -0.5539077462431624,
+      -5.232747
+    ],
+    [
+      3.024442,
+      -0.5372693969798574,
+      -7.790965
+    ]
+  ],
+  "fall_reset_y": -4,
+  "layout_status": "browser_playtested_selected_aisle",
+  "notes": [
+    "Coordinates are Y-up world coordinates using scene matrix(-x,z,y).",
+    "Floor is around Y=-0.55.",
+    "Selected aisle browser-playtested with actual SDK floor/capsule collision and reachable Sakura."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "superseded_by": "manifests/industrial_atmosphere.json",
+  "checked_date": "2026-11-23",
+  "game_url": "http://127.0.0.1:8765/game/",
+  "version": "Layered industrial night palette and charcoal corner shadows",
+  "active_floor": "plant_2f",
+  "source": ["src/EnvironmentAppearance.js", "src/CornerAtmosphere.js"],
+  "appearance": {
+    "ambient": "Cool ambient tones with near-neutral captured highlights and 82% retained saturation",
+    "colour_regions": ["Muted warm entrance/control-panel surfaces", "Subtle green cast along the central machinery", "Cooler far printing line"],
+    "method": "Three fixed, softly blended world-space multiplicative colour regions applied to the captured scan surfaces. These are art-directed colour changes, not new physically calculated lighting or cast shadows.",
+    "corner_shadows": "Deeper west, rear-press and far-corner masks, shifting toward charcoal instead of saturated blue. Main walking aisles stay outside the darkest centres.",
+    "shadow_strengths": [0.72, 0.66, 0.74],
+    "haze": "Less saturated slate haze, beginning farther away; corner shadows reduce haze fill so recesses stay dark",
+    "mist": "Nine low neutral-grey wisps, still one instanced draw",
+    "new_postprocess_passes": 0,
+    "new_render_targets": 0,
+    "source_assets_modified": false,
+    "collision_or_controls_modified": false,
+    "archived_floor_palettes_modified": false
+  },
+  "automated_checks": {
+    "command": "node --experimental-vm-modules --test tests/*.test.mjs",
+    "passed": 180,
+    "failed": 0,
+    "report": "reports/layered-atmosphere-tests.tap",
+    "appearance_checks": 16
+  },
+  "browser_evidence": "reports/layered-atmosphere-browser-checks.json",
+  "browser_checks": {"passed": 4, "failed": 0, "javascript_or_shader_errors": 0},
+  "screenshots": {
+    "entrance": "reports/layered-atmosphere-entry.jpg",
+    "west_recess": "reports/layered-atmosphere-west.jpg",
+    "far_end": "reports/layered-atmosphere-east.jpg"
+  },
+  "limitations": [
+    "The scan contains baked lighting and remaining scan softness. The change adds spatial colour and contrast, rather than reconstructing missing surfaces or relighting original geometry.",
+    "Background preview throttling prevents a comparable FPS benchmark; no FPS improvement is claimed."
+  ]
+}

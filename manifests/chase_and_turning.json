@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-11-22",
+  "version": "Faster, catchable Sakura and responsive continuous WASD turning",
+  "game_url": "http://127.0.0.1:8765/game/",
+  "speeds_m_s": {"new_man_walk": 2.1, "new_man_sprint": 3.8, "sakura_run": 3.4},
+  "sakura": {
+    "initial_startle_seconds": 0.3,
+    "authored_scared_clip_seconds": 1.1,
+    "run_cycle_seconds": 0.48,
+    "turn_response_while_running": 18,
+    "collision_planning_step_max_m": 0.035,
+    "catch_distance_m": 1.55,
+    "roam_radius_m": 8,
+    "safe_route_margin_m": 2,
+    "navigation": "Existing route envelopes, capsule checks, support checks and obstacle rejection remain in use. She can be cornered by these boundaries."
+  },
+  "new_man_turning": {
+    "normal_max_radians_per_second": 32,
+    "rapid_max_radians_per_second": 64,
+    "response": 48,
+    "rapid_window_seconds": 0.18,
+    "method": "Accumulate successive input yaw changes without wrapping the desired turn. Preserve winding across +/-PI and exact half turns, respond to deliberate reversal, discard obsolete whole turns, and settle on the latest direction after release.",
+    "input": "controller.hasDirectionalInput distinguishes held net direction from actual travel blocked by collisions. Animation playback still follows actual movement.",
+    "physics_or_camera_controls_changed": false
+  },
+  "checks": {
+    "unit_tests": {
+      "command": "node --experimental-vm-modules --test tests/*.test.mjs",
+      "passed": 160,
+      "failed": 0,
+      "report": "reports/chase-turning-tests.tap",
+      "new_regressions": "Rapid turns in both directions, intentional reversal and release at 30/60/144 FPS; directional intent gating; fast flee travel, safe obstacle/drop steps, query bounds and sprint-stamina pursuit balance."
+    },
+    "browser": {
+      "passed": 12,
+      "failed": 0,
+      "console_errors": 0,
+      "report": "reports/chase-turning-browser-checks.json",
+      "scope": "Ordinary printing-floor spawn; real 3.4 m/s Sakura run and 3.8 m/s New Man sprint, native circular WASD both ways, reversal, release/idle, Alt, jump, pause/resume, successful catch/cutscene, bubble and replay."
+    }
+  },
+  "evidence": {"gameplay": "reports/chase-turning-game.jpg"},
+  "preservation": {
+    "original_downloads_and_scans_edited": false,
+    "derived_character_glbs_edited": false,
+    "settings_and_keybinds_retained": true,
+    "active_floor": "plant_2f",
+    "publishing_performed": false
+  },
+  "limits": [
+    "Catchability speed balance uses New Man's sprint; walking is slower than Sakura. Existing stamina and obstacles still apply.",
+    "The native playtest used the first hiding place at the stored 144 FPS cap. Other frame rates are covered by deterministic tests; the other hiding places were not re-walked in this change.",
+    "The unobstructed pursuit test enlarges its test roaming area to isolate speed balance. Production safe route bounds remain unchanged.",
+    "Existing source limb clipping, some foot sliding and New Man's held jump pose remain."
+  ]
+}

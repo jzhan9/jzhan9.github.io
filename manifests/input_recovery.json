@@ -1,0 +1,58 @@
+{
+  "checked_date": "2026-11-16",
+  "root_cause": "Held movement state could survive native menus or IME when their key-release event was consumed. Bubbling keyup handlers could also be bypassed by focused widgets.",
+  "changes": [
+    "Observe physical key releases in window capture phase.",
+    "Clear held keyboard, cursor and pending look/pan input on contextmenu, ContextMenu/F10, compositionstart and existing focus/shortcut interruptions.",
+    "Remove the manual reset button and its event handler from preview/index.html.",
+    "Preserve native menus, configured controls and legitimate long holds; no input timeout."
+  ],
+  "unit_tests": {
+    "command": "node --experimental-vm-modules --test tests/*.test.mjs",
+    "passed": 70,
+    "failed": 0,
+    "preview_regressions_failed_before_fix": 2,
+    "game_regressions_failed_before_fix": [
+      "contextmenu",
+      "ContextMenu",
+      "F10",
+      "Shift+F10",
+      "compositionstart"
+    ]
+  },
+  "browser_checks": {
+    "preview_has_no_buttons": true,
+    "preview_held_keys_after_menu": [],
+    "preview_stopped_position": [
+      0,
+      2,
+      -1.2
+    ],
+    "preview_later_position": [
+      0,
+      2,
+      -1.2
+    ],
+    "game_right_click_menu": {
+      "state": "paused",
+      "position": [
+        2.228,
+        -0.552,
+        -1.285
+      ],
+      "moving": false,
+      "freeCursor": true
+    },
+    "game_keyboard_menu": {
+      "state": "paused",
+      "position": [
+        2.228,
+        -0.552,
+        -1.285
+      ],
+      "moving": false,
+      "freeCursor": true
+    }
+  },
+  "evidence": "reports/input-recovery-preview.jpg"
+}

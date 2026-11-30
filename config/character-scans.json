@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "matrix_convention": "column-major THREE.Matrix4.fromArray",
+  "local_axes": "Y up; feet at origin; forward -Z",
+  "characters": {
+    "new_man": {
+      "entry_path": "runtime_assets/game_characters/new_man/meta.lcc2",
+      "model_matrix": [
+        -0.8745654224196862,
+        0,
+        0.46551047399462336,
+        0,
+        0.46551047399462336,
+        0,
+        0.8745654224196862,
+        0,
+        0,
+        0.9907394609536974,
+        0,
+        0,
+        -0.06894404037233008,
+        1.0352453351762267,
+        -1.4494813684009462,
+        1
+      ],
+      "height": 1.75,
+      "forward_axis": "-Z",
+      "native_up_axis": "+Z",
+      "source_bounds": {
+        "min": [
+          0.037343515625,
+          0.886464609375,
+          -1.044931875
+        ],
+        "max": [
+          1.016367421875,
+          1.566172109375,
+          0.721445546875
+        ]
+      },
+      "native_feet_origin": [
+        0.6259930679024579,
+        1.3241719932629443,
+        -1.044921875
+      ],
+      "uniform_scale": 0.9907394609536974,
+      "splats": 67056,
+      "notes": "Standing human isolated from outdoor scan; environment omitted. Static model; whole-body movement only."
+    },
+    "sakura": {
+      "entry_path": "runtime_assets/game_characters/sakura/meta.lcc2",
+      "model_matrix": [
+        -7.722061977256431,
+        0,
+        0.0,
+        0,
+        0.0,
+        0,
+        7.722061977256431,
+        0,
+        0,
+        7.722061977256431,
+        0,
+        0,
+        -8.983220697930262,
+        3.965306488512995,
+        1.3686764106449867,
+        1
+      ],
+      "height": 1.65,
+      "forward_axis": "-Z",
+      "native_up_axis": "+Z",
+      "source_bounds": {
+        "min": [
+          -1.247268020818463,
+          -0.2666378793156715,
+          -0.5135035823581705
+        ],
+        "max": [
+          -1.0619887657514901,
+          -0.1320883077118132,
+          -0.29983008363986213
+        ]
+      },
+      "native_feet_origin": [
+        -1.1633189068396868,
+        -0.17724234986407908,
+        -0.5135035823581705
+      ],
+      "uniform_scale": 7.722061977256431,
+      "splats": 41479,
+      "notes": "Sakura figure isolated from brown table and white pedestal; Z-up and forward -Z visually confirmed. Static pose includes a staff; height includes the staff tip."
+    }
+  }
+}

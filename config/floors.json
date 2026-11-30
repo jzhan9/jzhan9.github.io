@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "initial_floor": "plant_2f",
+  "floors": [
+    {
+      "id": "plant_2f",
+      "label": "Second floor",
+      "asset_id": "plant_2f",
+      "spawn": [
+        2.304244,
+        -0.5436978154136793,
+        -1.909865
+      ],
+      "spawn_yaw": -0.12185304232621855,
+      "hiding_spots": [
+        {
+          "id": "hide_aisle",
+          "label": "Printing-line aisle",
+          "position": [
+            3.0,
+            -0.558191,
+            -4.0
+          ],
+          "yaw": 3.141592653589793
+        },
+        {
+          "id": "hide_west",
+          "label": "West service aisle",
+          "position": [
+            -0.9,
+            -0.502562,
+            -6.1
+          ],
+          "yaw": -2.5
+        },
+        {
+          "id": "hide_east",
+          "label": "Far printing line",
+          "position": [
+            19.2,
+            -0.647853,
+            -1.9
+          ],
+          "yaw": 1.5707963267948966
+        }
+      ],
+      "transitions": [
+        {
+          "id": "2f_to_3f",
+          "to": "plant_3f",
+          "center": [
+            6.6,
+            -0.637074,
+            6.5
+          ],
+          "radius": 0.85,
+          "height_tolerance": 0.75,
+          "arrival": [
+            0.2,
+            -0.387717,
+            -2.1
+          ],
+          "arrival_yaw": 0,
+          "label": "Stairs to third floor"
+        }
+      ],
+      "support_ramps": []
+    },
+    {
+      "id": "plant_3f",
+      "label": "Third floor",
+      "asset_id": "plant_3f",
+      "spawn": [
+        0.2,
+        -0.387717,
+        -2.1
+      ],
+      "spawn_yaw": 0,
+      "hiding_spots": [
+        {
+          "id": "hide_boiler",
+          "label": "Behind the boiler pipes",
+          "position": [
+            0.8,
+            -0.419113,
+            -8.7
+          ],
+          "yaw": 3.141592653589793
+        },
+        {
+          "id": "hide_corridor",
+          "label": "Service corridor",
+          "position": [
+            -3.4,
+            -0.280697,
+            -27.6
+          ],
+          "yaw": 3.141592653589793
+        }
+      ],
+      "transitions": [
+        {
+          "id": "3f_to_2f",
+          "to": "plant_2f",
+          "center": [
+            -0.1,
+            -0.291545,
+            0.9
+          ],
+          "radius": 0.85,
+          "height_tolerance": 0.75,
+          "arrival": [
+            8.1,
+            -0.627081,
+            6.2
+          ],
+          "arrival_yaw": 0,
+          "label": "Stairs to second floor"
+        },
+        {
+          "id": "3f_to_roof",
+          "to": "plant_rooftop",
+          "center": [
+            -4.3,
+            -0.56101,
+            -42.9
+          ],
+          "radius": 0.85,
+          "height_tolerance": 0.75,
+          "arrival": [
+            -1.2,
+            -0.583441,
+            -1.3
+          ],
+          "arrival_yaw": 0,
+          "label": "Rooftop access"
+        }
+      ],
+      "support_ramps": []
+    },
+    {
+      "id": "plant_rooftop",
+      "label": "Rooftop",
+      "asset_id": "plant_rooftop",
+      "spawn": [
+        -1.2,
+        -0.583441,
+        -1.3
+      ],
+      "spawn_yaw": 0,
+      "hiding_spots": [
+        {
+          "id": "hide_near",
+          "label": "Roof-entry walkway",
+          "position": [
+            -0.3,
+            -0.612254,
+            -3.4
+          ],
+          "yaw": 3.141592653589793
+        },
+        {
+          "id": "hide_west",
+          "label": "West roof walkway",
+          "position": [
+            -3.0,
+            -0.565514,
+            -9.7
+          ],
+          "yaw": 3.141592653589793
+        }
+      ],
+      "transitions": [
+        {
+          "id": "roof_to_3f",
+          "to": "plant_3f",
+          "center": [
+            0.3,
+            -0.658542,
+            -1.6
+          ],
+          "radius": 0.75,
+          "height_tolerance": 0.75,
+          "arrival": [
+            -4.9,
+            -0.497131,
+            -40.2
+          ],
+          "arrival_yaw": 3.141592653589793,
+          "label": "Stairs to third floor"
+        }
+      ],
+      "support_ramps": []
+    }
+  ],
+  "connection_mode": "walked landing triggers with mapped arrivals between independent scans",
+  "interaction_radius": 1.8
+}

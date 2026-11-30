@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101014" />
+  <title>Find Sakura — Tonichi Printing Plant</title>
+  <link rel="stylesheet" href="/game/game.css" />
+  <script type="importmap">
+    {"imports":{"three":"/vendor/lcc-web-sdk/0.6.4/examples/engine/three/three.module.js","three/addons/":"/vendor/lcc-web-sdk/0.6.4/examples/engine/three/jsm/"}}
+  </script>
+</head>
+<body>
+  <main id="game" aria-label="Find Sakura game">
+    <div class="atmosphere-vignette" aria-hidden="true"></div>
+    <div class="hud">
+      <section class="mission" aria-label="Objective">
+        <div id="floor-label" class="eyebrow">TONICHI · PRINTING FLOOR</div>
+        <h1>Find Sakura</h1>
+        <p id="objective">Search the plant for Sakura’s golden glow.</p>
+      </section>
+      <div class="actions">
+        <span id="timer" aria-label="Time elapsed">00:00</span>
+        <span id="fps-meter" aria-label="Actual frames per second">— FPS</span>
+        <button id="hint" type="button" disabled>Hint</button>
+        <button id="pause" type="button" disabled>Pause · Esc</button>
+        <button id="settings-open" type="button">Settings</button>
+      </div>
+    </div>
+    <div id="hint-message" class="hint-message" role="status" hidden></div>
+    <div id="interaction" class="interaction" role="status" hidden><kbd>E</kbd> Catch Sakura</div>
+    <aside id="hints-panel" class="hints-panel" hidden aria-label="Hints">
+      <div class="hint-heading"><strong>A trace to follow</strong><button id="hint-close" type="button" aria-label="Close hints">×</button></div>
+      <p id="hint-copy"></p><p class="muted">Look for Sakura’s golden aura between the printing lines. She stays on this floor.</p>
+    </aside>
+    <div id="stairs-message" class="stairs-message" role="status" hidden></div>
+    <div class="help" aria-label="Game controls"><span><kbd>W A S D</kbd> move</span><span>Mouse: look</span><span><kbd>Alt</kbd> free cursor</span><span><kbd>Space</kbd> small jump</span><span><kbd>Shift</kbd> run</span><span><kbd>E</kbd> interact</span></div>
+    <div id="mouse-status" class="mouse-status" role="status" hidden>Hold Alt to use the cursor</div>
+    <div id="stamina-panel" class="stamina-panel" hidden>
+      <div class="stamina-heading"><span>Stamina</span><span id="stamina-state">Ready</span></div>
+      <div id="stamina-bar" class="stamina-track" role="progressbar" aria-label="Sprint stamina" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><div id="stamina-fill" class="stamina-fill"></div></div>
+    </div>
+    <div id="overlay" class="overlay">
+      <section class="panel" aria-labelledby="panel-title">
+        <div class="eyebrow">AFTER HOURS · TONICHI</div>
+        <h2 id="panel-title">Someone is waiting.</h2>
+        <p id="panel-copy">Search the printing floor for Sakura’s glow. Follow her through the aisles, get close and press E to talk to her.</p>
+        <div id="loading" class="loading" role="status">
+          <div class="progress"><div id="progress-fill"></div></div>
+          <p id="load-message">Preparing the scene…</p>
+        </div>
+        <button id="primary" class="primary" type="button" disabled>Loading…</button>
+        <button id="settings-menu" class="secondary secondary-button" type="button">Settings</button>
+        <a id="scene-preview-link" class="secondary" href="/">Scene preview</a>
+      </section>
+    </div>
+    <section id="settings-panel" class="settings-overlay" role="dialog" aria-modal="true" aria-labelledby="settings-title" aria-describedby="settings-intro" hidden>
+      <div class="settings-card">
+        <header class="settings-header">
+          <div><div class="eyebrow">BEFORE YOU GO FURTHER</div><h2 id="settings-title">Settings</h2></div>
+          <button id="settings-close" class="settings-close" type="button" aria-label="Close settings">×</button>
+        </header>
+        <p id="settings-intro" class="settings-intro">Adjust how the game feels and runs. Changes apply immediately.</p>
+        <div class="settings-options">
+          <div class="setting-row">
+            <div class="setting-label"><label for="setting-sensitivity">Mouse sensitivity</label><output id="setting-sensitivity-value" for="setting-sensitivity">1.00×</output></div>
+            <input id="setting-sensitivity" type="range" min="0.2" max="3" step="0.05" value="1" aria-describedby="setting-sensitivity-help" />
+            <p id="setting-sensitivity-help">Lower values make looking around slower and more precise.</p>
+          </div>
+          <div class="setting-row">
+            <div class="setting-label"><label for="setting-fps">FPS limit</label><output id="setting-fps-value" for="setting-fps">60 FPS</output></div>
+            <input id="setting-fps" type="range" min="30" max="144" step="1" value="60" aria-describedby="setting-fps-help" />
+            <p id="setting-fps-help">Caps the frame rate. Actual FPS also depends on your computer and graphics quality.</p>
+          </div>
+          <div class="setting-row">
+            <div class="setting-label"><label for="setting-graphics">Graphics quality</label><output id="setting-graphics-value" for="setting-graphics">Balanced</output></div>
+            <input id="setting-graphics" type="range" min="0" max="3" step="1" value="1" aria-describedby="setting-graphics-help" />
+            <div class="graphics-scale" aria-hidden="true"><span>Performance</span><span>Balanced</span><span>High</span><span>Ultra</span></div>
+            <p id="setting-graphics-help">A balanced resolution and scene detail budget. Recommended to start.</p>
+          </div>
+        </div>
+        <fieldset class="settings-keyboard"><legend>Keybinds</legend><p>Choose a control, then press its new key. Esc always remains available to pause.</p><div id="settings-keybinds" class="settings-keybinds"></div></fieldset>
+        <p id="settings-status" class="settings-status" role="status" aria-live="polite"></p>
+        <footer class="settings-footer"><button id="settings-reset" class="settings-reset" type="button">Reset defaults</button><button id="settings-done" class="settings-done" type="button">Done</button></footer>
+      </div>
+    </section>
+    <details id="diagnostics" class="diagnostics" hidden><summary>Development checks</summary><button id="toggle-world" type="button">Hide scan for check</button> <button id="run-route-check" type="button">Check floor routes</button><pre id="route-results" hidden></pre><pre id="debug-state"></pre></details>
+  </main>
+  <script type="module" src="/src/game.js"></script>
+</body>
+</html>

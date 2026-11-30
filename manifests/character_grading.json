@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "method": "Character-only runtime colour grading over baked Gaussian scan colours",
+  "source_assets_modified": false,
+  "vendor_modified": false,
+  "sdk_version": "0.6.4",
+  "shader_anchor": "vec3 color = vColor.rgb;",
+  "shader_validation": "Actual bundled LCC2 global fragment shader patched in tests; alpha, clip and depth code preserved",
+  "materials": "Actor-local cloned ShaderMaterials share original live SDK uniform descriptors; world materials remain unchanged",
+  "preset_source": "src/CharacterAppearance.js CHARACTER_LIGHTING",
+  "initial_presets": {
+    "plant_2f": {
+      "new_man": { "exposure_stops": -0.28, "saturation": 0.84, "contrast": 0.96, "tint": [0.96, 1.015, 1.035] },
+      "sakura": { "exposure_stops": -0.22, "saturation": 0.76, "contrast": 0.95, "tint": [0.965, 1.015, 1.035] }
+    },
+    "plant_3f": {
+      "new_man": { "exposure_stops": -0.40, "saturation": 0.82, "contrast": 0.97, "tint": [0.98, 1.01, 1.025] },
+      "sakura": { "exposure_stops": -0.34, "saturation": 0.74, "contrast": 0.96, "tint": [0.98, 1.01, 1.025] }
+    },
+    "plant_rooftop": {
+      "new_man": { "exposure_stops": -0.03, "saturation": 0.94, "contrast": 1.0, "tint": [1.015, 1.005, 0.985] },
+      "sakura": { "exposure_stops": -0.06, "saturation": 0.88, "contrast": 0.98, "tint": [1.015, 1.005, 0.985] }
+    }
+  },
+  "contact_shadows": "Soft depth-tested floor ovals follow character feet and hide during jumping or off-floor visibility",
+  "sakura_glow": {
+    "source": "src/SakuraGlow.js",
+    "appearance": "Pulsing warm golden full-body aura, bright foot ring and soft floor halo",
+    "render_order": -60,
+    "depth_test": true,
+    "depth_write": false,
+    "visibility": "Parent enables only when Sakura is on the current floor"
+  },
+  "tests": { "file": "tests/character-appearance.test.mjs", "passed": 4, "failed": 0 },
+  "remaining_check": "Parent browser visual review and GPU shader compilation during full game playtest",
+  "limits": [
+    "Colour grading matches overall scene light; baked captured shadows are not physically relit",
+    "The glow is a layered depth-tested halo rather than exact silhouette bloom"
+  ]
+}

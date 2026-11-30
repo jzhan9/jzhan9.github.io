@@ -1,0 +1,1956 @@
+{
+  "id": "1_eVkMgxuyf2yVeVVs_gJWXqIvB18JXDN",
+  "name": "PortalCam_東日印刷.zip",
+  "bytes": 1207962989,
+  "destination": "assets/environments/printing_plant",
+  "archive_sha256": "5730babb54d5d0fde5c711dd26b8fb358193be072719c3b052b4c8330bc3d877",
+  "uncompressed_bytes": 1232599952,
+  "file_count": 365,
+  "extensions": {
+    ".lcc2": 3,
+    ".sog": 180,
+    ".btree": 88,
+    ".ply": 88,
+    ".json": 3,
+    ".jpg": 3
+  },
+  "members": [
+    {
+      "path": "PortalCam_東日印刷/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/2F_印刷室.lcc2",
+      "bytes": 435364,
+      "crc32": "af5c2d30"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_0.sog",
+      "bytes": 4283472,
+      "crc32": "bc7b4246"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_0_0_0_0_0_1_0.sog",
+      "bytes": 9735458,
+      "crc32": "609a7f19"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_0_0_0_0_1_0.sog",
+      "bytes": 6916958,
+      "crc32": "0ffb91c3"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_0_0_0_0_1_1_0.sog",
+      "bytes": 8952555,
+      "crc32": "7d684f17"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_0_0_1_0_0.sog",
+      "bytes": 7015244,
+      "crc32": "81a2070a"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_0_0_1_0_0_1.sog",
+      "bytes": 7292666,
+      "crc32": "7f1e4c6e"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_0_0_1_0_0_1_0.sog",
+      "bytes": 7441590,
+      "crc32": "1273f080"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_0_0_1_0_1_0_1.sog",
+      "bytes": 7741015,
+      "crc32": "3a2ec1fe"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_1_0_0_0.sog",
+      "bytes": 6813435,
+      "crc32": "e5d296db"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_1_0_0_0_0_0.sog",
+      "bytes": 6920763,
+      "crc32": "b684c90f"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_1_0_0_0_0_0_0.sog",
+      "bytes": 6743217,
+      "crc32": "3ea071d9"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_1_0_0_0_0_1_1.sog",
+      "bytes": 7151656,
+      "crc32": "6daff41e"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_1_0_0_0_1.sog",
+      "bytes": 6712024,
+      "crc32": "1e126628"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_1_0_0_0_1_1.sog",
+      "bytes": 6847016,
+      "crc32": "a08ed2e3"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_1_0_0_0_1_1_0.sog",
+      "bytes": 7108636,
+      "crc32": "b30bd965"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_1_0_1_0_0_0_1.sog",
+      "bytes": 7887529,
+      "crc32": "a9da1ce6"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_1_0_1_0_1_0.sog",
+      "bytes": 6757919,
+      "crc32": "4f26e844"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_1_0_1_0_1_0_0.sog",
+      "bytes": 7011319,
+      "crc32": "8e2e1cd4"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_1_0_1_0_1_1_1.sog",
+      "bytes": 6593889,
+      "crc32": "9eb1b76e"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_2_0_0_0_0.sog",
+      "bytes": 6453134,
+      "crc32": "ab599542"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_2_0_0_0_0_1.sog",
+      "bytes": 6429725,
+      "crc32": "3f5de7df"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_2_0_0_0_0_1_0.sog",
+      "bytes": 6261505,
+      "crc32": "50a5200c"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_2_0_0_0_1_0_0.sog",
+      "bytes": 6042152,
+      "crc32": "3d46b705"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_2_0_1.sog",
+      "bytes": 6641398,
+      "crc32": "3f1638c7"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_2_0_1_0.sog",
+      "bytes": 6587756,
+      "crc32": "305294df"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_2_0_1_0_0_0.sog",
+      "bytes": 6241239,
+      "crc32": "11a7a84e"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_2_0_1_0_0_0_0.sog",
+      "bytes": 7803870,
+      "crc32": "e6356ec3"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_2_0_1_0_1.sog",
+      "bytes": 6644878,
+      "crc32": "8c03359e"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_2_0_1_0_1_0_0.sog",
+      "bytes": 7401896,
+      "crc32": "6c118d1b"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_2_0_1_0_1_1.sog",
+      "bytes": 6411947,
+      "crc32": "9ce9ffc9"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_3_0_0_0_0_0_1.sog",
+      "bytes": 8319331,
+      "crc32": "ade68d92"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_3_0_0_0_1_0.sog",
+      "bytes": 6779224,
+      "crc32": "5016aa6f"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_3_0_0_0_1_0_0.sog",
+      "bytes": 7600746,
+      "crc32": "bbd1c081"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_3_0_0_0_1_1_1.sog",
+      "bytes": 7456158,
+      "crc32": "896f93a7"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_3_0_1_0_0.sog",
+      "bytes": 6699925,
+      "crc32": "0561cc10"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_3_0_1_0_0_1.sog",
+      "bytes": 6608502,
+      "crc32": "933c25cb"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_3_0_1_0_0_1_0.sog",
+      "bytes": 7869899,
+      "crc32": "8dff4f73"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_3_0_1_0_1_1_0.sog",
+      "bytes": 7549138,
+      "crc32": "3851c32d"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_4_0_0_0.sog",
+      "bytes": 6386265,
+      "crc32": "05a1d176"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_4_0_0_0_0_0.sog",
+      "bytes": 6094235,
+      "crc32": "e9039935"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_4_0_0_0_0_1_0.sog",
+      "bytes": 6250050,
+      "crc32": "2c9e55fa"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_4_0_0_0_1.sog",
+      "bytes": 6236693,
+      "crc32": "a7cda496"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_4_0_0_0_1_1_0.sog",
+      "bytes": 7819863,
+      "crc32": "3a8c22e5"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_4_0_1_0_0_0.sog",
+      "bytes": 7943906,
+      "crc32": "ce0fc211"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_4_0_1_0_0_1_0.sog",
+      "bytes": 6099173,
+      "crc32": "ef0d73d5"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_4_0_1_0_1_1.sog",
+      "bytes": 6534849,
+      "crc32": "e2ee2625"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_4_0_1_0_1_1_0.sog",
+      "bytes": 6485982,
+      "crc32": "88bf5130"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_5_0.sog",
+      "bytes": 6507158,
+      "crc32": "5171b79c"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_5_0_0_0_0.sog",
+      "bytes": 6440903,
+      "crc32": "9b6d92e8"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_5_0_0_0_0_0_1.sog",
+      "bytes": 7636088,
+      "crc32": "35321bae"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_5_0_0_0_1_0.sog",
+      "bytes": 6920840,
+      "crc32": "11195e36"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_5_0_0_0_1_0_0.sog",
+      "bytes": 7232756,
+      "crc32": "a2bc852b"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_5_0_0_0_1_1_1.sog",
+      "bytes": 7229749,
+      "crc32": "ffdfc264"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_5_0_1.sog",
+      "bytes": 6363854,
+      "crc32": "bdd7adeb"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_5_0_1_0.sog",
+      "bytes": 6419272,
+      "crc32": "da261278"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_5_0_1_0_0_1.sog",
+      "bytes": 6419397,
+      "crc32": "24f8e92d"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_5_0_1_0_0_1_0.sog",
+      "bytes": 8177521,
+      "crc32": "b0725aa8"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_5_0_1_0_1.sog",
+      "bytes": 6587430,
+      "crc32": "0a1fb2c9"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_5_0_1_0_1_1_0.sog",
+      "bytes": 9187361,
+      "crc32": "5aa58acc"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_6_0.sog",
+      "bytes": 2217678,
+      "crc32": "104bed74"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_6_0_0.sog",
+      "bytes": 4457388,
+      "crc32": "8996f17b"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_6_0_0_0_0_0.sog",
+      "bytes": 6356395,
+      "crc32": "da568012"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_6_0_0_0_0_1_0.sog",
+      "bytes": 6431592,
+      "crc32": "a19381d6"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_6_0_0_0_1_1.sog",
+      "bytes": 6164478,
+      "crc32": "3ed1e866"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_6_0_0_0_1_1_0.sog",
+      "bytes": 8911117,
+      "crc32": "813ea5be"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_6_0_1_0_0.sog",
+      "bytes": 6438046,
+      "crc32": "0c521511"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_6_0_1_0_0_1_0.sog",
+      "bytes": 6968481,
+      "crc32": "0c721a3c"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_6_0_1_0_1_0.sog",
+      "bytes": 6642234,
+      "crc32": "d6709dee"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_6_0_1_0_1_0_1.sog",
+      "bytes": 6932407,
+      "crc32": "8bfec3a2"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_7_0_0_0.sog",
+      "bytes": 6631013,
+      "crc32": "8ff36ceb"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_7_0_0_0_0_0_0.sog",
+      "bytes": 8013793,
+      "crc32": "19d8ddd0"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_7_0_0_0_0_1.sog",
+      "bytes": 6616445,
+      "crc32": "89c7f55b"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_7_0_0_0_1.sog",
+      "bytes": 6718041,
+      "crc32": "36857de9"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_7_0_0_0_1_0_0.sog",
+      "bytes": 6192964,
+      "crc32": "5b8b9e9d"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_7_0_0_0_1_1_1.sog",
+      "bytes": 7702815,
+      "crc32": "9db12a0a"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_7_0_1_0.sog",
+      "bytes": 2421943,
+      "crc32": "646e648e"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_7_0_1_0_0.sog",
+      "bytes": 4963606,
+      "crc32": "5916f102"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_7_0_1_0_0_0.sog",
+      "bytes": 7287679,
+      "crc32": "c6b7e097"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_7_0_1_0_0_1_0.sog",
+      "bytes": 7737775,
+      "crc32": "5031310c"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_7_0_1_0_1_0_1.sog",
+      "bytes": 7449994,
+      "crc32": "a7ae7818"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_7_0_1_0_1_1.sog",
+      "bytes": 7288361,
+      "crc32": "1da147c0"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/0_7_0_1_0_1_1_0.sog",
+      "bytes": 4241975,
+      "crc32": "f0c322fa"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/3dgs/env.sog",
+      "bytes": 56214,
+      "crc32": "387d34e2"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_0_0_0_0_0.btree",
+      "bytes": 28256,
+      "crc32": "044cb8b8"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_0_0_0_0_0.ply",
+      "bytes": 132783,
+      "crc32": "8573270c"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_0_0_0_0_1.btree",
+      "bytes": 68448,
+      "crc32": "d57c30a7"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_0_0_0_0_1.ply",
+      "bytes": 358648,
+      "crc32": "0e05af92"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_0_0_1_0_0.btree",
+      "bytes": 21216,
+      "crc32": "41b594a8"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_0_0_1_0_0.ply",
+      "bytes": 114816,
+      "crc32": "41f6f281"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_0_0_1_0_1.btree",
+      "bytes": 41440,
+      "crc32": "69d9684b"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_0_0_1_0_1.ply",
+      "bytes": 232726,
+      "crc32": "cfac9040"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_1_0_0_0_0.btree",
+      "bytes": 54688,
+      "crc32": "63c221f9"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_1_0_0_0_0.ply",
+      "bytes": 304495,
+      "crc32": "447e9a05"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_1_0_0_0_1.btree",
+      "bytes": 25312,
+      "crc32": "a8f3c174"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_1_0_0_0_1.ply",
+      "bytes": 132994,
+      "crc32": "36008723"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_1_0_1_0_0.btree",
+      "bytes": 77728,
+      "crc32": "19d664fa"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_1_0_1_0_0.ply",
+      "bytes": 420370,
+      "crc32": "5f20bf7f"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_1_0_1_0_1.btree",
+      "bytes": 36640,
+      "crc32": "9511fe40"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_1_0_1_0_1.ply",
+      "bytes": 184577,
+      "crc32": "afd0575b"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_2_0_0_0_0.btree",
+      "bytes": 20960,
+      "crc32": "e924f105"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_2_0_0_0_0.ply",
+      "bytes": 100605,
+      "crc32": "35c965fc"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_2_0_0_0_1.btree",
+      "bytes": 22560,
+      "crc32": "c1f78a26"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_2_0_0_0_1.ply",
+      "bytes": 112452,
+      "crc32": "395bc76d"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_2_0_1_0_0.btree",
+      "bytes": 85536,
+      "crc32": "51c3a2e2"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_2_0_1_0_0.ply",
+      "bytes": 415801,
+      "crc32": "a45d27c5"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_2_0_1_0_1.btree",
+      "bytes": 69344,
+      "crc32": "afea4e30"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_2_0_1_0_1.ply",
+      "bytes": 346619,
+      "crc32": "dbc2580d"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_3_0_0_0_0.btree",
+      "bytes": 56864,
+      "crc32": "cfda4c85"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_3_0_0_0_0.ply",
+      "bytes": 310676,
+      "crc32": "819e107b"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_3_0_0_0_1.btree",
+      "bytes": 22432,
+      "crc32": "b9595567"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_3_0_0_0_1.ply",
+      "bytes": 118884,
+      "crc32": "3bc606d2"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_3_0_1_0_0.btree",
+      "bytes": 37664,
+      "crc32": "10c4b5ff"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_3_0_1_0_0.ply",
+      "bytes": 226387,
+      "crc32": "5e720df7"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_3_0_1_0_1.btree",
+      "bytes": 121056,
+      "crc32": "22ea8d58"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_3_0_1_0_1.ply",
+      "bytes": 612803,
+      "crc32": "aa395eb2"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_4_0_0_0_0.btree",
+      "bytes": 200800,
+      "crc32": "bd677ee2"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_4_0_0_0_0.ply",
+      "bytes": 949579,
+      "crc32": "a5434f34"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_4_0_0_0_1.btree",
+      "bytes": 93152,
+      "crc32": "ff0b5f08"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_4_0_0_0_1.ply",
+      "bytes": 527555,
+      "crc32": "981261c3"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_4_0_1_0_0.btree",
+      "bytes": 127328,
+      "crc32": "3b0879a3"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_4_0_1_0_0.ply",
+      "bytes": 674643,
+      "crc32": "a3d99ac7"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_4_0_1_0_1.btree",
+      "bytes": 47584,
+      "crc32": "0662a170"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_4_0_1_0_1.ply",
+      "bytes": 261864,
+      "crc32": "e26dbd80"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_5_0_0_0_0.btree",
+      "bytes": 36512,
+      "crc32": "c3ec0260"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_5_0_0_0_0.ply",
+      "bytes": 221087,
+      "crc32": "7157d87f"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_5_0_0_0_1.btree",
+      "bytes": 148896,
+      "crc32": "e6d65e8f"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_5_0_0_0_1.ply",
+      "bytes": 785606,
+      "crc32": "2df7cdea"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_5_0_1_0_0.btree",
+      "bytes": 56480,
+      "crc32": "204c7024"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_5_0_1_0_0.ply",
+      "bytes": 331199,
+      "crc32": "47fa5ca8"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_5_0_1_0_1.btree",
+      "bytes": 145440,
+      "crc32": "990ba7dd"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_5_0_1_0_1.ply",
+      "bytes": 761033,
+      "crc32": "74b8d27a"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_6_0_0_0_0.btree",
+      "bytes": 22816,
+      "crc32": "0b8cc7b6"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_6_0_0_0_0.ply",
+      "bytes": 136187,
+      "crc32": "ed46cc2b"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_6_0_0_0_1.btree",
+      "bytes": 103776,
+      "crc32": "54f8eae9"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_6_0_0_0_1.ply",
+      "bytes": 606134,
+      "crc32": "9194eb92"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_6_0_1_0_0.btree",
+      "bytes": 41632,
+      "crc32": "e2dbfcc7"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_6_0_1_0_0.ply",
+      "bytes": 256245,
+      "crc32": "65adcac4"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_6_0_1_0_1.btree",
+      "bytes": 91424,
+      "crc32": "0a094a80"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_6_0_1_0_1.ply",
+      "bytes": 516993,
+      "crc32": "ba1a7e90"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_7_0_0_0_0.btree",
+      "bytes": 80352,
+      "crc32": "57513c83"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_7_0_0_0_0.ply",
+      "bytes": 425053,
+      "crc32": "ee7f0b4f"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_7_0_0_0_1.btree",
+      "bytes": 105824,
+      "crc32": "f2813a6b"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_7_0_0_0_1.ply",
+      "bytes": 556578,
+      "crc32": "2ef4b813"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_7_0_1_0_0.btree",
+      "bytes": 196768,
+      "crc32": "37be0b7c"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_7_0_1_0_0.ply",
+      "bytes": 1024579,
+      "crc32": "533fb51f"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_7_0_1_0_1.btree",
+      "bytes": 940960,
+      "crc32": "335fd2e2"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/data/mesh/0_7_0_1_0_1.ply",
+      "bytes": 4289213,
+      "crc32": "9a34806b"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/info/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/info/poses.json",
+      "bytes": 3542407,
+      "crc32": "33a866aa"
+    },
+    {
+      "path": "PortalCam_東日印刷/2F_印刷室/18917663592665359-transform/render2/info/thumb.jpg",
+      "bytes": 173022,
+      "crc32": "084f48bf"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/3F_ボイラー室.lcc2",
+      "bytes": 293411,
+      "crc32": "7a377808"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_0.sog",
+      "bytes": 5580027,
+      "crc32": "77e4c508"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_0_0_0_1_0_0.sog",
+      "bytes": 8042721,
+      "crc32": "0bf6fb05"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_10_0_0_0_0.sog",
+      "bytes": 8733323,
+      "crc32": "a721be27"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_10_0_0_0_0_1.sog",
+      "bytes": 7666869,
+      "crc32": "f4d76559"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_11_0_0_0.sog",
+      "bytes": 7650745,
+      "crc32": "f0807f80"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_11_0_0_0_0_0.sog",
+      "bytes": 8056333,
+      "crc32": "2f1d9abf"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_11_0_0_0_1.sog",
+      "bytes": 6504141,
+      "crc32": "d3abb87f"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_11_0_0_1_0_0.sog",
+      "bytes": 6385121,
+      "crc32": "c7837b64"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_12_0_0_0_0_1.sog",
+      "bytes": 7181607,
+      "crc32": "f69f62a5"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_12_0_0_1_0.sog",
+      "bytes": 8466514,
+      "crc32": "70fd01bc"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_13_0_0.sog",
+      "bytes": 7227303,
+      "crc32": "86238092"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_13_0_0_0_0_0.sog",
+      "bytes": 6894816,
+      "crc32": "ed39833d"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_13_0_0_1.sog",
+      "bytes": 6941752,
+      "crc32": "0cca1839"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_13_0_0_1_0_1.sog",
+      "bytes": 8222838,
+      "crc32": "ea02db2e"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_14_0_0_0_0.sog",
+      "bytes": 7739561,
+      "crc32": "442fd4fd"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_14_0_0_1_0_0.sog",
+      "bytes": 7591318,
+      "crc32": "0d61a238"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_15_0_0_0_0_1.sog",
+      "bytes": 7139784,
+      "crc32": "0d06193a"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_15_0_0_1_0.sog",
+      "bytes": 7572092,
+      "crc32": "364b2d68"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_1_0_0_0.sog",
+      "bytes": 6500596,
+      "crc32": "2ae05163"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_1_0_0_0_0_0.sog",
+      "bytes": 6264238,
+      "crc32": "83aa8271"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_1_0_0_1_0_1.sog",
+      "bytes": 8844988,
+      "crc32": "51d77d2a"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_2_0.sog",
+      "bytes": 6315708,
+      "crc32": "3523e419"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_2_0_0_0_0.sog",
+      "bytes": 6902053,
+      "crc32": "4dc2daae"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_2_0_0_0_1_0.sog",
+      "bytes": 5958568,
+      "crc32": "046f91aa"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_2_0_0_1_0_1.sog",
+      "bytes": 6116496,
+      "crc32": "93a84ca8"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_3_0.sog",
+      "bytes": 4900238,
+      "crc32": "eb8f3b0a"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_3_0_0.sog",
+      "bytes": 6853954,
+      "crc32": "a2516e08"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_3_0_0_0_0.sog",
+      "bytes": 7541310,
+      "crc32": "ddeb499c"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_3_0_0_0_0_0.sog",
+      "bytes": 6443229,
+      "crc32": "6787e411"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_3_0_0_1.sog",
+      "bytes": 7053113,
+      "crc32": "8f457142"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_3_0_0_1_0_1.sog",
+      "bytes": 7860201,
+      "crc32": "66667d6c"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_4_0_0_1_0.sog",
+      "bytes": 8795785,
+      "crc32": "5678c6b1"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_4_0_0_1_0_0.sog",
+      "bytes": 8232395,
+      "crc32": "8ddbf401"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_5_0_0_0_0_1.sog",
+      "bytes": 8138170,
+      "crc32": "cbb89cd1"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_5_0_0_1_0_1.sog",
+      "bytes": 6440504,
+      "crc32": "3f1b0a96"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_6_0_0_0.sog",
+      "bytes": 7310449,
+      "crc32": "074f6687"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_6_0_0_0_0.sog",
+      "bytes": 7117034,
+      "crc32": "d0f5a547"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_6_0_0_0_1_0.sog",
+      "bytes": 6137684,
+      "crc32": "1787e7cb"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_6_0_0_1_1_0.sog",
+      "bytes": 7097282,
+      "crc32": "98f6dcc9"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_7_0_0_0_0.sog",
+      "bytes": 6658265,
+      "crc32": "9aa19c00"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_7_0_0_0_1_0.sog",
+      "bytes": 8635675,
+      "crc32": "d1ea0321"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_8_0_0.sog",
+      "bytes": 6954907,
+      "crc32": "7a601c15"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_8_0_0_0.sog",
+      "bytes": 6829228,
+      "crc32": "20206115"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_8_0_0_0_0.sog",
+      "bytes": 6767975,
+      "crc32": "59229b58"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_8_0_0_0_0_0.sog",
+      "bytes": 7482188,
+      "crc32": "991976be"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_8_0_0_0_1_1.sog",
+      "bytes": 7359928,
+      "crc32": "38dcb263"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_9_0_0.sog",
+      "bytes": 1458355,
+      "crc32": "e09fc376"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_9_0_0_0.sog",
+      "bytes": 2930310,
+      "crc32": "bc4bb302"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_9_0_0_1_0.sog",
+      "bytes": 8139400,
+      "crc32": "5e2e9df7"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_9_0_0_1_0_0.sog",
+      "bytes": 8323755,
+      "crc32": "0303bd51"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/0_9_0_0_1_0_1.sog",
+      "bytes": 3271631,
+      "crc32": "1ec2fa80"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/3dgs/env.sog",
+      "bytes": 36496,
+      "crc32": "37237734"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_0_0_0_0.btree",
+      "bytes": 22304,
+      "crc32": "cfcdfa6f"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_0_0_0_0.ply",
+      "bytes": 121484,
+      "crc32": "46962e9a"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_0_0_0_1.btree",
+      "bytes": 46304,
+      "crc32": "5d708658"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_0_0_0_1.ply",
+      "bytes": 222431,
+      "crc32": "54e654b9"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_10_0_0_0.btree",
+      "bytes": 28192,
+      "crc32": "a4c65890"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_10_0_0_0.ply",
+      "bytes": 150701,
+      "crc32": "4087fdf2"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_10_0_0_1.btree",
+      "bytes": 15520,
+      "crc32": "8e7412a2"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_10_0_0_1.ply",
+      "bytes": 89663,
+      "crc32": "17581a47"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_11_0_0_0.btree",
+      "bytes": 39264,
+      "crc32": "253b5f0f"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_11_0_0_0.ply",
+      "bytes": 216922,
+      "crc32": "38143e68"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_11_0_0_1.btree",
+      "bytes": 21536,
+      "crc32": "e7b95df3"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_11_0_0_1.ply",
+      "bytes": 111029,
+      "crc32": "7809ca6e"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_12_0_0_0.btree",
+      "bytes": 6944,
+      "crc32": "46f0ace3"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_12_0_0_0.ply",
+      "bytes": 44812,
+      "crc32": "df9eef3d"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_12_0_0_1.btree",
+      "bytes": 29216,
+      "crc32": "f5682255"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_12_0_0_1.ply",
+      "bytes": 146954,
+      "crc32": "75d1293f"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_13_0_0_0.btree",
+      "bytes": 67232,
+      "crc32": "d60d6f3f"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_13_0_0_0.ply",
+      "bytes": 348995,
+      "crc32": "8a77196e"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_13_0_0_1.btree",
+      "bytes": 81696,
+      "crc32": "69565b68"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_13_0_0_1.ply",
+      "bytes": 399808,
+      "crc32": "01ef8aec"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_14_0_0_0.btree",
+      "bytes": 119648,
+      "crc32": "ec759240"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_14_0_0_0.ply",
+      "bytes": 589668,
+      "crc32": "3a120f09"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_14_0_0_1.btree",
+      "bytes": 78240,
+      "crc32": "c4889c23"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_14_0_0_1.ply",
+      "bytes": 390751,
+      "crc32": "bf7a386b"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_15_0_0_0.btree",
+      "bytes": 67424,
+      "crc32": "f28ef485"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_15_0_0_0.ply",
+      "bytes": 350446,
+      "crc32": "60e263d8"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_15_0_0_1.btree",
+      "bytes": 42592,
+      "crc32": "d1d4bd4e"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_15_0_0_1.ply",
+      "bytes": 236312,
+      "crc32": "3614adf7"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_1_0_0_0.btree",
+      "bytes": 17888,
+      "crc32": "04d0093f"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_1_0_0_0.ply",
+      "bytes": 96196,
+      "crc32": "cd6e1401"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_1_0_0_1.btree",
+      "bytes": 30304,
+      "crc32": "552b53a5"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_1_0_0_1.ply",
+      "bytes": 140699,
+      "crc32": "18dd74ae"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_2_0_0_0.btree",
+      "bytes": 78752,
+      "crc32": "c78069fa"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_2_0_0_0.ply",
+      "bytes": 366541,
+      "crc32": "9c143757"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_2_0_0_1.btree",
+      "bytes": 71520,
+      "crc32": "dfa48feb"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_2_0_0_1.ply",
+      "bytes": 324388,
+      "crc32": "0370efa5"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_3_0_0_0.btree",
+      "bytes": 50528,
+      "crc32": "cd811011"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_3_0_0_0.ply",
+      "bytes": 250675,
+      "crc32": "4677df47"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_3_0_0_1.btree",
+      "bytes": 108896,
+      "crc32": "aecce8fd"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_3_0_0_1.ply",
+      "bytes": 485677,
+      "crc32": "fd87aea3"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_4_0_0_0.btree",
+      "bytes": 60384,
+      "crc32": "0008ad16"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_4_0_0_0.ply",
+      "bytes": 317158,
+      "crc32": "08e2025d"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_4_0_0_1.btree",
+      "bytes": 93536,
+      "crc32": "8927a5a2"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_4_0_0_1.ply",
+      "bytes": 449885,
+      "crc32": "93d4f39d"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_5_0_0_0.btree",
+      "bytes": 39136,
+      "crc32": "fb3b242e"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_5_0_0_0.ply",
+      "bytes": 204901,
+      "crc32": "ab9ea9a3"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_5_0_0_1.btree",
+      "bytes": 73696,
+      "crc32": "c8672f1f"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_5_0_0_1.ply",
+      "bytes": 329935,
+      "crc32": "8647a073"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_6_0_0_0.btree",
+      "bytes": 76640,
+      "crc32": "93e7aa77"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_6_0_0_0.ply",
+      "bytes": 335292,
+      "crc32": "09442d70"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_6_0_0_1.btree",
+      "bytes": 82080,
+      "crc32": "d74fbb00"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_6_0_0_1.ply",
+      "bytes": 387603,
+      "crc32": "b8bf1f5a"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_7_0_0_0.btree",
+      "bytes": 60832,
+      "crc32": "6b0f8f5f"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_7_0_0_0.ply",
+      "bytes": 303524,
+      "crc32": "1200eca3"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_7_0_0_1.btree",
+      "bytes": 74592,
+      "crc32": "efdfb9dd"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_7_0_0_1.ply",
+      "bytes": 350276,
+      "crc32": "785c6f16"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_8_0_0_0.btree",
+      "bytes": 66784,
+      "crc32": "a8a90fea"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_8_0_0_0.ply",
+      "bytes": 339520,
+      "crc32": "7fdaf97f"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_9_0_0_0.btree",
+      "bytes": 46624,
+      "crc32": "2d744510"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_9_0_0_0.ply",
+      "bytes": 286777,
+      "crc32": "1561223a"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_9_0_0_1.btree",
+      "bytes": 38880,
+      "crc32": "b1b9e2c9"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/data/mesh/0_9_0_0_1.ply",
+      "bytes": 244758,
+      "crc32": "928677ad"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/info/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/info/poses.json",
+      "bytes": 2566719,
+      "crc32": "c22cda90"
+    },
+    {
+      "path": "PortalCam_東日印刷/3F_ボイラー室/1891766359269435-transform/render2/info/thumb.jpg",
+      "bytes": 176729,
+      "crc32": "20764a70"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_0.sog",
+      "bytes": 4596194,
+      "crc32": "b6bb71f5"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_0_0_0_0_1_0.sog",
+      "bytes": 6592781,
+      "crc32": "fee16501"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_0_0_1_0_0.sog",
+      "bytes": 6551573,
+      "crc32": "2474643f"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_0_0_1_0_0_1.sog",
+      "bytes": 7318350,
+      "crc32": "3972332d"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_1_0_0_0.sog",
+      "bytes": 6662092,
+      "crc32": "333381cb"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_1_0_0_0_0_0.sog",
+      "bytes": 6749919,
+      "crc32": "45dd9bb3"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_1_0_0_0_1.sog",
+      "bytes": 6636816,
+      "crc32": "051bb786"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_1_0_0_0_1_1.sog",
+      "bytes": 6715325,
+      "crc32": "0dc10ea7"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_1_0_1_0_1_0.sog",
+      "bytes": 5951510,
+      "crc32": "e2fd9f8d"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_2_0_0_0_0.sog",
+      "bytes": 5972111,
+      "crc32": "ba7c3448"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_2_0_0_0_0_1.sog",
+      "bytes": 5547603,
+      "crc32": "9cd3b6a1"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_2_0_1.sog",
+      "bytes": 6557386,
+      "crc32": "2d812f8d"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_2_0_1_0_0_0.sog",
+      "bytes": 6062690,
+      "crc32": "83e65361"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_2_0_1_1.sog",
+      "bytes": 6483205,
+      "crc32": "0fdaed68"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_2_0_1_1_0.sog",
+      "bytes": 6904604,
+      "crc32": "226ac95b"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_2_0_1_1_0_1.sog",
+      "bytes": 6673623,
+      "crc32": "6a931e91"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_3_0_0_1_0_0.sog",
+      "bytes": 5792786,
+      "crc32": "793eb1f9"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_3_1_0_0_0.sog",
+      "bytes": 6766214,
+      "crc32": "2da22b9f"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_3_1_0_0_0_1.sog",
+      "bytes": 7275925,
+      "crc32": "00595b3d"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_4_0_0_0.sog",
+      "bytes": 6651085,
+      "crc32": "ff3de70d"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_4_0_0_0_0_0.sog",
+      "bytes": 6647816,
+      "crc32": "971c276b"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_4_0_0_0_1.sog",
+      "bytes": 5750083,
+      "crc32": "5a3da8db"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_4_0_1_0_0_1.sog",
+      "bytes": 7596703,
+      "crc32": "c7e77223"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_4_0_1_0_1_1.sog",
+      "bytes": 5333292,
+      "crc32": "35e13efb"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_5_0.sog",
+      "bytes": 6218295,
+      "crc32": "163d180d"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_5_0_0_0_0.sog",
+      "bytes": 6765119,
+      "crc32": "e475b6e3"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_5_0_0_1_0_0.sog",
+      "bytes": 6251555,
+      "crc32": "00298b08"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_5_1.sog",
+      "bytes": 2887601,
+      "crc32": "758804fa"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_5_1_0.sog",
+      "bytes": 6794992,
+      "crc32": "8359d469"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_5_1_0_0.sog",
+      "bytes": 5721978,
+      "crc32": "7b363d13"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_5_1_0_0_0_1.sog",
+      "bytes": 5564368,
+      "crc32": "c8a8c861"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_5_1_0_1_0.sog",
+      "bytes": 7014434,
+      "crc32": "3e6bd99d"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_6_0_0.sog",
+      "bytes": 4804272,
+      "crc32": "8b103560"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_6_0_0_0_0_0.sog",
+      "bytes": 7207020,
+      "crc32": "4731f9d2"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_6_0_0_1_0_1.sog",
+      "bytes": 6523849,
+      "crc32": "d143b108"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_6_1_0_0_0.sog",
+      "bytes": 7166084,
+      "crc32": "b1951a26"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_6_1_0_1.sog",
+      "bytes": 5753512,
+      "crc32": "e500219b"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_6_1_0_1_0_0.sog",
+      "bytes": 6400852,
+      "crc32": "41b6a37b"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_7_0_0_0.sog",
+      "bytes": 4812859,
+      "crc32": "06ca6f23"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_7_0_0_0_0_1.sog",
+      "bytes": 6395210,
+      "crc32": "6ee7baa6"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_7_0_0_1_0.sog",
+      "bytes": 6975164,
+      "crc32": "cbbec2eb"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_7_1_0_0_0.sog",
+      "bytes": 4697573,
+      "crc32": "5586afe2"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_7_1_0_0_0_0.sog",
+      "bytes": 7000588,
+      "crc32": "673ea259"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/0_7_1_0_1_0_1.sog",
+      "bytes": 7025519,
+      "crc32": "e688e4be"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/3dgs/env.sog",
+      "bytes": 793909,
+      "crc32": "5ce7ca78"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_0_0_0_0.btree",
+      "bytes": 18080,
+      "crc32": "d7f445e4"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_0_0_0_0.ply",
+      "bytes": 98502,
+      "crc32": "c0f23578"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_0_0_1_0.btree",
+      "bytes": 13280,
+      "crc32": "e730808e"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_0_0_1_0.ply",
+      "bytes": 70692,
+      "crc32": "e5c1aed0"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_1_0_0_0.btree",
+      "bytes": 12064,
+      "crc32": "af515608"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_1_0_0_0.ply",
+      "bytes": 63783,
+      "crc32": "6fea6c3f"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_1_0_1_0.btree",
+      "bytes": 35936,
+      "crc32": "7fd051db"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_1_0_1_0.ply",
+      "bytes": 167802,
+      "crc32": "9be28f38"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_2_0_0_0.btree",
+      "bytes": 152416,
+      "crc32": "c29e67aa"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_2_0_0_0.ply",
+      "bytes": 739840,
+      "crc32": "131d0443"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_2_0_1_0.btree",
+      "bytes": 34080,
+      "crc32": "5484e2a8"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_2_0_1_0.ply",
+      "bytes": 196268,
+      "crc32": "c2029779"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_2_0_1_1.btree",
+      "bytes": 12640,
+      "crc32": "fa710cee"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_2_0_1_1.ply",
+      "bytes": 74426,
+      "crc32": "5a62dcaa"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_3_0_0_0.btree",
+      "bytes": 46880,
+      "crc32": "d01c1b29"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_3_0_0_0.ply",
+      "bytes": 245857,
+      "crc32": "a14c994b"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_3_0_0_1.btree",
+      "bytes": 22240,
+      "crc32": "06beb9c5"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_3_0_0_1.ply",
+      "bytes": 117692,
+      "crc32": "7c37ca85"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_3_1_0_0.btree",
+      "bytes": 9824,
+      "crc32": "5743fb74"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_3_1_0_0.ply",
+      "bytes": 57907,
+      "crc32": "f6ce50a6"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_3_1_0_1.btree",
+      "bytes": 18080,
+      "crc32": "b750daf0"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_3_1_0_1.ply",
+      "bytes": 91418,
+      "crc32": "4e7a7c89"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_4_0_0_0.btree",
+      "bytes": 52000,
+      "crc32": "c879d428"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_4_0_0_0.ply",
+      "bytes": 254579,
+      "crc32": "b00cc612"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_4_0_1_0.btree",
+      "bytes": 19552,
+      "crc32": "9bda127b"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_4_0_1_0.ply",
+      "bytes": 106739,
+      "crc32": "5f5f3d73"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_5_0_0_0.btree",
+      "bytes": 9952,
+      "crc32": "f91f4516"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_5_0_0_0.ply",
+      "bytes": 55655,
+      "crc32": "f3ba5f46"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_5_0_0_1.btree",
+      "bytes": 8928,
+      "crc32": "0d460b68"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_5_0_0_1.ply",
+      "bytes": 47983,
+      "crc32": "11d9fed7"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_5_1_0_0.btree",
+      "bytes": 9760,
+      "crc32": "a6c7ccfd"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_5_1_0_0.ply",
+      "bytes": 55805,
+      "crc32": "133870fc"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_5_1_0_1.btree",
+      "bytes": 97120,
+      "crc32": "656051f5"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_5_1_0_1.ply",
+      "bytes": 438630,
+      "crc32": "dc668ada"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_6_0_0_0.btree",
+      "bytes": 40928,
+      "crc32": "5d48f7d9"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_6_0_0_0.ply",
+      "bytes": 207030,
+      "crc32": "1b3016bf"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_6_0_0_1.btree",
+      "bytes": 13280,
+      "crc32": "be123c5a"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_6_0_0_1.ply",
+      "bytes": 79316,
+      "crc32": "785b32fb"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_6_1_0_0.btree",
+      "bytes": 17696,
+      "crc32": "9868e8c5"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_6_1_0_0.ply",
+      "bytes": 92823,
+      "crc32": "2714b5d2"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_6_1_0_1.btree",
+      "bytes": 12384,
+      "crc32": "d27bef4a"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_6_1_0_1.ply",
+      "bytes": 66748,
+      "crc32": "20a4254e"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_7_0_0_0.btree",
+      "bytes": 14688,
+      "crc32": "aaafac59"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_7_0_0_0.ply",
+      "bytes": 79757,
+      "crc32": "1d9ff6f9"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_7_0_0_1.btree",
+      "bytes": 13536,
+      "crc32": "56748501"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_7_0_0_1.ply",
+      "bytes": 73076,
+      "crc32": "675f57c9"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_7_1_0_0.btree",
+      "bytes": 5920,
+      "crc32": "b311ba18"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_7_1_0_0.ply",
+      "bytes": 31614,
+      "crc32": "5bda7c86"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_7_1_0_1.btree",
+      "bytes": 9376,
+      "crc32": "cd0696f2"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/data/mesh/0_7_1_0_1.ply",
+      "bytes": 57312,
+      "crc32": "ffbc52f7"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/info/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/info/poses.json",
+      "bytes": 1234238,
+      "crc32": "93f92ef9"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/info/thumb.jpg",
+      "bytes": 233391,
+      "crc32": "0018218b"
+    },
+    {
+      "path": "PortalCam_東日印刷/屋上/18917663592671152-transform/render2/屋上.lcc2",
+      "bytes": 244765,
+      "crc32": "1473319d"
+    }
+  ],
+  "prepared_at_utc": "2026-11-07T17:19:16.515868+00:00",
+  "zip_crc_verified": true
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-11-22",
+  "version": "Faster frightened Sakura and wordless anime found reaction",
+  "game_url": "http://127.0.0.1:8765/game/",
+  "movement": {
+    "previous_speed_m_per_s": 0.7,
+    "speed_m_per_s": 1.55,
+    "player_walk_m_per_s": 2.1,
+    "animation": "run",
+    "full_speed_cycle_seconds": 0.68,
+    "maximum_collision_plan_segment_m": 0.035,
+    "bounds": "Existing route envelope, obstacle/ledge probes and catch distance retained"
+  },
+  "fear": {
+    "clip": "scared",
+    "duration_seconds": 1.1,
+    "trigger": "Initial approach within5m, rearmed after New Man retreats beyond7m",
+    "sequence": "Recoil, raised protective hands, head duck and shoulder tremble; then Run. Cornered/caught states hold the final cower.",
+    "pause": "Pause, free cursor, settings and hidden/loading states freeze the reaction clock and pose",
+    "asset": "runtime_assets/animated_characters/sakura/sakura.glb",
+    "bytes": 5235572,
+    "sha256": "7d49502bb2a6d272548712b59fc4bba2e042a69c0f6187944e62446ab41236a0",
+    "existing_eight_clips_and_binary_sections_preserved": true,
+    "grounded_roundtrip_validation": "reports/sakura-scared-roundtrip.json",
+    "preparation": ["tools/add_sakura_scared.py","tools/validate_sakura_scared.py"]
+  },
+  "found_bubble": {
+    "content": "///, storm clouds, lightning and gloomy rain marks; no words",
+    "drawing": "Code-painted CanvasTexture; no external image/font dependency",
+    "placement": "Floating billboard following Sakura, bounded below the HUD and inside the viewport, maximum240x150px",
+    "visibility": "Only after successful existing E/range/line-of-sight interaction. Draws above scene pipes for readability; HTML menus remain above it.",
+    "lifecycle": "Persistent while found, gentle bob freezes in menus/hidden windows, cleared on replay/loading"
+  },
+  "checks": {
+    "automated": {"passed":134,"failed":0,"report":"reports/sakura-emotions-tests.tap"},
+    "animated_assets": "reports/animated-character-validation.json",
+    "browser_report": "reports/sakura-emotions-browser-checks.json",
+    "browser_checks": {"passed":9,"failed":0,"console_errors":0},
+    "scope": "Approach startle, pose/timer pause, faster Run, held cower, catch/win, readable wordless bubble, menu freeze/resume and replay reset. Existing world collision and single-floor routes are unchanged."
+  },
+  "evidence": {
+    "fear_in_game": "reports/sakura-scared-game.jpg",
+    "faster_run": "reports/sakura-faster-run.jpg",
+    "found_bubble": "reports/sakura-found-bubble.jpg",
+    "authored_pose": "reports/sakura-scared-roundtrip-cower.png"
+  },
+  "source_downloads_modified": false,
+  "publishing_performed": false,
+  "limits": ["Scared is a procedural prototype animation; the original character and scene visual limits remain.","Sakura still stops at obstacles and the boundary of her safe roaming area."]
+}

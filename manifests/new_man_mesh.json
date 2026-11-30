@@ -1,0 +1,1067 @@
+{
+  "schema_version": 1,
+  "prepared_date": "2026-11-22",
+  "blender": "5.3.0",
+  "source_fbx": "New man replacement/source/mercenary.fbx",
+  "source_fbx_sha256": "3fc4365c78bd261b9b7dae3306837b98f3fdaec10ca9207e09cf4100075071e7",
+  "derived_glb": "runtime_assets/animated_characters/new_man/new_man.glb",
+  "derived_glb_sha256": "09d48ea522ecba409de033d45694729853c1f0200ca4aa3781b0b1f4643d488f",
+  "derived_bytes": 32765340,
+  "axes": {
+    "up": "+Y",
+    "forward": "-Z",
+    "feet_origin": true,
+    "height_m": 1.75,
+    "source_height_m": 2.0526522668356,
+    "normalization_scale": 0.8525555099002846
+  },
+  "meshes": 8,
+  "skin_joints": [
+    110
+  ],
+  "animations": [
+    {
+      "name": "idle",
+      "duration": 2,
+      "channels": 330
+    },
+    {
+      "name": "walk",
+      "duration": 1.6666666666666667,
+      "channels": 330
+    },
+    {
+      "name": "run",
+      "duration": 0.6666666666666666,
+      "channels": 330
+    }
+  ],
+  "source_idle_pose_rotations": {
+    "thigh.L": [
+      1,
+      -2.9395152978395345e-09,
+      -6.053632262137398e-09,
+      1.7695128917694092e-08
+    ],
+    "thigh.R": [
+      0.9999048709869385,
+      0.001116416766308248,
+      0.013639471493661404,
+      0.001713232253678143
+    ],
+    "upper_arm.L": [
+      0.8961924910545349,
+      0.04028770327568054,
+      0.054780784994363785,
+      -0.4384233057498932
+    ],
+    "upper_arm.R": [
+      0.8895878791809082,
+      -0.05828358978033066,
+      -0.17646700143814087,
+      0.4172479212284088
+    ]
+  },
+  "walk_preparation": {
+    "source_frames": [
+      1,
+      101
+    ],
+    "exported_frames": [
+      1,
+      41
+    ],
+    "source_gait_cycles": 2.5,
+    "exported_gait_cycles": 1,
+    "seam": "Last sampled pose copied from first for continuous looping",
+    "suggested_walk_cycle_seconds": 0.85,
+    "suggested_run_cycle_seconds": 0.62
+  },
+  "root_motion_before": {
+    "walk_first": [
+      0,
+      0.05519998446106911,
+      1.0098999738693237
+    ],
+    "walk_last": [
+      0,
+      -0.7702687978744507,
+      1.0098997354507446
+    ],
+    "walk_axis_ranges": [
+      0,
+      0.8254687823355198,
+      2.384185791015625e-07
+    ]
+  },
+  "root_motion_policy": "Baked in place: root bone armature-space X/Y fixed to idle anchor. Lowest evaluated boot vertex grounded every source frame.",
+  "idle_policy": "Standing pose recovered from FBX mercenary|idle; two-second constant-pose loop. Downloaded GLB had only walk.",
+  "run_fallback": null,
+  "jump_fallback": "Idle/held pose while controller supplies the small jump; no authored jump.",
+  "materials": [
+    {
+      "name": "NewMan_boots",
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "baseColorTexture": {
+        "index": 1
+      },
+      "normalTexture": {
+        "index": 0,
+        "scale": 0.699999988079071
+      },
+      "metallicRoughnessTexture": {
+        "index": 2
+      }
+    },
+    {
+      "name": "NewMan_eyehair",
+      "alphaMode": "MASK",
+      "doubleSided": true,
+      "baseColorTexture": {
+        "index": 3
+      },
+      "normalTexture": null,
+      "metallicRoughnessTexture": null
+    },
+    {
+      "name": "NewMan_hair",
+      "alphaMode": "MASK",
+      "doubleSided": true,
+      "baseColorTexture": {
+        "index": 4
+      },
+      "normalTexture": null,
+      "metallicRoughnessTexture": null
+    },
+    {
+      "name": "NewMan_skin",
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "baseColorTexture": {
+        "index": 6
+      },
+      "normalTexture": {
+        "index": 5,
+        "scale": 0.44999998807907104
+      },
+      "metallicRoughnessTexture": {
+        "index": 7
+      }
+    },
+    {
+      "name": "NewMan_jacket",
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "baseColorTexture": {
+        "index": 9
+      },
+      "normalTexture": {
+        "index": 8,
+        "scale": 0.699999988079071
+      },
+      "metallicRoughnessTexture": {
+        "index": 10
+      }
+    },
+    {
+      "name": "NewMan_pants",
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "baseColorTexture": {
+        "index": 12
+      },
+      "normalTexture": {
+        "index": 11,
+        "scale": 0.699999988079071
+      },
+      "metallicRoughnessTexture": {
+        "index": 13
+      }
+    },
+    {
+      "name": "NewMan_rig",
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "baseColorTexture": {
+        "index": 15
+      },
+      "normalTexture": {
+        "index": 14,
+        "scale": 0.699999988079071
+      },
+      "metallicRoughnessTexture": {
+        "index": 16
+      }
+    }
+  ],
+  "textures": [
+    {
+      "source": "New man replacement/textures/boots_Base_color.png",
+      "derived": "runtime_assets/animated_characters/new_man/textures/boots_Base_color.png",
+      "original_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "colour_space": "sRGB"
+    },
+    {
+      "source": "New man replacement/textures/boots_Roughness.png",
+      "derived": "runtime_assets/animated_characters/new_man/textures/boots_Roughness.png",
+      "original_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        1024,
+        1024
+      ],
+      "colour_space": "Non-Color"
+    },
+    {
+      "source": "New man replacement/textures/boots_Normal_OpenGL.png",
+      "derived": "runtime_assets/animated_characters/new_man/textures/boots_Normal_OpenGL.png",
+      "original_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        1024,
+        1024
+      ],
+      "colour_space": "Non-Color"
+    },
+    {
+      "source": "New man replacement/textures/jacket_Base_color.png",
+      "derived": "runtime_assets/animated_characters/new_man/textures/jacket_Base_color.png",
+      "original_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "colour_space": "sRGB"
+    },
+    {
+      "source": "New man replacement/textures/jacket_Roughness.png",
+      "derived": "runtime_assets/animated_characters/new_man/textures/jacket_Roughness.png",
+      "original_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        1024,
+        1024
+      ],
+      "colour_space": "Non-Color"
+    },
+    {
+      "source": "New man replacement/textures/jacket_Normal_OpenGL.png",
+      "derived": "runtime_assets/animated_characters/new_man/textures/jacket_Normal_OpenGL.png",
+      "original_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        1024,
+        1024
+      ],
+      "colour_space": "Non-Color"
+    },
+    {
+      "source": "New man replacement/textures/TT_checker_4096x4096_UV_GRID_Base_color.png",
+      "derived": "runtime_assets/animated_characters/new_man/textures/TT_checker_4096x4096_UV_GRID_Base_color.png",
+      "original_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "colour_space": "sRGB"
+    },
+    {
+      "source": "New man replacement/textures/TT_checker_4096x4096_UV_GRID_Roughness.png",
+      "derived": "runtime_assets/animated_characters/new_man/textures/TT_checker_4096x4096_UV_GRID_Roughness.png",
+      "original_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        1024,
+        1024
+      ],
+      "colour_space": "Non-Color"
+    },
+    {
+      "source": "New man replacement/textures/TT_checker_4096x4096_UV_GRID_Normal_OpenGL.png",
+      "derived": "runtime_assets/animated_characters/new_man/textures/TT_checker_4096x4096_UV_GRID_Normal_OpenGL.png",
+      "original_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        1024,
+        1024
+      ],
+      "colour_space": "Non-Color"
+    },
+    {
+      "source": "New man replacement/textures/rig_Base_color.png",
+      "derived": "runtime_assets/animated_characters/new_man/textures/rig_Base_color.png",
+      "original_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "colour_space": "sRGB"
+    },
+    {
+      "source": "New man replacement/textures/rig_Roughness.png",
+      "derived": "runtime_assets/animated_characters/new_man/textures/rig_Roughness.png",
+      "original_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        1024,
+        1024
+      ],
+      "colour_space": "Non-Color"
+    },
+    {
+      "source": "New man replacement/textures/rig_Normal_OpenGL.jpg",
+      "derived": "runtime_assets/animated_characters/new_man/textures/rig_Normal_OpenGL.png",
+      "original_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        1024,
+        1024
+      ],
+      "colour_space": "Non-Color"
+    },
+    {
+      "source": "New man replacement/textures/skin_Base_color.png",
+      "derived": "runtime_assets/animated_characters/new_man/textures/skin_Base_color.png",
+      "original_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        2048,
+        2048
+      ],
+      "colour_space": "sRGB"
+    },
+    {
+      "source": "New man replacement/textures/skin_Roughness.png",
+      "derived": "runtime_assets/animated_characters/new_man/textures/skin_Roughness.png",
+      "original_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        1024,
+        1024
+      ],
+      "colour_space": "Non-Color"
+    },
+    {
+      "source": "New man replacement/textures/skin_Normal_OpenGL.png",
+      "derived": "runtime_assets/animated_characters/new_man/textures/skin_Normal_OpenGL.png",
+      "original_size": [
+        4096,
+        4096
+      ],
+      "derived_size": [
+        1024,
+        1024
+      ],
+      "colour_space": "Non-Color"
+    },
+    {
+      "source": "New man replacement/textures/hair.png",
+      "derived": "runtime_assets/animated_characters/new_man/textures/hair.png",
+      "original_size": [
+        2048,
+        2048
+      ],
+      "derived_size": [
+        1024,
+        1024
+      ],
+      "colour_space": "sRGB"
+    },
+    {
+      "source": "New man replacement/textures/eyehair.png",
+      "derived": "runtime_assets/animated_characters/new_man/textures/eyehair.png",
+      "original_size": [
+        1024,
+        1024
+      ],
+      "derived_size": [
+        1024,
+        1024
+      ],
+      "colour_space": "sRGB"
+    }
+  ],
+  "embedded_images": 17,
+  "extensions_used": [],
+  "source_assets_modified": false,
+  "idle_bounds_blender_zup": [
+    {
+      "frame": 1,
+      "min": [
+        -0.26653383199590824,
+        -0.1363603492434172,
+        -2.6683127429816267e-08
+      ],
+      "max": [
+        0.29599681911762743,
+        0.2285668586504017,
+        1.7500002119039053
+      ]
+    },
+    {
+      "frame": 25,
+      "min": [
+        -0.26653383199590824,
+        -0.1363603492434172,
+        -2.6683127429816267e-08
+      ],
+      "max": [
+        0.29599681911762743,
+        0.2285668586504017,
+        1.7500002119039053
+      ]
+    },
+    {
+      "frame": 49,
+      "min": [
+        -0.26653383199590824,
+        -0.1363603492434172,
+        -2.6683127429816267e-08
+      ],
+      "max": [
+        0.29599681911762743,
+        0.2285668586504017,
+        1.7500002119039053
+      ]
+    }
+  ],
+  "walk_bounds_blender_zup": [
+    {
+      "frame": 1,
+      "min": [
+        -0.3079104133575771,
+        -0.30378150519095454,
+        5.479982634337688e-09
+      ],
+      "max": [
+        0.3222354332977273,
+        0.38644109137424704,
+        1.7514746133151775
+      ]
+    },
+    {
+      "frame": 6,
+      "min": [
+        -0.30684850644849115,
+        -0.23918760850792603,
+        2.0091598856852855e-08
+      ],
+      "max": [
+        0.32018397076318883,
+        0.3141036353244311,
+        1.7561401433318273
+      ]
+    },
+    {
+      "frame": 11,
+      "min": [
+        -0.3081647499781026,
+        -0.1301672700925546,
+        -2.268302906616171e-09
+      ],
+      "max": [
+        0.3167201244793322,
+        0.1940058997820323,
+        1.7581639115314565
+      ]
+    },
+    {
+      "frame": 16,
+      "min": [
+        -0.310374096635969,
+        -0.2950890233683636,
+        5.5378373831072025e-09
+      ],
+      "max": [
+        0.3136810468100291,
+        0.31953947359588947,
+        1.7585907699904508
+      ]
+    },
+    {
+      "frame": 21,
+      "min": [
+        -0.3106804523535401,
+        -0.36411336126515753,
+        -1.3683672805964164e-09
+      ],
+      "max": [
+        0.3134732180168929,
+        0.37821731684928434,
+        1.7494195708557962
+      ]
+    },
+    {
+      "frame": 26,
+      "min": [
+        -0.31038105221806184,
+        -0.29508950612326745,
+        5.5378175933817886e-09
+      ],
+      "max": [
+        0.31439456577512365,
+        0.3070669780145484,
+        1.7586074996481071
+      ]
+    },
+    {
+      "frame": 31,
+      "min": [
+        -0.3088367519590688,
+        -0.13751011325387805,
+        -2.402097798448466e-09
+      ],
+      "max": [
+        0.3165306668290612,
+        0.19341886413011636,
+        1.7586118931788046
+      ]
+    },
+    {
+      "frame": 36,
+      "min": [
+        -0.3074918925659383,
+        -0.3110246520129632,
+        4.329351643850288e-08
+      ],
+      "max": [
+        0.32013487666537976,
+        0.31408999113702973,
+        1.7585003689337493
+      ]
+    },
+    {
+      "frame": 41,
+      "min": [
+        -0.3079104133575771,
+        -0.30378150519095454,
+        5.479982634337688e-09
+      ],
+      "max": [
+        0.3222354332977273,
+        0.38644109137424704,
+        1.7514746133151775
+      ]
+    }
+  ],
+  "walk_foot_samples": [
+    {
+      "frame": 1,
+      "left": [
+        0.14660397171974182,
+        -0.16032783687114716,
+        0.05098921060562134
+      ],
+      "right": [
+        -0.13544712960720062,
+        0.33316314220428467,
+        0.08533412218093872
+      ]
+    },
+    {
+      "frame": 6,
+      "left": [
+        0.14658866822719574,
+        -0.07118639349937439,
+        0.04477047920227051
+      ],
+      "right": [
+        -0.13545101881027222,
+        0.2589002251625061,
+        0.06841760873794556
+      ]
+    },
+    {
+      "frame": 11,
+      "left": [
+        0.14660333096981049,
+        0.127965047955513,
+        0.05122464895248413
+      ],
+      "right": [
+        -0.13545489311218262,
+        0.08908647298812866,
+        0.042672306299209595
+      ]
+    },
+    {
+      "frame": 16,
+      "left": [
+        0.14651545882225037,
+        0.32153332233428955,
+        0.09695112705230713
+      ],
+      "right": [
+        -0.13545872271060944,
+        -0.08301527798175812,
+        0.045639097690582275
+      ]
+    },
+    {
+      "frame": 21,
+      "left": [
+        0.1466875821352005,
+        0.40113285183906555,
+        0.11799106001853943
+      ],
+      "right": [
+        -0.1353602260351181,
+        -0.1562672257423401,
+        0.045346856117248535
+      ]
+    },
+    {
+      "frame": 26,
+      "left": [
+        0.146520733833313,
+        0.32153385877609253,
+        0.09695199131965637
+      ],
+      "right": [
+        -0.13544905185699463,
+        -0.06672095507383347,
+        0.04500436782836914
+      ]
+    },
+    {
+      "frame": 31,
+      "left": [
+        0.1466033011674881,
+        0.12797319889068604,
+        0.05172938108444214
+      ],
+      "right": [
+        -0.1354471892118454,
+        0.14050357043743134,
+        0.05229097604751587
+      ]
+    },
+    {
+      "frame": 36,
+      "left": [
+        0.146598219871521,
+        -0.07116936147212982,
+        0.04752546548843384
+      ],
+      "right": [
+        -0.1354472041130066,
+        0.3403553366661072,
+        0.1046457290649414
+      ]
+    },
+    {
+      "frame": 41,
+      "left": [
+        0.14655090868473053,
+        -0.15661650896072388,
+        0.04425746202468872
+      ],
+      "right": [
+        -0.13550275564193726,
+        0.4221605062484741,
+        0.12656170129776
+      ]
+    }
+  ],
+  "known_limits": [
+    "Original accepted arm/leg clipping remains.",
+    "Run is procedurally authored for this rig, not motion capture. Small jump still holds a pose.",
+    "Standard four joint influences per vertex retained unchanged."
+  ],
+  "round_trip_validation": {
+    "passed": true,
+    "report": "reports/new-man-mesh-roundtrip.json",
+    "idle_render": "reports/new-man-mesh-roundtrip-idle.png",
+    "walk_render": "reports/new-man-mesh-roundtrip-walk.png",
+    "idle_height_m": 1.7499996791992771,
+    "ground_contact_tolerance_m": 0.002,
+    "seam_component_mismatches": 0
+  },
+  "run_preparation": {
+    "method": "Blender-authored in-place two-beat sprint, appended to existing GLB without changing idle/walk or source assets.",
+    "duration_seconds": 0.6666666666666666,
+    "samples": 21,
+    "suggested_cycle_seconds": 0.62,
+    "features": [
+      "Forward torso lean with stable head",
+      "Opposite bent-elbow arm pumping",
+      "Larger alternating hip swing and heel recovery",
+      "Sole grounding with <=2.2 cm visual flight phase"
+    ],
+    "baseline": "working_assets/characters/new_man/base_idle_walk.glb",
+    "baseline_sha256": "562bb6326753a7a955d5313fe589fcab9d7d27c5190bd4f98a3c6f13faddc80b",
+    "idle_roundtrip_matrix_error": 2.384185791015625e-07,
+    "idle_walk_and_embedded_asset_buffers_unchanged": true,
+    "bounds_blender_zup": [
+      {
+        "frame": 0,
+        "phase": 0.0,
+        "min": [
+          -0.27459868707922974,
+          -0.594798730429877,
+          0.021999950653484035
+        ],
+        "max": [
+          0.3005409297732324,
+          0.5864974166295243,
+          1.6627497722599855
+        ],
+        "flight_m": 0.022
+      },
+      {
+        "frame": 2,
+        "phase": 0.1,
+        "min": [
+          -0.2750131723722583,
+          -0.635111429882001,
+          0.006994249567441102
+        ],
+        "max": [
+          0.3010952356636642,
+          0.5153896762194627,
+          1.6856428061287545
+        ],
+        "flight_m": 0.006994192415174444
+      },
+      {
+        "frame": 4,
+        "phase": 0.2,
+        "min": [
+          -0.27624798683499596,
+          -0.40968248469150836,
+          4.2280723422383204e-08
+        ],
+        "max": [
+          0.3021305723685867,
+          0.45826253412362306,
+          1.716863203553487
+        ],
+        "flight_m": 0.0
+      },
+      {
+        "frame": 6,
+        "phase": 0.3,
+        "min": [
+          -0.27751398128800575,
+          -0.45795491017354145,
+          3.1859418353485935e-08
+        ],
+        "max": [
+          0.3027538420790845,
+          0.41823187048857247,
+          1.7310948077169996
+        ],
+        "flight_m": 0.0
+      },
+      {
+        "frame": 8,
+        "phase": 0.4,
+        "min": [
+          -0.27826157158443904,
+          -0.6155092262638528,
+          0.006994202721193554
+        ],
+        "max": [
+          0.3028293106277364,
+          0.5122804808946522,
+          1.683984772919274
+        ],
+        "flight_m": 0.006994192415174435
+      },
+      {
+        "frame": 10,
+        "phase": 0.5,
+        "min": [
+          -0.2784761456269904,
+          -0.5944978164726719,
+          0.022000007821786127
+        ],
+        "max": [
+          0.302778243527457,
+          0.5864982000651767,
+          1.6625924450926277
+        ],
+        "flight_m": 0.022
+      },
+      {
+        "frame": 12,
+        "phase": 0.6,
+        "min": [
+          -0.2782615715844368,
+          -0.6344626780912961,
+          0.0069941439648830706
+        ],
+        "max": [
+          0.3028293106277364,
+          0.47924637855960467,
+          1.685732039496287
+        ],
+        "flight_m": 0.006994192415174444
+      },
+      {
+        "frame": 14,
+        "phase": 0.7,
+        "min": [
+          -0.27751398128800575,
+          -0.4104532852099703,
+          2.699614265466721e-08
+        ],
+        "max": [
+          0.3027538420790823,
+          0.41823187048857247,
+          1.7179394921208768
+        ],
+        "flight_m": 0.0
+      },
+      {
+        "frame": 16,
+        "phase": 0.8,
+        "min": [
+          -0.27624798683499596,
+          -0.4573689792131937,
+          1.3478221222440467e-07
+        ],
+        "max": [
+          0.3021305723685889,
+          0.45826253412362306,
+          1.7308972340649689
+        ],
+        "flight_m": 0.0
+      },
+      {
+        "frame": 18,
+        "phase": 0.9,
+        "min": [
+          -0.2750131723722561,
+          -0.6162718572758982,
+          0.006994179695071878
+        ],
+        "max": [
+          0.3010952356636642,
+          0.5153896762194627,
+          1.684050021008062
+        ],
+        "flight_m": 0.006994192415174435
+      },
+      {
+        "frame": 20,
+        "phase": 1.0,
+        "min": [
+          -0.27459868707922974,
+          -0.594798730429877,
+          0.021999950653484035
+        ],
+        "max": [
+          0.3005409297732324,
+          0.5864974166295243,
+          1.6627497722599855
+        ],
+        "flight_m": 0.022
+      }
+    ]
+  },
+  "run_round_trip_validation": {
+    "passed": true,
+    "sha256": "09d48ea522ecba409de033d45694729853c1f0200ca4aa3781b0b1f4643d488f",
+    "preserved_original_glb_sections": true,
+    "preserved_original_binary_prefix": true,
+    "preserved_original_idle_walk_channels": true,
+    "idle_height_m": 1.7499997115549482,
+    "maximum_authoring_bounds_error_m": 4.0653015709324336e-07,
+    "run_duration_seconds": 0.6666666666666666,
+    "run_bounds": [
+      {
+        "frame": 0,
+        "min": [
+          -0.2745987378954994,
+          -0.5947989336949522,
+          0.021999756916460278
+        ],
+        "max": [
+          0.300540980589492,
+          0.5864975690783276,
+          1.6627496706274485
+        ],
+        "authoring_bounds_error_m": 2.032650752159526e-07
+      },
+      {
+        "frame": 2,
+        "min": [
+          -0.2750133756373202,
+          -0.6351118364121581,
+          0.0069941296728075475
+        ],
+        "max": [
+          0.3010952356636553,
+          0.5153895745869257,
+          1.6856430093938286
+        ],
+        "authoring_bounds_error_m": 4.0653015709324336e-07
+      },
+      {
+        "frame": 4,
+        "min": [
+          -0.2762479360187152,
+          -0.4096826371403184,
+          -4.962526223284414e-09
+        ],
+        "max": [
+          0.30213062318485967,
+          0.4582624324911082,
+          1.716863406818561
+        ],
+        "authoring_bounds_error_m": 2.0326507410572958e-07
+      },
+      {
+        "frame": 6,
+        "min": [
+          -0.2775140321042821,
+          -0.45795511343861445,
+          -7.513264702052602e-08
+        ],
+        "max": [
+          0.3027538166709508,
+          0.4182318196723128,
+          1.7310952142471479
+        ],
+        "authoring_bounds_error_m": 4.0653014821145916e-07
+      },
+      {
+        "frame": 8,
+        "min": [
+          -0.27826164780883295,
+          -0.6155095311614607,
+          0.0069941931931432055
+        ],
+        "max": [
+          0.3028292598114881,
+          0.5122806333434633,
+          1.683984671286737
+        ],
+        "authoring_bounds_error_m": 3.048976078279253e-07
+      },
+      {
+        "frame": 10,
+        "min": [
+          -0.27847604399445114,
+          -0.5944980197377476,
+          0.0220000125858113
+        ],
+        "max": [
+          0.3027782435274681,
+          0.586498504962789,
+          1.6625925467251648
+        ],
+        "authoring_bounds_error_m": 3.048976122688174e-07
+      },
+      {
+        "frame": 12,
+        "min": [
+          -0.2782616478088374,
+          -0.6344629829889038,
+          0.0069942741815711695
+        ],
+        "max": [
+          0.3028293106277439,
+          0.4792462261107991,
+          1.685732242761361
+        ],
+        "authoring_bounds_error_m": 3.04897607716903e-07
+      },
+      {
+        "frame": 14,
+        "min": [
+          -0.27751403210427766,
+          -0.4104534884750433,
+          -1.514563003346403e-07
+        ],
+        "max": [
+          0.30275381667095247,
+          0.4182318704885769,
+          1.717939898651025
+        ],
+        "authoring_bounds_error_m": 4.0653014821145916e-07
+      },
+      {
+        "frame": 16,
+        "min": [
+          -0.276247936018723,
+          -0.4573690808457352,
+          8.694345943194293e-08
+        ],
+        "max": [
+          0.30213057236859114,
+          0.45826248330736785,
+          1.7308970307998948
+        ],
+        "authoring_bounds_error_m": 2.0326507410572958e-07
+      },
+      {
+        "frame": 18,
+        "min": [
+          -0.2750133756373224,
+          -0.6162722129897878,
+          0.00699397881201036
+        ],
+        "max": [
+          0.3010952864799327,
+          0.5153894729543709,
+          1.684050224273136
+        ],
+        "authoring_bounds_error_m": 3.55713889677034e-07
+      },
+      {
+        "frame": 20,
+        "min": [
+          -0.2745987378954994,
+          -0.5947989336949522,
+          0.021999756916460278
+        ],
+        "max": [
+          0.300540980589492,
+          0.5864975690783276,
+          1.6627496706274485
+        ],
+        "authoring_bounds_error_m": 2.032650752159526e-07
+      }
+    ],
+    "render": "reports/new-man-sprint-roundtrip-stride.png"
+  }
+}

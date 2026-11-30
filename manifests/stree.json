@@ -1,0 +1,1434 @@
+{
+  "id": "17qfVfcw6g2J0PEXCSQqnw9S5b7O2H1hR",
+  "name": "stree.zip",
+  "bytes": 1429810470,
+  "destination": "assets/environments/stree",
+  "archive_sha256": "0f7a0e4c6c28d4f97d90fb8f3aa58cd568fabf23f3d5b77cbd67ce8364b17a12",
+  "uncompressed_bytes": 1629254775,
+  "file_count": 251,
+  "extensions": {
+    ".json": 4,
+    ".lcp": 1,
+    ".lci": 1,
+    ".bin": 3,
+    ".txt": 1,
+    ".sog": 102,
+    ".btree": 60,
+    ".ply": 60,
+    ".jpg": 3,
+    ".lcc2": 2,
+    ".lcc": 1,
+    ".lccproj": 1,
+    ".usda": 11,
+    ".zip": 1
+  },
+  "members": [
+    {
+      "path": "stree/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "stree/assets/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "stree/assets/poses.json",
+      "bytes": 2054596,
+      "crc32": "a21906ec"
+    },
+    {
+      "path": "stree/attrs.lcp",
+      "bytes": 3394,
+      "crc32": "d5b2f974"
+    },
+    {
+      "path": "stree/collision.lci",
+      "bytes": 5459480,
+      "crc32": "1d86e2fb"
+    },
+    {
+      "path": "stree/data.bin",
+      "bytes": 916610176,
+      "crc32": "4f4f39f3"
+    },
+    {
+      "path": "stree/environment.bin",
+      "bytes": 118208,
+      "crc32": "fce153ef"
+    },
+    {
+      "path": "stree/index.bin",
+      "bytes": 1300,
+      "crc32": "51208984"
+    },
+    {
+      "path": "stree/log.txt",
+      "bytes": 1184,
+      "crc32": "db01f3d9"
+    },
+    {
+      "path": "stree/retro street&shop/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "stree/retro street&shop/data/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_0.sog",
+      "bytes": 5480192,
+      "crc32": "970ace8a"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_0_0_0_1_0_0.sog",
+      "bytes": 6626965,
+      "crc32": "278c2aec"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_10_0_0_0_0.sog",
+      "bytes": 7462839,
+      "crc32": "7aae41dd"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_10_0_0_0_0_1.sog",
+      "bytes": 7392089,
+      "crc32": "9b045c96"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_11_0_0_0.sog",
+      "bytes": 6560294,
+      "crc32": "4a15e644"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_11_0_0_0_0_0.sog",
+      "bytes": 7455845,
+      "crc32": "78320c68"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_11_0_0_1_0.sog",
+      "bytes": 8252488,
+      "crc32": "fce2dbec"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_11_0_0_1_0_1.sog",
+      "bytes": 6239511,
+      "crc32": "fc5d27d9"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_12_0_0_0_0_1.sog",
+      "bytes": 7088953,
+      "crc32": "da52d9ef"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_13_0_0.sog",
+      "bytes": 6727976,
+      "crc32": "ca40bf21"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_13_0_0_0.sog",
+      "bytes": 6213607,
+      "crc32": "93f3211e"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_13_0_0_0_0.sog",
+      "bytes": 7086998,
+      "crc32": "4686128e"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_13_0_0_0_0_0.sog",
+      "bytes": 7369036,
+      "crc32": "47771ad7"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_14_0_0_0_0_1.sog",
+      "bytes": 6808953,
+      "crc32": "4fd42e57"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_14_0_0_1_0.sog",
+      "bytes": 6359902,
+      "crc32": "1e93222d"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_14_0_0_1_0_1.sog",
+      "bytes": 7129544,
+      "crc32": "f49002b7"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_15_0_0_0_0_0.sog",
+      "bytes": 6991878,
+      "crc32": "d05569a4"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_15_0_0_1_0.sog",
+      "bytes": 7136403,
+      "crc32": "5e6672c0"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_15_0_0_1_0_1.sog",
+      "bytes": 7461123,
+      "crc32": "3bac4987"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_1_0_0_0.sog",
+      "bytes": 7920480,
+      "crc32": "dd60fc4b"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_1_0_0_0_1_1.sog",
+      "bytes": 7640624,
+      "crc32": "69816355"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_2_0.sog",
+      "bytes": 6171870,
+      "crc32": "8330fd69"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_2_0_0_0_0.sog",
+      "bytes": 7100916,
+      "crc32": "a5937136"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_2_0_0_1_0_0.sog",
+      "bytes": 7705844,
+      "crc32": "d546e112"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_3_0.sog",
+      "bytes": 4859624,
+      "crc32": "de784393"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_3_0_0.sog",
+      "bytes": 6854225,
+      "crc32": "e4018439"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_3_0_0_0_0_1.sog",
+      "bytes": 7923425,
+      "crc32": "8b0ebb9d"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_3_0_0_0_1.sog",
+      "bytes": 6376847,
+      "crc32": "7ee02701"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_3_0_0_1_0_0.sog",
+      "bytes": 6642764,
+      "crc32": "c3a51a3c"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_4_0_0_0.sog",
+      "bytes": 7280882,
+      "crc32": "e32cc43a"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_4_0_0_0_0_0.sog",
+      "bytes": 7512284,
+      "crc32": "c7d54be5"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_4_0_0_1_0.sog",
+      "bytes": 8705938,
+      "crc32": "fc4f3bde"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_4_0_0_1_0_1.sog",
+      "bytes": 9199656,
+      "crc32": "dfbe3cc1"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_5_0_0_1_0_0.sog",
+      "bytes": 7131791,
+      "crc32": "219bd8a4"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_6_0_0_0_0.sog",
+      "bytes": 7104027,
+      "crc32": "2369f0f0"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_6_0_0_0_0_0.sog",
+      "bytes": 7370421,
+      "crc32": "a3e7da0f"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_6_0_0_1.sog",
+      "bytes": 7134433,
+      "crc32": "f8758fbd"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_6_0_0_1_0_1.sog",
+      "bytes": 7808304,
+      "crc32": "9bfd3bcc"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_7_0_0_0_1.sog",
+      "bytes": 7613770,
+      "crc32": "6a78ea82"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_7_0_0_1_0_0.sog",
+      "bytes": 8226653,
+      "crc32": "16dbcb4c"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_8_0_0.sog",
+      "bytes": 6978598,
+      "crc32": "baf8e7b5"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_8_0_0_0_0_0.sog",
+      "bytes": 5930810,
+      "crc32": "0bbd0ba0"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_8_0_0_1_0.sog",
+      "bytes": 8950376,
+      "crc32": "cc7a27b0"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_8_0_0_1_0_1.sog",
+      "bytes": 8239134,
+      "crc32": "a6d4fa0e"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_9_0_0.sog",
+      "bytes": 1489026,
+      "crc32": "41d5f24f"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_9_0_0_0.sog",
+      "bytes": 7346456,
+      "crc32": "a73c8aea"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_9_0_0_0_0.sog",
+      "bytes": 5963410,
+      "crc32": "a3960f34"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_9_0_0_1.sog",
+      "bytes": 1494761,
+      "crc32": "3657eca3"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_9_0_0_1_0_0.sog",
+      "bytes": 8534961,
+      "crc32": "e2ba80d8"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/0_9_0_0_1_0_1.sog",
+      "bytes": 2850431,
+      "crc32": "75d0f1c3"
+    },
+    {
+      "path": "stree/retro street&shop/data/3dgs/env.sog",
+      "bytes": 59166,
+      "crc32": "b42825cc"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_0_0_0_0.btree",
+      "bytes": 31072,
+      "crc32": "4c5a8c22"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_0_0_0_0.ply",
+      "bytes": 154457,
+      "crc32": "34b9d325"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_0_0_0_1.btree",
+      "bytes": 36384,
+      "crc32": "5a8da1b9"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_0_0_0_1.ply",
+      "bytes": 191508,
+      "crc32": "5566a04f"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_10_0_0_0.btree",
+      "bytes": 45280,
+      "crc32": "f9e01501"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_10_0_0_0.ply",
+      "bytes": 223145,
+      "crc32": "20ef789e"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_10_0_0_1.btree",
+      "bytes": 45792,
+      "crc32": "694b2d52"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_10_0_0_1.ply",
+      "bytes": 227894,
+      "crc32": "c27cc14b"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_11_0_0_0.btree",
+      "bytes": 40096,
+      "crc32": "085ccbf7"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_11_0_0_0.ply",
+      "bytes": 176100,
+      "crc32": "c81d347f"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_11_0_0_1.btree",
+      "bytes": 49632,
+      "crc32": "08028ed4"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_11_0_0_1.ply",
+      "bytes": 224758,
+      "crc32": "09e89f80"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_12_0_0_0.btree",
+      "bytes": 7136,
+      "crc32": "cb8cabbb"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_12_0_0_0.ply",
+      "bytes": 40159,
+      "crc32": "1c374a0f"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_12_0_0_1.btree",
+      "bytes": 18016,
+      "crc32": "860ccf27"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_12_0_0_1.ply",
+      "bytes": 92593,
+      "crc32": "0eaac82f"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_13_0_0_0.btree",
+      "bytes": 22688,
+      "crc32": "4246af93"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_13_0_0_0.ply",
+      "bytes": 103586,
+      "crc32": "3b340ebe"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_14_0_0_0.btree",
+      "bytes": 70816,
+      "crc32": "b42ce58e"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_14_0_0_0.ply",
+      "bytes": 305981,
+      "crc32": "15788d6d"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_14_0_0_1.btree",
+      "bytes": 39456,
+      "crc32": "3ffd5023"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_14_0_0_1.ply",
+      "bytes": 191093,
+      "crc32": "41d7f158"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_15_0_0_0.btree",
+      "bytes": 21088,
+      "crc32": "5505f292"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_15_0_0_0.ply",
+      "bytes": 119593,
+      "crc32": "c86b23a7"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_15_0_0_1.btree",
+      "bytes": 13920,
+      "crc32": "098366f6"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_15_0_0_1.ply",
+      "bytes": 84865,
+      "crc32": "f53f9c07"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_1_0_0_0.btree",
+      "bytes": 128224,
+      "crc32": "2fec3a9f"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_1_0_0_0.ply",
+      "bytes": 576800,
+      "crc32": "1b2d7c71"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_2_0_0_0.btree",
+      "bytes": 25504,
+      "crc32": "d953fb89"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_2_0_0_0.ply",
+      "bytes": 123790,
+      "crc32": "9377e176"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_2_0_0_1.btree",
+      "bytes": 27296,
+      "crc32": "b68fdde3"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_2_0_0_1.ply",
+      "bytes": 134423,
+      "crc32": "48bcf9e2"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_3_0_0_0.btree",
+      "bytes": 223136,
+      "crc32": "04d6c76f"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_3_0_0_0.ply",
+      "bytes": 1011663,
+      "crc32": "cec17250"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_3_0_0_1.btree",
+      "bytes": 25696,
+      "crc32": "33e62f9e"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_3_0_0_1.ply",
+      "bytes": 143555,
+      "crc32": "380d6162"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_4_0_0_0.btree",
+      "bytes": 57824,
+      "crc32": "4d153b6c"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_4_0_0_0.ply",
+      "bytes": 283391,
+      "crc32": "1cff7181"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_4_0_0_1.btree",
+      "bytes": 30048,
+      "crc32": "1bb44533"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_4_0_0_1.ply",
+      "bytes": 153003,
+      "crc32": "1c82e45b"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_5_0_0_0.btree",
+      "bytes": 17376,
+      "crc32": "b2b9981b"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_5_0_0_0.ply",
+      "bytes": 100382,
+      "crc32": "644d335b"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_5_0_0_1.btree",
+      "bytes": 16288,
+      "crc32": "05634416"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_5_0_0_1.ply",
+      "bytes": 98845,
+      "crc32": "278da783"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_6_0_0_0.btree",
+      "bytes": 9184,
+      "crc32": "9534884a"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_6_0_0_0.ply",
+      "bytes": 49369,
+      "crc32": "9f6969d9"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_6_0_0_1.btree",
+      "bytes": 26976,
+      "crc32": "85cf007a"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_6_0_0_1.ply",
+      "bytes": 129462,
+      "crc32": "de467014"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_7_0_0_0.btree",
+      "bytes": 15968,
+      "crc32": "9a7f88c0"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_7_0_0_0.ply",
+      "bytes": 97866,
+      "crc32": "60eaf27c"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_7_0_0_1.btree",
+      "bytes": 18848,
+      "crc32": "5f00ed3b"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_7_0_0_1.ply",
+      "bytes": 100827,
+      "crc32": "fcc8800b"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_8_0_0_0.btree",
+      "bytes": 30816,
+      "crc32": "9a34a052"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_8_0_0_0.ply",
+      "bytes": 142398,
+      "crc32": "decc64ee"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_8_0_0_1.btree",
+      "bytes": 28896,
+      "crc32": "8135d5fc"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_8_0_0_1.ply",
+      "bytes": 147027,
+      "crc32": "ba17ad10"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_9_0_0_0.btree",
+      "bytes": 19104,
+      "crc32": "7ff58fe8"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_9_0_0_0.ply",
+      "bytes": 97435,
+      "crc32": "67aaefab"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_9_0_0_1.btree",
+      "bytes": 22240,
+      "crc32": "3e69e21a"
+    },
+    {
+      "path": "stree/retro street&shop/data/mesh/0_9_0_0_1.ply",
+      "bytes": 109962,
+      "crc32": "cfdf1fa5"
+    },
+    {
+      "path": "stree/retro street&shop/info/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "stree/retro street&shop/info/thumb.jpg",
+      "bytes": 2660561,
+      "crc32": "04e68a12"
+    },
+    {
+      "path": "stree/retro street&shop/retro street&shop.lcc2",
+      "bytes": 289696,
+      "crc32": "3365c37a"
+    },
+    {
+      "path": "stree/retro street&shop.lcc",
+      "bytes": 1702,
+      "crc32": "bcb54026"
+    },
+    {
+      "path": "stree/thumb.jpg",
+      "bytes": 129571,
+      "crc32": "c8d0937a"
+    },
+    {
+      "path": "stree/新建文件夹/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "stree/新建文件夹/121/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "stree/新建文件夹/121/121.lccproj",
+      "bytes": 234,
+      "crc32": "ea0dc640"
+    },
+    {
+      "path": "stree/新建文件夹/121/assets/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "stree/新建文件夹/121/assets/3d_layout/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "stree/新建文件夹/121/assets/3d_layout/b90511a9-9e84-40b7-a676-a74601422c10.usda",
+      "bytes": 368,
+      "crc32": "64b9e94c"
+    },
+    {
+      "path": "stree/新建文件夹/121/assets/annotations/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "stree/新建文件夹/121/assets/annotations/6f1aa8b8-e2f9-4960-ab79-96585f751d21.usda",
+      "bytes": 148,
+      "crc32": "2dd4632e"
+    },
+    {
+      "path": "stree/新建文件夹/121/assets/asset_wrapper_tree/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "stree/新建文件夹/121/assets/asset_wrapper_tree/5163c9ff-4a69-438b-81c1-0f60264b14ae.usda",
+      "bytes": 904,
+      "crc32": "7bf1369e"
+    },
+    {
+      "path": "stree/新建文件夹/121/assets/asset_wrapper_tree/c23f0340-d07e-45d8-a0c4-c37a4cc520ff.usda",
+      "bytes": 2059,
+      "crc32": "1b2ce229"
+    },
+    {
+      "path": "stree/新建文件夹/121/assets/groups/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "stree/新建文件夹/121/assets/groups/18ff607b-6e4a-4910-9eee-731339e553f0.usda",
+      "bytes": 138,
+      "crc32": "66dd3c88"
+    },
+    {
+      "path": "stree/新建文件夹/121/assets/lccs/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "stree/新建文件夹/121/assets/lccs/68297367-0314-4bba-a139-333dec195f24.usda",
+      "bytes": 1521,
+      "crc32": "b7e75fd4"
+    },
+    {
+      "path": "stree/新建文件夹/121/assets/measures/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "stree/新建文件夹/121/assets/measures/3464a6d1-c947-45cb-ac65-d6d65a77443a.usda",
+      "bytes": 136,
+      "crc32": "7eb9b677"
+    },
+    {
+      "path": "stree/新建文件夹/121/assets/models/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "stree/新建文件夹/121/assets/models/50b73022-c503-4a4e-9cc7-40ad088e007b.usda",
+      "bytes": 134,
+      "crc32": "a4a40b1c"
+    },
+    {
+      "path": "stree/新建文件夹/121/assets/scenes/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "stree/新建文件夹/121/assets/scenes/3e714071-d4e5-4155-a2bb-9aec6c3b835c.usda",
+      "bytes": 1875,
+      "crc32": "3b233b02"
+    },
+    {
+      "path": "stree/新建文件夹/121/assets/spawn_points/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "stree/新建文件夹/121/assets/spawn_points/91f37551-dddd-4790-ad76-5a003d7a6560.usda",
+      "bytes": 909,
+      "crc32": "a405f5e4"
+    },
+    {
+      "path": "stree/新建文件夹/121/assets/viewpointplugin/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "stree/新建文件夹/121/assets/viewpointplugin/a489104a-5618-4d24-aba5-d49e05f72d39.usda",
+      "bytes": 144,
+      "crc32": "fccdd48a"
+    },
+    {
+      "path": "stree/新建文件夹/121/autosave/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "stree/新建文件夹/121/autosave/20260604103759.zip",
+      "bytes": 6214,
+      "crc32": "4778fd33"
+    },
+    {
+      "path": "stree/新建文件夹/121/cache/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "stree/新建文件夹/121/history/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "stree/新建文件夹/121/manifest.json",
+      "bytes": 156,
+      "crc32": "d34c72af"
+    },
+    {
+      "path": "stree/新建文件夹/121/project_settings.json",
+      "bytes": 22,
+      "crc32": "f3bae8cb"
+    },
+    {
+      "path": "stree/新建文件夹/121/temp/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_0.sog",
+      "bytes": 5454708,
+      "crc32": "a0e6f66e"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_0_0_0_1_0_0.sog",
+      "bytes": 6689166,
+      "crc32": "7e01948e"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_10_0_0_0_0.sog",
+      "bytes": 7697959,
+      "crc32": "08c6d64c"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_10_0_0_0_0_1.sog",
+      "bytes": 7234942,
+      "crc32": "837e0b1f"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_11_0_0_0.sog",
+      "bytes": 6900842,
+      "crc32": "de8fc9c7"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_11_0_0_0_0_0.sog",
+      "bytes": 7725546,
+      "crc32": "3ccfb69b"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_11_0_0_0_1_1.sog",
+      "bytes": 7363989,
+      "crc32": "7c9982c5"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_11_0_0_1_0.sog",
+      "bytes": 7872362,
+      "crc32": "a509db37"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_11_0_0_1_1_0.sog",
+      "bytes": 7119418,
+      "crc32": "b87b5a86"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_12_0_0_0_0_1.sog",
+      "bytes": 6377396,
+      "crc32": "d16479a4"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_12_0_0_1_0.sog",
+      "bytes": 7344865,
+      "crc32": "076ef5eb"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_13_0_0.sog",
+      "bytes": 7044457,
+      "crc32": "a4d99c5f"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_13_0_0_0_0_0.sog",
+      "bytes": 7602987,
+      "crc32": "d1f2c0b9"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_13_0_0_1.sog",
+      "bytes": 7251642,
+      "crc32": "424db090"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_13_0_0_1_0_1.sog",
+      "bytes": 8133911,
+      "crc32": "e1c9c33d"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_14_0_0_0_0.sog",
+      "bytes": 8576667,
+      "crc32": "cc838e73"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_14_0_0_0_0_1.sog",
+      "bytes": 7018836,
+      "crc32": "8f26d665"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_14_0_0_1_1_1.sog",
+      "bytes": 7718329,
+      "crc32": "c3a135e2"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_15_0_0_1_0.sog",
+      "bytes": 8734187,
+      "crc32": "9cd372e2"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_15_0_0_1_0_0.sog",
+      "bytes": 8369542,
+      "crc32": "e5f1d55a"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_1_0_0_0.sog",
+      "bytes": 7883787,
+      "crc32": "8da7416c"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_1_0_0_0_1_0.sog",
+      "bytes": 7444333,
+      "crc32": "243d16d5"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_2_0_0_0_0.sog",
+      "bytes": 6965531,
+      "crc32": "28ae80b2"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_2_0_0_0_0_1.sog",
+      "bytes": 6771605,
+      "crc32": "ddfe5924"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_2_0_0_1_0_1.sog",
+      "bytes": 6618152,
+      "crc32": "d13c9d2b"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_3_0.sog",
+      "bytes": 6795414,
+      "crc32": "e5c6d585"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_3_0_0.sog",
+      "bytes": 6703409,
+      "crc32": "b1d63034"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_3_0_0_1_0.sog",
+      "bytes": 7311148,
+      "crc32": "005a3559"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_3_0_0_1_0_0.sog",
+      "bytes": 7563270,
+      "crc32": "281409c8"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_4_0.sog",
+      "bytes": 4130045,
+      "crc32": "8eb039cf"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_4_0_0_0.sog",
+      "bytes": 6764114,
+      "crc32": "f4029c74"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_4_0_0_0_0_0.sog",
+      "bytes": 7362520,
+      "crc32": "e850d3f5"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_4_0_0_1_0.sog",
+      "bytes": 6464210,
+      "crc32": "d3ca9ae8"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_4_0_0_1_0_1.sog",
+      "bytes": 7305072,
+      "crc32": "a9cfba57"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_5_0_0_1_0_0.sog",
+      "bytes": 8903736,
+      "crc32": "5560d8f3"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_6_0_0_0_0.sog",
+      "bytes": 8251674,
+      "crc32": "93c165cb"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_6_0_0_0_0_0.sog",
+      "bytes": 6952208,
+      "crc32": "0b254d7c"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_6_0_0_1.sog",
+      "bytes": 6689802,
+      "crc32": "1d7e65ae"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_7_0_0_0_0_0.sog",
+      "bytes": 7292412,
+      "crc32": "a8c6bcaa"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_7_0_0_0_1.sog",
+      "bytes": 6280122,
+      "crc32": "1a3cb909"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_8_0_0.sog",
+      "bytes": 6735777,
+      "crc32": "cf1851c0"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_8_0_0_0_0_0.sog",
+      "bytes": 5895614,
+      "crc32": "686d9a8d"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_8_0_0_1_0_1.sog",
+      "bytes": 7809192,
+      "crc32": "1024a407"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_9_0_0.sog",
+      "bytes": 1494129,
+      "crc32": "e3cf5cf4"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_9_0_0_0.sog",
+      "bytes": 6442030,
+      "crc32": "bcfa63bb"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_9_0_0_0_0.sog",
+      "bytes": 9156230,
+      "crc32": "316e1f2a"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_9_0_0_1.sog",
+      "bytes": 1528124,
+      "crc32": "006eb687"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_9_0_0_1_0.sog",
+      "bytes": 3053631,
+      "crc32": "7b953337"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_9_0_0_1_0_0.sog",
+      "bytes": 8317250,
+      "crc32": "f837d373"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/0_9_0_0_1_0_1.sog",
+      "bytes": 2738160,
+      "crc32": "4c68b245"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/3dgs/env.sog",
+      "bytes": 59166,
+      "crc32": "b42825cc"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_0_0_0_0.btree",
+      "bytes": 29024,
+      "crc32": "169f3207"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_0_0_0_0.ply",
+      "bytes": 141524,
+      "crc32": "afa280e5"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_0_0_0_1.btree",
+      "bytes": 39008,
+      "crc32": "df1f5684"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_0_0_0_1.ply",
+      "bytes": 199541,
+      "crc32": "6961e43e"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_10_0_0_0.btree",
+      "bytes": 25056,
+      "crc32": "7a495d63"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_10_0_0_0.ply",
+      "bytes": 122645,
+      "crc32": "a92a8a42"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_10_0_0_1.btree",
+      "bytes": 26400,
+      "crc32": "af500ff3"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_10_0_0_1.ply",
+      "bytes": 128222,
+      "crc32": "387771b7"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_11_0_0_0.btree",
+      "bytes": 222048,
+      "crc32": "6c53758b"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_11_0_0_0.ply",
+      "bytes": 1005144,
+      "crc32": "9555e83d"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_11_0_0_1.btree",
+      "bytes": 26336,
+      "crc32": "5fd42d4f"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_11_0_0_1.ply",
+      "bytes": 143776,
+      "crc32": "e8060756"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_12_0_0_0.btree",
+      "bytes": 30112,
+      "crc32": "c4df8a29"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_12_0_0_0.ply",
+      "bytes": 138302,
+      "crc32": "f9144989"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_12_0_0_1.btree",
+      "bytes": 29280,
+      "crc32": "416a1de2"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_12_0_0_1.ply",
+      "bytes": 148443,
+      "crc32": "d9962456"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_13_0_0_0.btree",
+      "bytes": 19168,
+      "crc32": "6d5a6f22"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_13_0_0_0.ply",
+      "bytes": 93777,
+      "crc32": "682f3da4"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_13_0_0_1.btree",
+      "bytes": 20832,
+      "crc32": "3a5f219e"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_13_0_0_1.ply",
+      "bytes": 106163,
+      "crc32": "a9939390"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_14_0_0_0.btree",
+      "bytes": 70624,
+      "crc32": "7e875585"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_14_0_0_0.ply",
+      "bytes": 303606,
+      "crc32": "09ca2b0b"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_14_0_0_1.btree",
+      "bytes": 40864,
+      "crc32": "e22bc6cb"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_14_0_0_1.ply",
+      "bytes": 192668,
+      "crc32": "01afd8ca"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_15_0_0_0.btree",
+      "bytes": 21600,
+      "crc32": "3bc3d32a"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_15_0_0_0.ply",
+      "bytes": 120666,
+      "crc32": "1fa6c84f"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_15_0_0_1.btree",
+      "bytes": 14304,
+      "crc32": "c7a8f513"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_15_0_0_1.ply",
+      "bytes": 86587,
+      "crc32": "94f0cb2a"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_1_0_0_0.btree",
+      "bytes": 126432,
+      "crc32": "78be58c7"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_1_0_0_0.ply",
+      "bytes": 571697,
+      "crc32": "da5bb1b4"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_2_0_0_0.btree",
+      "bytes": 35936,
+      "crc32": "bd188708"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_2_0_0_0.ply",
+      "bytes": 175539,
+      "crc32": "b8bf4ce9"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_2_0_0_1.btree",
+      "bytes": 49440,
+      "crc32": "a38ad636"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_2_0_0_1.ply",
+      "bytes": 245775,
+      "crc32": "a5f00da0"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_3_0_0_0.btree",
+      "bytes": 18912,
+      "crc32": "392dacb0"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_3_0_0_0.ply",
+      "bytes": 104388,
+      "crc32": "d6f4b3bb"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_3_0_0_1.btree",
+      "bytes": 20192,
+      "crc32": "95c17654"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_3_0_0_1.ply",
+      "bytes": 123167,
+      "crc32": "b0206f73"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_4_0_0_0.btree",
+      "bytes": 45024,
+      "crc32": "6bb08e8c"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_4_0_0_0.ply",
+      "bytes": 220402,
+      "crc32": "12ad8120"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_4_0_0_1.btree",
+      "bytes": 48992,
+      "crc32": "ac04c68e"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_4_0_0_1.ply",
+      "bytes": 240922,
+      "crc32": "976e6a77"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_5_0_0_0.btree",
+      "bytes": 39072,
+      "crc32": "f12722c7"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_5_0_0_0.ply",
+      "bytes": 170412,
+      "crc32": "16f859d3"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_5_0_0_1.btree",
+      "bytes": 48864,
+      "crc32": "35be6299"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_5_0_0_1.ply",
+      "bytes": 221401,
+      "crc32": "40015363"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_6_0_0_0.btree",
+      "bytes": 6944,
+      "crc32": "5e79c703"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_6_0_0_0.ply",
+      "bytes": 39518,
+      "crc32": "58c3371e"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_6_0_0_1.btree",
+      "bytes": 18016,
+      "crc32": "954708e4"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_6_0_0_1.ply",
+      "bytes": 92410,
+      "crc32": "91fc988b"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_7_0_0_0.btree",
+      "bytes": 22304,
+      "crc32": "e3eedca4"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_7_0_0_0.ply",
+      "bytes": 102950,
+      "crc32": "e7c62c7c"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_8_0_0_0.btree",
+      "bytes": 20192,
+      "crc32": "4e51dd0a"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_8_0_0_0.ply",
+      "bytes": 99431,
+      "crc32": "577d31d1"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_8_0_0_1.btree",
+      "bytes": 15008,
+      "crc32": "f0dc1174"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_8_0_0_1.ply",
+      "bytes": 72313,
+      "crc32": "6439a0b4"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_9_0_0_0.btree",
+      "bytes": 16800,
+      "crc32": "38485bdd"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_9_0_0_0.ply",
+      "bytes": 87893,
+      "crc32": "4351f0f8"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_9_0_0_1.btree",
+      "bytes": 17440,
+      "crc32": "66719568"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/data/mesh/0_9_0_0_1.ply",
+      "bytes": 103283,
+      "crc32": "ac48062a"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/info/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/info/poses.json",
+      "bytes": 2054596,
+      "crc32": "a21906ec"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/info/thumb.jpg",
+      "bytes": 129571,
+      "crc32": "c8d0937a"
+    },
+    {
+      "path": "stree/新建文件夹 (2)/retro street&shop/retro street&shop.lcc2",
+      "bytes": 278138,
+      "crc32": "9f0cde79"
+    }
+  ],
+  "prepared_at_utc": "2026-11-07T17:21:36.504978+00:00",
+  "zip_crc_verified": true
+}

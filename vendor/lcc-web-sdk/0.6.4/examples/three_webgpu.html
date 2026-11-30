@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>LCC ThreeJS Demo</title>
+    </head>
+    <style>
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            overflow: hidden;
+        }
+
+        canvas {
+            display: block;
+        }
+    </style>
+
+    <body>
+        <script type="importmap">
+            {
+                "imports": {
+                    "three": "./engine/three/three.module.js",
+                    "three/webgpu": "./engine/three/three.webgpu.js",
+                    "three/tsl": "./engine/three/three.tsl.js",
+                    "three/addons/": "./engine/three/jsm/"
+                }
+            }
+        </script>
+        <script type="module">
+            import * as THREE from 'three';
+            import * as THREE_WEBGPU from 'three/webgpu';
+            import * as THREE_TSL from 'three/tsl';
+            import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+            import { FirstPersonControls } from './engine/three/FirstPersonControls.js';
+            import { createRenderer } from './engine/three/util.js';
+            import { LCCRender } from '../sdk/lcc-sdk-three.js';
+
+            // Extract data path from URL ?data=xxx, fallback to default path
+            const dataParam = new URLSearchParams(location.search).get('data');
+            const dataPath = dataParam || `${location.origin}/assets/ConfuciusTemple/meta.lcc`;
+
+            // The WebGPU pipeline only supports the .lcc2 format. For classic .lcc
+            // assets, force the WebGL renderer. Also honour an explicit ?webgl=true parameter.
+            const forceWebGL = new URLSearchParams(location.search).has('webgl') || new URL(dataPath, location.origin).pathname.endsWith('.lcc');
+
+            const scene = new THREE.Scene();
+
+            const canvas = document.createElement('canvas');
+            document.body.appendChild(canvas);
+
+            const renderer = await createRenderer(canvas, forceWebGL);
+            const isWebGPU = renderer.isWebGPURenderer === true;
+            renderer.setSize(window.innerWidth, window.innerHeight);
+            renderer.setPixelRatio(window.devicePixelRatio);
+
+            // Disable default sRGB output: it adds an extra final pass converting linear to sRGB, which conflicts with 3DGS.
+            if (isWebGPU) {
+                renderer.outputColorSpace = THREE.LinearSRGBColorSpace;
+                renderer.toneMapping = THREE.NoToneMapping;
+            }
+
+            renderer.setClearColor(0x000000);
+
+            // create camera
+            const aspect = window.innerWidth / window.innerHeight;
+            const camera = new THREE.PerspectiveCamera(45, aspect, 0.1, 150000);
+            camera.position.set(0, 2, 0);
+
+            // create controls
+            const firstPersonControl = new FirstPersonControls(camera, renderer.domElement);
+            firstPersonControl.enabled = true;
+            firstPersonControl.movementSpeed = 5;
+            firstPersonControl.lookAt(new THREE.Vector3(0, 2, 1));
+
+            // Use the model matrix to change the model coordinate system, or set the up direction of the camera
+            // eg.  camera.up.set(0, 0, 1);
+            const modelMatrix = new THREE.Matrix4(-1, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 1);
+
+            // Loading lcc object
+            const lccObj = LCCRender.load(
+                {
+                    camera: camera,
+                    scene: scene,
+                    dataPath: dataPath, // Lcc data path
+                    renderLib: THREE,
+                    renderLibWebgpu: THREE_WEBGPU,
+                    renderLibTSL: THREE_TSL,
+                    canvas: renderer.domElement,
+                    renderer: renderer,
+                    useEnv: true,
+                    useIndexDB: true, // Enable or disable data caching
+                    useLoadingEffect: true, // Enable or disable loading effects
+                    modelMatrix: modelMatrix, // Set model matrix
+                    appKey: null // replace your key
+                },
+                (mesh) => {
+                    console.log('Lcc object Loaded:  ', mesh);
+                },
+                (percent) => {
+                    console.log('Lcc object loading: ' + (percent * 100).toFixed(1) + '%');
+                },
+                () => {
+                    console.log('Lcc object loading failure');
+                }
+            );
+
+            // Configure performance parameters (make sure your device has enough performance)
+            lccObj.setStartLod(0);
+            lccObj.setMaxSplats(8000000);
+            lccObj.setMaxNodeSplats(4000000);
+            lccObj.setMaxDistance(200);
+            lccObj.setLodAutoLevelUp(true);
+
+            window.lccObj = lccObj;
+            window.LCCRender = LCCRender;
+            window.addEventListener('resize', () => {
+                camera.aspect = window.innerWidth / window.innerHeight;
+                camera.updateProjectionMatrix();
+                renderer.setSize(window.innerWidth, window.innerHeight);
+            });
+
+            const clock = new THREE.Clock();
+            function render() {
+                if (firstPersonControl?.enabled) {
+                    firstPersonControl.update(clock.getDelta());
+                }
+                LCCRender.update();
+                renderer.render(scene, camera);
+            }
+
+            function animate() {
+                renderer.setAnimationLoop(() => {
+                    render();
+                });
+            }
+
+            animate();
+        </script>
+    </body>
+</html>

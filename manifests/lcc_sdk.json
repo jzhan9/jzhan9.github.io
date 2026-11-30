@@ -1,0 +1,19 @@
+{
+  "name": "LCC Web SDK",
+  "version": "0.6.4",
+  "source_url": "https://d1hl53kddblsn9.cloudfront.net/prdfr/lixel/app/Lcc_Web_SDK/0.6.4/LCC-Web-0.6.4.zip",
+  "official_download_page": "https://www.xgrids.com/intl/support/download/lcc-for-web",
+  "downloaded_at_utc": "2026-11-07T17:16:50.943825+00:00",
+  "archive_path": "source_archives/sdk/LCC-Web-0.6.4.zip",
+  "download_bytes": 13883266,
+  "sha256": "6138a89ac753f8a16f58921d5fccc18500430ff367c70ed6f87c6af10141e11d",
+  "zip_crc_verified": true,
+  "extracted_integrity_verified": true,
+  "extracted_root": "vendor/lcc-web-sdk/0.6.4",
+  "file_count": 728,
+  "extracted_bytes": 49666873,
+  "three_module": "sdk/lcc-sdk-three.js",
+  "bundled_three_revision": "184",
+  "sample_page": "examples/three.html",
+  "sample_data_included": false
+}
